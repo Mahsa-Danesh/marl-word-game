@@ -1,0 +1,106 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it a mammal?' = Yes
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it found in a zoo?' -> No
+  P1 ASK   'Is the word shorter than five letters?' -> Yes
+  P0 ASK   'Does it have teeth?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 SHARE 'Is the word shorter than five letters?' = Yes
+  P0 SHARE 'Is it an animal?' = Yes
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 SHARE 'Is it found in a zoo?' = No
+  P1 ASK   'Is it furry or fluffy?' -> No
+  P0 SHARE 'Does it have teeth?' = No
+  P1 GUESS 'cow' -> CORRECT
+  success=True  questions=[4.0, 5.0]  shares=[4.0, 2.0]  returns=[13.829999923706055, 13.770000457763672]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 SHARE 'Is it man-made?' = No
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 ASK   'Is it a living thing?' -> Yes
+  P0 ASK   'Is it a food?' -> No
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 ASK   'Is it a natural material?' -> No
+  P1 SHARE 'Is it furry or fluffy?' = Yes
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Is it heavy?' -> No
+  P0 SHARE 'Does it have a tail?' = Yes
+  P1 ASK   'Does it live in Africa?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 SHARE 'Does the word contain the letter E?' = Yes
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[3.0, 2.0]  returns=[13.899999618530273, 13.930000305175781]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it found under the ground?' -> No
+  P1 PASS
+  P0 ASK   'Does it eat meat?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is it used to carry things?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Does it have fur?' -> Yes
+  P0 SHARE 'Does it have a tail?' = Yes
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 ASK   'Is it used by a farmer?' -> No
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[7.0, 6.0]  shares=[2.0, 0.0]  returns=[13.550000190734863, 13.640000343322754]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 SHARE 'Is it used with water?' = No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Is it something you can ride?' -> No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Is it used in the army?' -> No
+  P1 SHARE 'Is it an animal?' = Yes
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Does it have teeth?' -> Yes
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 ASK   'Is it used by children?' -> No
+  P0 ASK   'Is it a predator?' -> No
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 SHARE 'Is it a predator?' = No
+  P1 ASK   'Is it bigger than a person?' -> Yes
+  P0 SHARE 'Does it lay eggs?' = No
+  P1 GUESS 'elephant' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[3.0, 2.0]  returns=[1.7300000190734863, 1.75]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it used with fire?' -> No
+  P1 PASS
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 SHARE 'Does it have legs?' = Yes
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 SHARE 'Is it found in a forest?' = Yes
+  P0 ASK   'Is it used by children?' -> No
+  P1 ASK   'Does it eat meat?' -> Yes
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Is it a predator?' -> Yes
+  P1 ASK   'Is it used for art?' -> Yes
+  P0 SHARE 'Is it a predator?' = Yes
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 SHARE 'Is it used by children?' = No
+  P1 GUESS 'tiger' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[3.0, 1.0]  returns=[14.050000190734863, 14.050000190734863]

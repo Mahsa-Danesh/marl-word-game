@@ -1,0 +1,41 @@
+{
+  "config": {
+    "player": "Qwen/Qwen2.5-0.5B-Instruct",
+    "oracle": "Qwen/Qwen2.5-1.5B-Instruct",
+    "player_device": "cuda:0",
+    "oracle_device": "cuda:1",
+    "device_all": null,
+    "n_words": 200,
+    "k": 12,
+    "steps": 200,
+    "states_per_step": 8,
+    "group": 8,
+    "lr": 2e-05,
+    "kl": 0.02,
+    "rank": 16,
+    "eval_states": 64,
+    "eval_every": 25,
+    "seed": 0,
+    "out": "results/lora"
+  },
+  "trainable_params": 2162688,
+  "total_params": 496195456,
+  "bank": {
+    "bank_random": 0.05989583333333332,
+    "bank_best_of_8": 0.31770833333333326
+  },
+  "frozen_player": {
+    "reward": -0.19661458333333337,
+    "split_quality_valid": 0.046948356807511735,
+    "valid_rate": 0.5546875,
+    "unique_rate": 1.0
+  },
+  "lora_player": {
+    "reward": 0.7578125,
+    "split_quality_valid": 0.7578125,
+    "valid_rate": 1.0,
+    "unique_rate": 0.00390625
+  },
+  "train_time_s": 248.0250940322876,
+  "oracle_calls": 44226
+}

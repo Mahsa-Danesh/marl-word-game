@@ -1,0 +1,85 @@
+=== episode 0: hidden word = 'elk', starter = P0 ===
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 ASK   'Is it flexible?' -> No
+  P0 ASK   'Is it used for eating or drinking?' -> No
+  P1 ASK   'Is it a living thing?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 SHARE 'Does the word contain the letter A?' = No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 ASK   'Does it have fur?' -> Yes
+  P1 ASK   'Does it live in cold places?' -> Yes
+  P0 ASK   'Can it swim?' -> No
+  P1 ASK   'Does it have wings?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 GUESS 'wolf' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[1.0, 0.0]  returns=[0.8700000047683716, -0.05999999865889549]
+=== episode 1: hidden word = 'bear', starter = P1 ===
+  P1 ASK   'Does the word contain the letter E?' -> Yes
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 ASK   'Is it a predator?' -> Yes
+  P1 ASK   'Is it a living thing?' -> Yes
+  P0 ASK   'Does it have a tail?' -> No
+  P1 ASK   'Does it live in cold places?' -> Yes
+  P0 GUESS 'bear' -> CORRECT
+  success=True  questions=[5.0, 6.0]  shares=[0.0, 0.0]  returns=[12.09000015258789, 0.6200000047683716]
+=== episode 2: hidden word = 'rhinoceros', starter = P0 ===
+  P0 ASK   'Is it used for transport?' -> No
+  P1 ASK   'Does it travel in the air?' -> No
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Is it associated with the past or history?' -> No
+  P0 ASK   'Is it found on a farm?' -> No
+  P1 ASK   'Does the word start with the letter B?' -> No
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 ASK   'Is it a food?' -> No
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 GUESS 'bear' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[0.25999999046325684, -0.3400000035762787]
+=== episode 3: hidden word = 'camel', starter = P1 ===
+  P1 ASK   'Does the word contain a double letter?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Is it a food?' -> No
+  P0 ASK   'Is it used in a restaurant?' -> No
+  P1 ASK   'Does it have a face?' -> No
+  P0 ASK   'Is it an animal?' -> No
+  P1 ASK   'Is it a natural material?' -> No
+  P0 ASK   'Is it used for transport?' -> Yes
+  P1 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 ASK   'Is it found in a bathroom?' -> No
+  P0 ASK   'Does the word contain a double letter?' -> No
+  P1 SHARE 'Is it found in a bathroom?' = No
+  P0 GUESS 'camel' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[0.0, 1.0]  returns=[11.460000038146973, 1.100000023841858]
+=== episode 4: hidden word = 'lemur', starter = P0 ===
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it found in a school?' -> No
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 ASK   'Is it used for entertainment?' -> Yes
+  P0 ASK   'Can it swim?' -> No
+  P1 ASK   'Is it used for eating or drinking?' -> No
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Is it an object made by people?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it bigger than a person?' -> No
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 SHARE 'Is it something you can read?' = No
+  P1 GUESS 'eagle' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[1.0, 0.0]  returns=[1.75, -1.3799999952316284]

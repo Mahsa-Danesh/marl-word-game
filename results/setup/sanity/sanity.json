@@ -1,0 +1,20 @@
+{
+  "with_communication": {
+    "random_success": 0.051,
+    "learned_success": 1.0,
+    "learned_success_greedy": 1.0,
+    "shares_per_ep": 2.999000072479248,
+    "dup_ask_rate": 0.0
+  },
+  "no_communication": {
+    "random_success": 0.0,
+    "learned_success": 0.0,
+    "learned_success_greedy": 0.0,
+    "shares_per_ep": 0.0,
+    "dup_ask_rate": 0.0
+  },
+  "expected": {
+    "with_communication": "close to 1.0 (optimum)",
+    "no_communication": "0.0 (impossible without sharing)"
+  }
+}

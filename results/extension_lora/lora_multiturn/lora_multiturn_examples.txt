@@ -1,0 +1,48 @@
+words: bakery, coal, eggplant, dog, refrigerator, rain, fries, flag, cucumber, llama, horn, car
+  [12 words left] Q: Do any words start with 'r'?   split 0.83
+  [ 7 words left] Q: Does any word end with 'f'?   split 0.86
+  [ 4 words left] Q: Does任何word开始含有字母？   split -0.50
+words: bakery, can opener, butterfly, horn, llama, cable, sea, refrigerator, beet, coaster, eggplant, goat
+  [12 words left] Q: Do any words start with 'c'?   split 0.50
+  [ 9 words left] Q: Does any word end with 'r'?   split 0.67
+  [ 3 words left] Q: Does any word end with 'l'?   split 0.67
+words: flag, bridge, beet, cashew, ukulele, rain, fries, eggplant, cow, butterfly, helmet, bone
+  [12 words left] Q: Do any words start with 'e'?   split 0.00
+  [12 words left] Q: Does any word end with 'r'?   split 0.33
+  [10 words left] Q: Does any word end with 'b'?   split 0.80
+words: coaster, crystal, hummingbird, gazelle, mop, fries, dove, horn, ladybug, chisel, cap, goat
+  [12 words left] Q: Do any words start with 'c'?   split 0.67
+  [ 8 words left] Q: Does any word end with 's'?   split 1.00
+  [ 4 words left] Q: Does any word end with 't'?   split 0.00
+words: camel, ladybug, crystal, cashew, beet, staircase, pig, cutting board, coaster, cucumber, goat, toe
+  [12 words left] Q: Do any words start with 'c'?   split 1.00
+  [ 6 words left] Q: Does any word end with 'g'?   split 1.00
+  [ 3 words left] Q: Does any word end with 't'?   split 0.67
+words: ladybug, shrub, dog, lollipop, cutting board, fries, pig, frisbee, eggplant, toe, gazelle, can opener
+  [12 words left] Q: Do any words start with 's'?   split 0.83
+  [ 5 words left] Q: Does any word end with 'r'?   split 0.40
+  [ 4 words left] Q: Does any word end with 'f'?   split 1.00
+words: horn, reed, llama, staircase, bridge, glue, flag, crystal, refrigerator, helmet, sugar, stomach
+  [12 words left] Q: Do any words start with 's'?   split 0.67
+  [ 4 words left] Q: Does any word end with 'r'?   split 0.00
+  [ 4 words left] Q: Does any word end with 't'?   split 0.50
+words: eggplant, camel, lollipop, beet, squid, kayak, staircase, cucumber, cutting board, bakery, bone, toe
+  [12 words left] Q: Do any words start with 's'?   split 0.33
+  [10 words left] Q: Does any word end in 'e'?   split 0.20
+  [ 1 words left] Q: Does any word start with 'c'?   split 0.00
+words: refrigerator, camel, cable, kayak, cucumber, hummingbird, frisbee, cow, chisel, ukulele, flag, glue
+  [12 words left] Q: Do any words start with 's'?   split 0.83
+  [ 7 words left] Q: Does any word end with 'r'?   split 0.29
+  [ 1 words left] Q: Does any word end with 'e'?   split 0.00
+words: fries, beet, butterfly, glue, sugar, helmet, gazelle, squid, coal, coaster, dog, refrigerator
+  [12 words left] Q: Do any words start with 's'?   split 0.50
+  [ 3 words left] Q: Does any word end with 'u'?   split 0.67
+  [ 2 words left] Q: Does any word end with 's'?   split 0.00
+words: rain, car, bridge, cutting board, squid, eggplant, cantaloupe, coaster, beet, cucumber, flag, mop
+  [12 words left] Q: Do any words start with 's'?   split 0.17
+  [11 words left] Q: Does any word end with 'r'?   split 0.55
+  [ 8 words left] Q: Does any word end with 'e'?   split 1.00
+words: cucumber, cantaloupe, camel, staircase, helmet, cashew, gazelle, hummingbird, fries, llama, horn, dog
+  [12 words left] Q: Do any words start with 's'?   split 0.67
+  [ 8 words left] Q: Does any word end with 'c'?   split 0.75
+  [ 5 words left] Q: Does any word end with 'l'?   split 0.80

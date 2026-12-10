@@ -1,0 +1,111 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it found under the ground?' -> No
+  P1 ASK   'Does the word start with the letter P?' -> No
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it used for transport?' -> No
+  P0 ASK   'Is it found in a school?' -> No
+  P1 ASK   'Is it eaten for breakfast?' -> No
+  P0 ASK   'Is it cold?' -> No
+  P1 ASK   'Does it have fur?' -> No
+  P0 ASK   'Is it a reptile?' -> No
+  P1 ASK   'Is it found on a beach?' -> No
+  P0 ASK   'Is it worn on the feet?' -> No
+  P1 ASK   'Is it red when ripe?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.440000057220459]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Does the word start with the letter P?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it a liquid?' -> No
+  P0 PASS
+  P1 ASK   'Is it alive?' -> No
+  P0 ASK   'Is it a food?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Is it used in a restaurant?' -> No
+  P1 ASK   'Is it used for personal hygiene?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Is it used for transport?' -> No
+  P0 ASK   'Is it hard?' -> No
+  P1 ASK   'Is it a food?' -> No
+  P0 ASK   'Is it used for sleeping?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.430000066757202]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it found under the ground?' -> No
+  P1 PASS
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it eaten for breakfast?' -> No
+  P0 ASK   'Is it found in a city?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 ASK   'Is it white?' -> No
+  P1 ASK   'Does it have wings?' -> No
+  P0 ASK   'Is it a baked good?' -> No
+  P1 ASK   'Does it come in pairs?' -> No
+  P0 ASK   'Is it a fish?' -> No
+  P1 ASK   'Does it have strings?' -> No
+  P0 ASK   'Is it a weapon?' -> No
+  P1 ASK   'Is it salty?' -> No
+  P0 PASS
+  P1 ASK   'Can it swim?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.430000066757202]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it used in the rain?' -> No
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 PASS
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it used in the army?' -> No
+  P1 ASK   'Is it valuable or expensive?' -> No
+  P0 ASK   'Is it salty?' -> No
+  P1 ASK   'Is it used for transport?' -> No
+  P0 ASK   'Is it an insect?' -> No
+  P1 ASK   'Is it a predator?' -> No
+  P0 ASK   'Is it round?' -> No
+  P1 ASK   'Does it have teeth?' -> Yes
+  P0 ASK   'Is it found in the sky?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you can read?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.430000066757202]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it a person?' -> No
+  P1 ASK   'Is it fragile?' -> No
+  P0 PASS
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it found in an office?' -> No
+  P1 PASS
+  P0 ASK   'Does the word start with the letter P?' -> No
+  P1 ASK   'Is it a material or substance?' -> No
+  P0 ASK   'Is it something children are afraid of?' -> Yes
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 ASK   'Is it found in the sky?' -> No
+  P1 ASK   'Does it have feathers?' -> No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Does it live in Africa?' -> No
+  P1 ASK   'Can it fly?' -> No
+  P0 GUESS 'spider' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.430000066757202]

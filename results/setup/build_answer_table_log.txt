@@ -1,0 +1,29 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+322 questions x 1000 words = 322,000 prompts
+question length (player tokens): mean 6.3, max 12, >15 tokens: 0
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files:  25%|██▌       | 1/4 [00:42<02:07, 42.54s/it]Fetching 4 files:  50%|█████     | 2/4 [00:49<00:43, 21.60s/it]Fetching 4 files:  75%|███████▌  | 3/4 [00:51<00:12, 12.54s/it]Fetching 4 files: 100%|██████████| 4/4 [00:51<00:00,  7.81s/it]Fetching 4 files: 100%|██████████| 4/4 [00:51<00:00, 12.95s/it]
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 3619.35it/s]
+yes ids [7414, 9454, 9693, 9834, 14004]  no ids [902, 2152, 2308, 2753, 8996]
+  512/322,000 prompts  151 prompts/s  ETA 35.6 min
+  26,112/322,000 prompts  173 prompts/s  ETA 28.5 min
+  51,712/322,000 prompts  174 prompts/s  ETA 25.9 min
+  77,312/322,000 prompts  173 prompts/s  ETA 23.6 min
+  102,912/322,000 prompts  173 prompts/s  ETA 21.1 min
+  128,512/322,000 prompts  173 prompts/s  ETA 18.7 min
+  154,112/322,000 prompts  172 prompts/s  ETA 16.2 min
+  179,712/322,000 prompts  172 prompts/s  ETA 13.8 min
+  205,312/322,000 prompts  171 prompts/s  ETA 11.3 min
+  230,912/322,000 prompts  172 prompts/s  ETA 8.8 min
+  256,512/322,000 prompts  172 prompts/s  ETA 6.3 min
+  282,112/322,000 prompts  172 prompts/s  ETA 3.9 min
+  307,712/322,000 prompts  172 prompts/s  ETA 1.4 min
+
+BENCHMARK oracle=Qwen/Qwen2.5-7B-Instruct: 171 prompts/s on NVIDIA GeForce RTX 4090
+  one new question over the dictionary (N=1000): 5.84 s
+  ONLINE design, B_q=6: up to 12 questions/episode -> 70.1 s/episode -> 1M training episodes = 811 GPU-days
+  ONLINE design, B_q=9: up to 18 questions/episode -> 105.1 s/episode -> 1M training episodes = 1216 GPU-days
+  ONLINE design, B_q=14: up to 28 questions/episode -> 163.5 s/episode -> 1M training episodes = 1892 GPU-days
+  CACHED design (this table): oracle cost paid once; training never calls the LLM.
+  Yes/No probability mass: mean 1.000 (low values = oracle not following the format)
+yes fraction per question: median 0.03; constant questions: 5
+saved data/table_qwen7b.npz

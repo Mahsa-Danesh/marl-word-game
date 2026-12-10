@@ -1,0 +1,105 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it found in a zoo?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Does it have teeth?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Does it live in water?' -> No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Does the word end with the letter E?' -> No
+  P0 ASK   'Does it have eyes?' -> No
+  P1 ASK   'Is it a job or a role a person can have?' -> No
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[9.569999694824219, 9.539999961853027]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the word longer than six letters?' -> No
+  P0 ASK   'Is it a wild animal?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it a food?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Does the word start with the letter S?' -> Yes
+  P1 ASK   'Is it associated with fairy tales or magic?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 GUESS 'skunk' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.4600000381469727]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Does it live in cold places?' -> No
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it found under the ground?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 ASK   'Is it a bird?' -> No
+  P1 ASK   'Is it used for travel?' -> No
+  P0 ASK   'Is it alive?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Does it grow in the ground?' -> No
+  P0 ASK   'Is it used to hold food?' -> No
+  P1 ASK   'Is it a job or a role a person can have?' -> No
+  P0 ASK   'Is it used by a doctor?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.450000047683716, -2.4600000381469727]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it light in weight?' -> No
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Does it have wings?' -> No
+  P1 ASK   'Does it have moving parts?' -> No
+  P0 ASK   'Is it salty?' -> No
+  P1 ASK   'Is it used for music?' -> No
+  P0 ASK   'Is it an insect?' -> No
+  P1 ASK   'Is it striped or spotted?' -> No
+  P0 ASK   'Is it associated with fairy tales or magic?' -> No
+  P1 ASK   'Can it fly?' -> No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.430000066757202]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 PASS
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it found in a school?' -> No
+  P0 ASK   'Is it used by children?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Does it live in the jungle?' -> Yes
+  P0 ASK   'Is it found on a beach?' -> No
+  P1 ASK   'Does it eat meat?' -> Yes
+  P0 ASK   'Is it bigger than a person?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 GUESS 'lion' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.440000057220459]

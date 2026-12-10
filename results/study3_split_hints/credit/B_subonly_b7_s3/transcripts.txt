@@ -1,0 +1,101 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it found in the garden?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 PASS
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 SHARE 'Is it found in the garden?' = No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 SHARE 'Can you hold it in one hand?' = Yes
+  P1 PASS
+  P0 SHARE 'Is it used in the garden?' = No
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 SHARE 'Is it an object made by people?' = No
+  P1 ASK   'Is it jewelry?' -> No
+  P0 ASK   'Is it something you can throw?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Is it something you can throw?' = No
+  P1 SHARE 'Is it jewelry?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  success=False  questions=[6.0, 7.0]  shares=[5.0, 1.0]  returns=[-2.4700000286102295, -2.450000047683716]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it a wild animal?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 PASS
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 PASS
+  P0 SHARE 'Is it man-made?' = No
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Is there usually more than one of it?' -> Yes
+  P0 SHARE 'Does it have a tail?' = Yes
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 SHARE 'Is it used for cooking?' = No
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[5.0, 6.0]  shares=[4.0, 0.0]  returns=[-0.36000001430511475, 9.609999656677246]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it dangerous to humans?' -> No
+  P1 PASS
+  P0 ASK   'Does it eat meat?' -> No
+  P1 PASS
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 SHARE 'Can you hold it in one hand?' = Yes
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 SHARE 'Does it eat meat?' = No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Does it have fur?' -> Yes
+  P0 SHARE 'Is it a natural material?' = No
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 SHARE 'Is it dangerous to humans?' = No
+  P1 ASK   'Is it used in the garden?' -> Yes
+  P0 ASK   'Is it used for safety or protection?' -> No
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[5.0, 6.0]  shares=[4.0, 0.0]  returns=[-0.3700000047683716, 9.609999656677246]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Does it have wings?' -> No
+  P1 PASS
+  P0 SHARE 'Does it have wings?' = No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 SHARE 'Is it used with water?' = No
+  P1 ASK   'Is it a predator?' -> No
+  P0 SHARE 'Is it found in a kitchen?' = No
+  P1 ASK   'Does it have teeth?' -> Yes
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Is it used by children?' -> No
+  P0 SHARE 'Is it used for entertainment?' = Yes
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 PASS
+  P0 SHARE 'Does the word contain the letter A?' = No
+  P1 GUESS 'elk' -> wrong
+  success=False  questions=[5.0, 7.0]  shares=[5.0, 0.0]  returns=[-0.38999998569488525, -2.430000066757202]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it used with fire?' -> No
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 SHARE 'Does it have legs?' = Yes
+  P1 ASK   'Does the word start with the letter P?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it found in a zoo?' -> Yes
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it found in the mountains?' -> Yes
+  P0 ASK   'Is it used by children?' -> No
+  P1 GUESS 'tiger' -> CORRECT
+  success=True  questions=[5.0, 5.0]  shares=[1.0, 0.0]  returns=[-0.3199999928474426, 9.670000076293945]

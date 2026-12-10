@@ -1,0 +1,143 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 SHARE 'Is it an object made by people?' = No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 PASS
+  P1 SHARE 'Is it a living thing?' = No
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 ASK   'Does it eat meat?' -> No
+  P0 ASK   'Is it a food?' -> No
+  P1 ASK   'Does it have moving parts?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Is it used for work?' -> No
+  P1 ASK   'Is it used for travel?' -> No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 SHARE 'Is it something you see every day?' = No
+  P0 ASK   'Is the word shorter than five letters?' -> Yes
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 ASK   'Does the word start with a vowel?' -> No
+  P1 PASS
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[10.0, 10.0]  shares=[1.0, 3.0]  returns=[9.350000381469727, -0.6800000071525574]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the word longer than six letters?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Do most people own one?' -> No
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it associated with the past or history?' -> No
+  P1 ASK   'Is there usually more than one of it?' -> Yes
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[10.0, 10.0]  shares=[0.0, 1.0]  returns=[9.359999656677246, -0.6600000262260437]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 ASK   'Is it a material or substance?' -> No
+  P1 ASK   'Is it used for travel?' -> No
+  P0 SHARE 'Is it a material or substance?' = No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 PASS
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Can it hold liquid?' -> No
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Does it travel on water?' -> No
+  P0 ASK   'Is it used for building or repairing?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it flat?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it a household item?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Is it something you see every day?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it a tree?' -> No
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[10.0, 10.0]  shares=[2.0, 1.0]  returns=[-0.6700000166893005, 9.350000381469727]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 PASS
+  P1 ASK   'Does it have moving parts?' -> No
+  P0 PASS
+  P1 SHARE 'Is it found indoors?' = No
+  P0 PASS
+  P1 ASK   'Is it used at a party?' -> No
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 SHARE 'Is it used at a party?' = No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Is it used by children?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Does the word end with the letter R?' -> No
+  P1 ASK   'Is it used in a game?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is it an object made by people?' -> No
+  P0 ASK   'Does the word start with a vowel?' -> No
+  P1 ASK   'Does the word contain the letter A?' -> No
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 SHARE 'Is it an object made by people?' = No
+  P0 ASK   'Is it yellow when ripe?' -> No
+  P1 SHARE 'Does the word contain the letter A?' = No
+  P0 SHARE 'Is it used for entertainment?' = Yes
+  success=False  questions=[10.0, 10.0]  shares=[1.0, 4.0]  returns=[-2.6600000858306885, -2.700000047683716]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it found in an office?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used in summer?' -> No
+  P0 SHARE 'Is it something you can read?' = No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 SHARE 'Is it used with water?' = No
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Does the word contain a double letter?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Does the word contain the letter A?' -> No
+  P0 ASK   'Is it used by children?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 GUESS 'spider' -> wrong
+  success=False  questions=[9.0, 10.0]  shares=[2.0, 1.0]  returns=[-0.6200000047683716, -2.640000104904175]

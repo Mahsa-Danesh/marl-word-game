@@ -1,0 +1,779 @@
+[
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "picnic table",
+  "guesses": [
+   "1. Space probe",
+   "2. Robot",
+   "3. Satellite",
+   "4. Astronaut suit",
+   "5. Mars rover"
+  ],
+  "n_words_fitting_facts": 138
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "shorts",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Phone",
+   "3. Wallet",
+   "4. Keys",
+   "5. Umbrella"
+  ],
+  "n_words_fitting_facts": 120
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "scooter",
+  "guesses": [
+   "1. Television",
+   "2. Computer",
+   "3. Microwave oven",
+   "4. Refrigerator",
+   "5. Vacuum cleaner"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "earring",
+  "guesses": [
+   "1. Pebble",
+   "2. Coin",
+   "3. Button",
+   "4. Keychain",
+   "5. Ring"
+  ],
+  "n_words_fitting_facts": 124
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "bomb",
+  "guesses": [
+   "1. Phone",
+   "2. Computer",
+   "3. Television",
+   "4. Microwave oven",
+   "5. Smartphone"
+  ],
+  "n_words_fitting_facts": 135
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "puzzle",
+  "guesses": [
+   "1. Phone",
+   "2. Computer",
+   "3. Television",
+   "4. Microwave oven",
+   "5. Smartphone"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "sheep",
+  "guesses": [
+   "1. Unicorn",
+   "2. Butterfly",
+   "3. Owl",
+   "4. Dragonfly",
+   "5. Giraffe"
+  ],
+  "n_words_fitting_facts": 133
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "propeller",
+  "guesses": [
+   "1. Phone",
+   "2. Laptop",
+   "3. Camera",
+   "4. Microwave",
+   "5. Blender"
+  ],
+  "n_words_fitting_facts": 132
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "campfire",
+  "guesses": [
+   "1. Stone",
+   "2. Rock",
+   "3. Tree",
+   "4. Mountain",
+   "5. River"
+  ],
+  "n_words_fitting_facts": 125
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "risotto",
+  "guesses": [
+   "1. Phone",
+   "2. Computer",
+   "3. Television",
+   "4. Microwave oven",
+   "5. Smartphone"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "hose",
+  "guesses": [
+   "1. Pebble",
+   "2. Coin",
+   "3. Ring",
+   "4. Keychain",
+   "5. Bracelet"
+  ],
+  "n_words_fitting_facts": 105
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "dinosaur",
+  "guesses": [
+   "1. Fish",
+   "2. Bird",
+   "3. Snake",
+   "4. Frog",
+   "5. Turtle"
+  ],
+  "n_words_fitting_facts": 111
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "tape measure",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Screwdriver",
+   "3. Paperclip",
+   "4. Hairdryer",
+   "5. Microwave"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "mayonnaise",
+  "guesses": [
+   "1. Phone",
+   "2. Toothbrush",
+   "3. Pen",
+   "4. Computer",
+   "5. Wallet"
+  ],
+  "n_words_fitting_facts": 113
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "street",
+  "guesses": [
+   "1. Map",
+   "2. Compass",
+   "3. Globe",
+   "4. Star chart",
+   "5. Celestial map"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "pea",
+  "guesses": [
+   "1. Fish",
+   "2. Bread",
+   "3. Honeycomb",
+   "4. Sunflower seeds",
+   "5. Chocolate bar"
+  ],
+  "n_words_fitting_facts": 110
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "mosquito",
+  "guesses": [
+   "1. Dolphin",
+   "2. Elephant",
+   "3. Giraffe",
+   "4. Monkey",
+   "5. Zebra"
+  ],
+  "n_words_fitting_facts": 113
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "wallet",
+  "guesses": [
+   "1. Ballpoint pen",
+   "2. Bookshelf",
+   "3. Refrigerator",
+   "4. Microwave oven",
+   "5. Television set"
+  ],
+  "n_words_fitting_facts": 115
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "purse",
+  "guesses": [
+   "1. Refrigerator",
+   "2. Microwave oven",
+   "3. Blender",
+   "4. Vacuum cleaner",
+   "5. Dishwasher"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "waffle",
+  "guesses": [
+   "1. Phone",
+   "2. Computer",
+   "3. Television",
+   "4. Microwave oven",
+   "5. Smartphone"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "globe",
+  "guesses": [
+   "1. Car",
+   "2. Phone",
+   "3. Computer",
+   "4. TV",
+   "5. Refrigerator"
+  ],
+  "n_words_fitting_facts": 121
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "ashtray",
+  "guesses": [
+   "1. Telescope",
+   "2. Microwave oven",
+   "3. Vacuum cleaner",
+   "4. Blender",
+   "5. Camera"
+  ],
+  "n_words_fitting_facts": 138
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "skateboard",
+  "guesses": [
+   "1. Robot",
+   "2. Car",
+   "3. Computer",
+   "4. Phone",
+   "5. Airplane"
+  ],
+  "n_words_fitting_facts": 132
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "robin",
+  "guesses": [
+   "1. Stone",
+   "2. Rock",
+   "3. Tree",
+   "4. Mountain",
+   "5. River"
+  ],
+  "n_words_fitting_facts": 109
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "ear",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Phone",
+   "3. Computer",
+   "4. Knife",
+   "5. Pen"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "fork",
+  "guesses": [
+   "1. Phone",
+   "2. Book",
+   "3. Pen",
+   "4. Keychain",
+   "5. Necklace"
+  ],
+  "n_words_fitting_facts": 110
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "suit",
+  "guesses": [
+   "1. Robot",
+   "2. Car",
+   "3. Computer",
+   "4. Elevator",
+   "5. Telephone"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "taco",
+  "guesses": [
+   "1. Robot",
+   "2. Car",
+   "3. Computer",
+   "4. Elevator",
+   "5. Telephone"
+  ],
+  "n_words_fitting_facts": 137
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "pajamas",
+  "guesses": [
+   "1. Phone",
+   "2. Book",
+   "3. Pen",
+   "4. Keychain",
+   "5. Necklace"
+  ],
+  "n_words_fitting_facts": 110
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "bottle",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Screwdriver",
+   "3. Hammer",
+   "4. Rubber band",
+   "5. Pencil case"
+  ],
+  "n_words_fitting_facts": 117
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "calf",
+  "guesses": [
+   "1. Dolphin",
+   "2. Whale",
+   "3. Bat",
+   "4. Snake",
+   "5. Fish"
+  ],
+  "n_words_fitting_facts": 124
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "seesaw",
+  "guesses": [
+   "1. Robot",
+   "2. Computer",
+   "3. Telephone",
+   "4. Television",
+   "5. Microwave"
+  ],
+  "n_words_fitting_facts": 142
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "ladder",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Phone",
+   "3. Computer",
+   "4. Knife",
+   "5. Pen"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "engine",
+  "guesses": [
+   "1. Phone",
+   "2. Toothbrush",
+   "3. Computer",
+   "4. Camera",
+   "5. Wallet"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "cup",
+  "guesses": [
+   "1. Book",
+   "2. Phone",
+   "3. TV remote control",
+   "4. Coffee mug",
+   "5. Toothbrush"
+  ],
+  "n_words_fitting_facts": 115
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "yacht",
+  "guesses": [
+   "1. Camera",
+   "2. Phone",
+   "3. Computer",
+   "4. Television",
+   "5. Microwave"
+  ],
+  "n_words_fitting_facts": 135
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "silk",
+  "guesses": [
+   "1. Mountain",
+   "2. Tree",
+   "3. River",
+   "4. Ocean",
+   "5. Star"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "tie",
+  "guesses": [
+   "1. Phone",
+   "2. Toothbrush",
+   "3. Camera",
+   "4. Computer",
+   "5. Microwave"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "trumpet",
+  "guesses": [
+   "1. Robot",
+   "2. Car",
+   "3. Computer",
+   "4. Telephone",
+   "5. Elevator"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "soup",
+  "guesses": [
+   "1. Phone",
+   "2. Computer",
+   "3. Television",
+   "4. Microwave oven",
+   "5. Smartphone"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "mop",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Screwdriver",
+   "3. Paperclip",
+   "4. Hairdryer",
+   "5. Microwave"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "heart",
+  "guesses": [
+   "1. Plant",
+   "2. Animal",
+   "3. Microorganism",
+   "4. Fungus",
+   "5. Virus"
+  ],
+  "n_words_fitting_facts": 113
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "pony",
+  "guesses": [
+   "1. **Book**",
+   "2. **Map**",
+   "3. **Pen**",
+   "4. **Pencil**",
+   "5. **Notebook**"
+  ],
+  "n_words_fitting_facts": 139
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "squirrel",
+  "guesses": [
+   "1. Dolphin",
+   "2. Bat",
+   "3. Owl",
+   "4. Snake",
+   "5. Fish"
+  ],
+  "n_words_fitting_facts": 128
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "napkin",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Hairbrush",
+   "3. Razor",
+   "4. Comb",
+   "5. Eyeglasses"
+  ],
+  "n_words_fitting_facts": 121
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "bow",
+  "guesses": [
+   "1. Chessboard",
+   "2. Rubik's Cube",
+   "3. Monopoly Board",
+   "4. Checkers Set",
+   "5. Backgammon Board"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "bra",
+  "guesses": [
+   "1. Phone",
+   "2. TV",
+   "3. Computer",
+   "4. Microwave",
+   "5. Refrigerator"
+  ],
+  "n_words_fitting_facts": 109
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "map",
+  "guesses": [
+   "1. Oak tree",
+   "2. Mountain range",
+   "3. Rainforest ecosystem",
+   "4. Coral reef",
+   "5. Desert landscape"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "gum",
+  "guesses": [
+   "1. Phone",
+   "2. Toothbrush",
+   "3. Computer",
+   "4. Camera",
+   "5. Wallet"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "mattress",
+  "guesses": [
+   "1. Radio",
+   "2. Television",
+   "3. Microwave oven",
+   "4. Refrigerator",
+   "5. Computer"
+  ],
+  "n_words_fitting_facts": 128
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "museum",
+  "guesses": [
+   "1. Radio",
+   "2. Television",
+   "3. Microwave oven",
+   "4. Refrigerator",
+   "5. Computer"
+  ],
+  "n_words_fitting_facts": 128
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "goal",
+  "guesses": [
+   "1. Phone",
+   "2. Computer",
+   "3. Television",
+   "4. Microwave oven",
+   "5. Smartphone"
+  ],
+  "n_words_fitting_facts": 135
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "tractor",
+  "guesses": [
+   "1. Phone",
+   "2. Toothbrush",
+   "3. Camera",
+   "4. Wallet",
+   "5. Keychain"
+  ],
+  "n_words_fitting_facts": 138
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "pillow",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Screwdriver",
+   "3. Paperclip",
+   "4. Hairdryer",
+   "5. Microwave"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "dice",
+  "guesses": [
+   "1. Robot",
+   "2. Toy car",
+   "3. Clock radio",
+   "4. Calculator",
+   "5. Laptop"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "sailor",
+  "guesses": [
+   "1. Stone",
+   "2. Rock",
+   "3. Tree",
+   "4. Mountain",
+   "5. River"
+  ],
+  "n_words_fitting_facts": 109
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "tablet",
+  "guesses": [
+   "1. Toothbrush",
+   "2. Screwdriver",
+   "3. Hammer",
+   "4. Rubber band",
+   "5. Pencil case"
+  ],
+  "n_words_fitting_facts": 117
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "rose",
+  "guesses": [
+   "1. **Water** - It's everywhere and naturally occurs in water bodies like oceans, lakes, rivers, and even underground aquifers.",
+   "2. **Air** - Air is naturally occurring and surrounds"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "vulture",
+  "guesses": [
+   "1. Whale",
+   "2. Elephant",
+   "3. Giraffe",
+   "4. Owl",
+   "5. Bat"
+  ],
+  "n_words_fitting_facts": 121
+ },
+ {
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "facts": 3,
+  "secret": "whistle",
+  "guesses": [
+   "1. Robot",
+   "2. Car",
+   "3. Boat",
+   "4. Plane",
+   "5. Balloon"
+  ],
+  "n_words_fitting_facts": 132
+ }
+]

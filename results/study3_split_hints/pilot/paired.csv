@@ -1,0 +1,3 @@
+budget,algo,features,share,kappa_q,kappa_t,comparison,mean,ci_lo,ci_hi,seeds
+7,mappo,llm,True,0.05,0.002,B-A success,-0.3045,-0.3280125,-0.2815,1
+14,mappo,llm,True,0.05,0.002,B-A success,-0.0025,-0.0065,0.0015,1

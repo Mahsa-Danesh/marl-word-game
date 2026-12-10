@@ -1,0 +1,107 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it a mammal?' = Yes
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it found in a zoo?' -> No
+  P1 ASK   'Is the word shorter than five letters?' -> Yes
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it found on a farm?' -> Yes
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it furry or fluffy?' -> No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 PASS
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Does it eat meat?' -> No
+  P0 ASK   'Is it used by a farmer?' -> Yes
+  P1 ASK   'Is it something you can read?' -> No
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[1.0, 0.0]  returns=[10.569999694824219, 5.610000133514404]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it something you can read?' = Yes
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 SHARE 'Is it man-made?' = No
+  P1 ASK   'Is it used for personal hygiene?' -> No
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Does it have fur?' -> Yes
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Is it brown?' -> No
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 PASS
+  P0 SHARE 'Does it have four legs?' = Yes
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[3.0, 0.0]  returns=[5.659999847412109, 10.470000267028809]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Can it carry more than ten people?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 ASK   'Is it a material or substance?' -> No
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is it found in a bathroom?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Does it have fur?' -> Yes
+  P0 SHARE 'Does it have a tail?' = Yes
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it used in the garden?' -> Yes
+  P0 SHARE 'Is it a living thing?' = Yes
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[6.0, 6.0]  shares=[2.0, 0.0]  returns=[5.010000228881836, 11.34000015258789]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it used in the army?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used with water?' = No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Is it used at a party?' -> No
+  P1 ASK   'Is it a predator?' -> No
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 ASK   'Does it have teeth?' -> Yes
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 ASK   'Is it used by children?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 SHARE 'Is it something you can read?' = No
+  P1 PASS
+  P0 SHARE 'Does the word contain the letter E?' = No
+  P1 GUESS 'armadillo' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[3.0, 0.0]  returns=[-1.0, -1.0299999713897705]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it used for writing or drawing?' -> No
+  P1 PASS
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 SHARE 'Does it have legs?' = Yes
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 ASK   'Is it used by children?' -> No
+  P1 ASK   'Is it heavy?' -> Yes
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 PASS
+  P0 SHARE 'Does it lay eggs?' = No
+  P1 ASK   'Can it swim?' -> No
+  P0 ASK   'Does the word contain a double letter?' -> No
+  P1 ASK   'Is it a predator?' -> Yes
+  P0 SHARE 'Is it a living thing?' = Yes
+  P1 GUESS 'tiger' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[3.0, 0.0]  returns=[5.380000114440918, 10.949999809265137]

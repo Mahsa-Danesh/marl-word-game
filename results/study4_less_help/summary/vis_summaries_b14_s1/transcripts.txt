@@ -1,0 +1,176 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 PASS
+  P0 ASK   'Is the secret word related to technology or nature?' -> No
+  P1 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it larger than a hand-held object?' -> No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it found in a forest?' -> No
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 PASS
+  P1 SUMMARY "animal"
+  P0 SUMMARY "living things"
+  P1 PASS
+  P0 SUMMARY "biological entity"
+  P1 ASK   'Is it used by a farmer?' -> Yes
+  P0 SUMMARY "living thing"
+  P1 ASK   'Does the object have living components?' -> Yes
+  P0 PASS
+  P1 SUMMARY "living things"
+  P0 SUMMARY "something alive"
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 SUMMARY "land creature"
+  P1 ASK   'Is the object a soft item?' -> No
+  P0 SUMMARY "non-human animal"
+  P1 GUESS 'cow' -> CORRECT
+  success=True  questions=[6.0, 9.0]  shares=[0.0, 0.0]  returns=[9.550000190734863, 9.420000076293945]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 PASS
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 PASS
+  P1 ASK   'Does it eat meat?' -> No
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the object a living creature?' -> Yes
+  P1 PASS
+  P0 SUMMARY "living things"
+  P1 ASK   'Does the object have living parts?' -> Yes
+  P0 SUMMARY "something alive"
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 SUMMARY "living thing"
+  P1 PASS
+  P0 SUMMARY "animal"
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 SUMMARY "biological entity"
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 SUMMARY "living organism"
+  P1 ASK   'Is it larger than a hand-held object?' -> No
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Is it found on a farm?' -> Yes
+  P0 SUMMARY "natural organism"
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[7.0, 11.0]  shares=[0.0, 0.0]  returns=[9.510000228881836, 9.3100004196167]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it larger than a hand-held object?' -> No
+  P0 ASK   'Is the secret word a tangible object found in a home?' -> No
+  P1 ASK   'Does it refer to a living thing?' -> Yes
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 SUMMARY "not electronic device"
+  P0 SUMMARY "living thing"
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 PASS
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 PASS
+  P1 ASK   'Does the object have living parts?' -> Yes
+  P0 PASS
+  P1 ASK   'Is the secret word related to technology or nature?' -> Yes
+  P0 PASS
+  P1 SUMMARY "something alive"
+  P0 SUMMARY "something alive"
+  P1 SUMMARY "non-human animal"
+  P0 SUMMARY "non-human animal"
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 SUMMARY "biological entity"
+  P1 ASK   'Is it brown?' -> Yes
+  P0 SUMMARY "living organism"
+  P1 ASK   'Is the object used outdoors?' -> Yes
+  P0 PASS
+  P1 SUMMARY "small mammals"
+  P0 SUMMARY "small mammals"
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[2.0, 10.0]  shares=[0.0, 0.0]  returns=[9.829999923706055, 9.34000015258789]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it used by children?' -> No
+  P0 PASS
+  P1 ASK   'Does the object have a food-related meaning?' -> No
+  P0 PASS
+  P1 ASK   'Is the secret word a noun referring to an object or tool?' -> No
+  P0 PASS
+  P1 ASK   'Does it refer to an animal?' -> Yes
+  P0 ASK   'Does it refer to an animal?' -> Yes
+  P1 ASK   'Is the secret word a living organism?' -> Yes
+  P0 SUMMARY "biological entity"
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Does it eat meat?' -> No
+  P0 PASS
+  P1 ASK   'Is the secret word a natural feature or living organism?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 PASS
+  P1 SUMMARY "biological entity"
+  P0 PASS
+  P1 ASK   'Does it live in the jungle?' -> No
+  P0 PASS
+  P1 ASK   'Is it found in the garden?' -> No
+  P0 PASS
+  P1 ASK   'Is the object larger than a donut?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it brown?' -> No
+  P0 PASS
+  P1 GUESS 'moose' -> CORRECT
+  success=True  questions=[2.0, 12.0]  shares=[0.0, 0.0]  returns=[9.859999656677246, 9.210000038146973]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is the secret word related to food?' -> No
+  P0 ASK   'Is the object larger than a mobile phone?' -> Yes
+  P1 ASK   'Is it a household item?' -> No
+  P0 PASS
+  P1 ASK   'Is the object typically used outdoors?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Does it have an "a" in it?' -> No
+  P0 PASS
+  P1 ASK   'Does the object belong to a living creature?' -> Yes
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 PASS
+  P1 SUMMARY "biological entity"
+  P0 SUMMARY "biological entity"
+  P1 ASK   'Is it used for art?' -> Yes
+  P0 PASS
+  P1 ASK   'Does it have wings?' -> No
+  P0 PASS
+  P1 SUMMARY "wild creature"
+  P0 SUMMARY "natural organism"
+  P1 ASK   'Is the object larger than a smartphone?' -> Yes
+  P0 SUMMARY "animal"
+  P1 SUMMARY "mammal"
+  P0 SUMMARY "mammal"
+  P1 GUESS 'tiger' -> CORRECT
+  success=True  questions=[1.0, 10.0]  shares=[0.0, 0.0]  returns=[9.90999984741211, 9.34000015258789]

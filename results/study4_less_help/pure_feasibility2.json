@@ -1,0 +1,338 @@
+[
+ {
+  "dictionary": 1000,
+  "answer_model": "PERFECT (oracle table)",
+  "eps": 0.0,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "PERFECT (oracle table)",
+  "eps": 0.0,
+  "budget": 10,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "PERFECT (oracle table)",
+  "eps": 0.0,
+  "budget": 14,
+  "success_train_words": 0.9485000371932983,
+  "success_test_words": 0.9315000176429749
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.0,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.0,
+  "budget": 10,
+  "success_train_words": 0.004000000189989805,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.0,
+  "budget": 14,
+  "success_train_words": 0.03550000116229057,
+  "success_test_words": 0.02850000187754631
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.1,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.1,
+  "budget": 10,
+  "success_train_words": 0.004000000189989805,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.1,
+  "budget": 14,
+  "success_train_words": 0.03550000116229057,
+  "success_test_words": 0.02850000187754631
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.2,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.2,
+  "budget": 10,
+  "success_train_words": 0.004000000189989805,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.2,
+  "budget": 14,
+  "success_train_words": 0.03550000116229057,
+  "success_test_words": 0.02850000187754631
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.0,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.0,
+  "budget": 10,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.0,
+  "budget": 14,
+  "success_train_words": 0.042500000447034836,
+  "success_test_words": 0.014500000514090061
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.1,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.1,
+  "budget": 10,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.1,
+  "budget": 14,
+  "success_train_words": 0.042500000447034836,
+  "success_test_words": 0.014500000514090061
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.2,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.2,
+  "budget": 10,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 1000,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.2,
+  "budget": 14,
+  "success_train_words": 0.042500000447034836,
+  "success_test_words": 0.014500000514090061
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "PERFECT (oracle table)",
+  "eps": 0.0,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "PERFECT (oracle table)",
+  "eps": 0.0,
+  "budget": 10,
+  "success_train_words": 0.03850000351667404,
+  "success_test_words": 0.036000002175569534
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "PERFECT (oracle table)",
+  "eps": 0.0,
+  "budget": 14,
+  "success_train_words": 1.0,
+  "success_test_words": 1.0
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.0,
+  "budget": 7,
+  "success_train_words": 0.006500000134110451,
+  "success_test_words": 0.02200000174343586
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.0,
+  "budget": 10,
+  "success_train_words": 0.039500001817941666,
+  "success_test_words": 0.02200000174343586
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.0,
+  "budget": 14,
+  "success_train_words": 0.08550000190734863,
+  "success_test_words": 0.09150000661611557
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.1,
+  "budget": 7,
+  "success_train_words": 0.006500000134110451,
+  "success_test_words": 0.02200000174343586
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.1,
+  "budget": 10,
+  "success_train_words": 0.039500001817941666,
+  "success_test_words": 0.02200000174343586
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.1,
+  "budget": 14,
+  "success_train_words": 0.08550000190734863,
+  "success_test_words": 0.09150000661611557
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.2,
+  "budget": 7,
+  "success_train_words": 0.006500000134110451,
+  "success_test_words": 0.02200000174343586
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.2,
+  "budget": 10,
+  "success_train_words": 0.039500001817941666,
+  "success_test_words": 0.02200000174343586
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_15b_prompt",
+  "eps": 0.2,
+  "budget": 14,
+  "success_train_words": 0.08550000190734863,
+  "success_test_words": 0.09150000661611557
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.0,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.0,
+  "budget": 10,
+  "success_train_words": 0.04450000077486038,
+  "success_test_words": 0.05450000241398811
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.0,
+  "budget": 14,
+  "success_train_words": 0.08550000190734863,
+  "success_test_words": 0.07500000298023224
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.1,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.1,
+  "budget": 10,
+  "success_train_words": 0.04450000077486038,
+  "success_test_words": 0.05450000241398811
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.1,
+  "budget": 14,
+  "success_train_words": 0.08550000190734863,
+  "success_test_words": 0.07500000298023224
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.2,
+  "budget": 7,
+  "success_train_words": 0.0,
+  "success_test_words": 0.0
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.2,
+  "budget": 10,
+  "success_train_words": 0.04450000077486038,
+  "success_test_words": 0.05450000241398811
+ },
+ {
+  "dictionary": 256,
+  "answer_model": "am_3b_prompt",
+  "eps": 0.2,
+  "budget": 14,
+  "success_train_words": 0.08550000190734863,
+  "success_test_words": 0.07500000298023224
+ }
+]

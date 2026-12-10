@@ -1,0 +1,112 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 PASS
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it found in a school?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Does it have teeth?' -> No
+  P1 ASK   'Is it furry or fluffy?' -> No
+  P0 ASK   'Is it a reptile?' -> No
+  P1 ASK   'Does the word end with the letter E?' -> No
+  P0 ASK   'Do most people own one?' -> No
+  P1 PASS
+  P0 ASK   'Is it brown?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it a dessert?' -> No
+  P0 PASS
+  success=False  questions=[7.0, 6.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.380000114440918]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it a wild animal?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it a food?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Does the word start with the letter S?' -> Yes
+  P1 ASK   'Is it used for personal hygiene?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Is it used in winter?' -> No
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 PASS
+  P1 PASS
+  P0 GUESS 'skunk' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.440000057220459]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 PASS
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it soft?' -> No
+  P0 ASK   'Is it a material or substance?' -> No
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Is it bigger than a car?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Does it have a pit or stone inside?' -> No
+  P1 ASK   'Is it associated with school?' -> No
+  P0 ASK   'Is the word made of two words?' -> No
+  P1 ASK   'Does it give off heat?' -> No
+  P0 ASK   'Is it found in a garage?' -> No
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it found in a city?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.4600000381469727, -2.430000066757202]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it light in weight?' -> No
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found under the ground?' -> No
+  P0 ASK   'Does it have wings?' -> No
+  P1 ASK   'Does it have a lid?' -> No
+  P0 ASK   'Is it used for writing or drawing?' -> No
+  P1 ASK   'Is it green?' -> No
+  P0 ASK   'Is it an insect?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> No
+  P0 ASK   'Is it light in weight?' -> No
+  P1 ASK   'Is it associated with royalty?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.440000057220459]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it found in an office?' -> No
+  P1 ASK   'Is it associated with school?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it a part of the body?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it found in a garage?' -> No
+  P0 ASK   'Is it a nut or seed?' -> No
+  P1 ASK   'Is it used to carry things?' -> No
+  P0 ASK   'Is it something you can grow?' -> No
+  P1 PASS
+  P0 ASK   'Is it long and thin?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 5.0]  shares=[0.0, 0.0]  returns=[-2.4600000381469727, -2.319999933242798]

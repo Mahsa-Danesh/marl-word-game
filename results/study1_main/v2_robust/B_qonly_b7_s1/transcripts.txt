@@ -1,0 +1,114 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it found in the garden?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it found in the garden?' = No
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 SHARE 'Is it an object made by people?' = No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Is it found in a bedroom?' -> No
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 SHARE 'Is it found in a bedroom?' = No
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Do most people own one?' -> No
+  P1 SHARE 'Is it a living thing?' = No
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 SHARE 'Is it heavy?' = No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it used for work?' -> No
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 PASS
+  success=False  questions=[7.0, 6.0]  shares=[3.0, 4.0]  returns=[-1.2899999618530273, -1.190000057220459]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it used at a party?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 ASK   'Is it used for eating or drinking?' -> No
+  P0 SHARE 'Is it something you can read?' = Yes
+  P1 SHARE 'Is it used for eating or drinking?' = No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it used in a restaurant?' -> No
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it found indoors?' -> No
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it alive at some point of its life?' -> Yes
+  P1 SHARE 'Is it found indoors?' = No
+  P0 SHARE 'Is it used by children?' = Yes
+  P1 ASK   'Is there usually more than one of it?' -> Yes
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[2.0, 3.0]  returns=[11.470000267028809, 11.390000343322754]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Do most people own one?' -> No
+  P0 SHARE 'Is it man-made?' = No
+  P1 SHARE 'Do most people own one?' = No
+  P0 ASK   'Can it be folded?' -> No
+  P1 ASK   'Is it associated with school?' -> No
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 SHARE 'Is it found indoors?' = No
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 SHARE 'Is it used for fun?' = Yes
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Is it used with water?' = No
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 PASS
+  success=False  questions=[7.0, 6.0]  shares=[3.0, 4.0]  returns=[-0.7300000190734863, -1.5800000429153442]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it something you can plant?' -> No
+  P0 ASK   'Is it light in weight?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 SHARE 'Is it light in weight?' = No
+  P1 ASK   'Is it used in the garden?' -> No
+  P0 ASK   'Is it found in a city?' -> No
+  P1 SHARE 'Is it used in the garden?' = No
+  P0 SHARE 'Is it found in a city?' = No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it brown?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 SHARE 'Is it brown?' = No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it something you can read?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 SHARE 'Is it something you can read?' = No
+  P0 ASK   'Is it used in summer?' -> No
+  P1 PASS
+  success=False  questions=[7.0, 6.0]  shares=[3.0, 4.0]  returns=[-1.0700000524520874, -1.3300000429153442]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 SHARE 'Is it used for fun?' = Yes
+  P0 ASK   'Is it associated with fairy tales or magic?' -> No
+  P1 ASK   'Is it found in a kitchen?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 SHARE 'Can you hold it in one hand?' = No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Is it something you can read?' -> No
+  P0 ASK   'Is it used for work?' -> No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is it a natural material?' -> No
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 SHARE 'Is there usually more than one of it?' = No
+  P0 SHARE 'Do people use it every day?' = No
+  P1 SHARE 'Is it found in a kitchen?' = No
+  P0 PASS
+  success=False  questions=[7.0, 6.0]  shares=[3.0, 4.0]  returns=[-1.4199999570846558, -1.2300000190734863]

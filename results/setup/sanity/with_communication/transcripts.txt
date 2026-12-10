@@ -1,0 +1,50 @@
+=== episode 0: hidden word = 'w0', starter = P0 ===
+  P0 ASK   'Is bit 0 set?' -> No
+  P1 ASK   'Is bit 3 set?' -> No
+  P0 ASK   'Is bit 1 set?' -> No
+  P1 ASK   'Is bit 2 set?' -> No
+  P0 SHARE 'Is bit 0 set?' = No
+  P1 SHARE 'Is bit 3 set?' = No
+  P0 SHARE 'Is bit 1 set?' = No
+  P1 GUESS 'w0' -> CORRECT
+  success=True  questions=[2.0, 2.0]  shares=[2.0, 1.0]  returns=[9.859999656677246, 9.869999885559082]
+=== episode 1: hidden word = 'w1', starter = P1 ===
+  P1 ASK   'Is bit 3 set?' -> No
+  P0 ASK   'Is bit 0 set?' -> Yes
+  P1 ASK   'Is bit 2 set?' -> No
+  P0 ASK   'Is bit 1 set?' -> No
+  P1 SHARE 'Is bit 3 set?' = No
+  P0 SHARE 'Is bit 0 set?' = Yes
+  P1 SHARE 'Is bit 2 set?' = No
+  P0 GUESS 'w1' -> CORRECT
+  success=True  questions=[2.0, 2.0]  shares=[1.0, 2.0]  returns=[9.869999885559082, 9.859999656677246]
+=== episode 2: hidden word = 'w2', starter = P0 ===
+  P0 ASK   'Is bit 0 set?' -> No
+  P1 ASK   'Is bit 2 set?' -> No
+  P0 ASK   'Is bit 1 set?' -> Yes
+  P1 ASK   'Is bit 3 set?' -> No
+  P0 SHARE 'Is bit 0 set?' = No
+  P1 SHARE 'Is bit 3 set?' = No
+  P0 SHARE 'Is bit 1 set?' = Yes
+  P1 GUESS 'w2' -> CORRECT
+  success=True  questions=[2.0, 2.0]  shares=[2.0, 1.0]  returns=[9.859999656677246, 9.869999885559082]
+=== episode 3: hidden word = 'w3', starter = P1 ===
+  P1 ASK   'Is bit 2 set?' -> No
+  P0 ASK   'Is bit 0 set?' -> Yes
+  P1 ASK   'Is bit 3 set?' -> No
+  P0 ASK   'Is bit 1 set?' -> Yes
+  P1 SHARE 'Is bit 3 set?' = No
+  P0 SHARE 'Is bit 0 set?' = Yes
+  P1 SHARE 'Is bit 2 set?' = No
+  P0 GUESS 'w3' -> CORRECT
+  success=True  questions=[2.0, 2.0]  shares=[1.0, 2.0]  returns=[9.869999885559082, 9.859999656677246]
+=== episode 4: hidden word = 'w4', starter = P0 ===
+  P0 ASK   'Is bit 0 set?' -> No
+  P1 ASK   'Is bit 3 set?' -> No
+  P0 ASK   'Is bit 1 set?' -> No
+  P1 ASK   'Is bit 2 set?' -> Yes
+  P0 SHARE 'Is bit 0 set?' = No
+  P1 SHARE 'Is bit 3 set?' = No
+  P0 SHARE 'Is bit 1 set?' = No
+  P1 GUESS 'w4' -> CORRECT
+  success=True  questions=[2.0, 2.0]  shares=[2.0, 1.0]  returns=[9.859999656677246, 9.869999885559082]

@@ -1,0 +1,102 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it found in a school?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 SHARE 'Is it found in a school?' = No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Can you eat it?' -> No
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 ASK   'Is it found on a farm?' -> Yes
+  P1 SHARE 'Is it used for work?' = No
+  P0 ASK   'Does it have teeth?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it a dessert?' -> No
+  P0 GUESS 'pony' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[1.0, 3.0]  returns=[0.03999999910593033, 0.4699999988079071]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it used at a party?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a plant?' -> No
+  P0 PASS
+  P1 ASK   'Does it have legs?' -> Yes
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Does it have wings?' -> No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Does it have a face?' -> Yes
+  P0 ASK   'Is it alive at some point of its life?' -> Yes
+  P1 GUESS 'opossum' -> wrong
+  success=False  questions=[5.0, 7.0]  shares=[0.0, 0.0]  returns=[1.2300000190734863, -0.7400000095367432]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Do most people own one?' -> No
+  P0 PASS
+  P1 SHARE 'Do most people own one?' = No
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 ASK   'Is it used on a farm?' -> No
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it eat meat?' -> No
+  P1 ASK   'Does it have a face?' -> Yes
+  P0 ASK   'Is it soft?' -> No
+  P1 ASK   'Does it live in the jungle?' -> No
+  P0 ASK   'Is it a wild animal?' -> Yes
+  P1 ASK   'Does it live in Africa?' -> No
+  P0 PASS
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 SHARE 'Is it a mammal?' = Yes
+  P0 GUESS 'panda' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 2.0]  returns=[1.0199999809265137, 0.20000000298023224]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it something you can plant?' -> No
+  P0 PASS
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 PASS
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 SHARE 'Is it a mammal?' = Yes
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it brown?' -> No
+  P1 ASK   'Is it heavy?' -> Yes
+  P0 ASK   'Is it found in a forest?' -> Yes
+  P1 ASK   'Does it eat meat?' -> No
+  P0 ASK   'Does it live in Africa?' -> No
+  P1 ASK   'Does it live in cold places?' -> Yes
+  P0 ASK   'Is it alive?' -> No
+  P1 GUESS 'moose' -> CORRECT
+  success=True  questions=[6.0, 7.0]  shares=[0.0, 1.0]  returns=[1.7100000381469727, 11.65999984741211]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it something you can plant?' -> No
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 SHARE 'Is it used for fun?' = Yes
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found in a forest?' -> Yes
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Does it eat meat?' -> Yes
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 ASK   'Does it live in the jungle?' -> Yes
+  P0 SHARE 'Can you hold it in one hand?' = No
+  P1 GUESS 'panther' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[1.0, 1.0]  returns=[2.990000009536743, -1.8700000047683716]

@@ -1,0 +1,114 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object larger than a stapler?' -> No
+  P1 ASK   'Is it something you can read?' -> No
+  P0 SHARE 'Is the object larger than a stapler?' = No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 ASK   'Is the secret word an animal?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 ASK   'Does it have teeth?' -> No
+  P1 ASK   'Is the secret word larger than a pill?' -> Yes
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 SHARE 'Does it have a tail?' = Yes
+  P0 ASK   'Can it swim?' -> No
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Is the secret word a living creature?' -> No
+  P1 ASK   'Are any of the items living organisms?' -> Yes
+  P0 SHARE 'Is the secret word an animal?' = Yes
+  P1 ASK   'Does it smell strong?' -> Yes
+  P0 GUESS 'finch' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[3.0, 2.0]  returns=[-0.4000000059604645, -0.009999999776482582]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 ASK   'Are any of these words related to food?' -> No
+  P0 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Is the secret word a living organism?' -> No
+  P1 ASK   'Is the secret word a noun referring to a living organism?' -> Yes
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 ASK   'Does it have four legs?' -> Yes
+  P0 SHARE 'Is it an animal?' = Yes
+  P1 SHARE 'Does it have four legs?' = Yes
+  P0 ASK   'Is it used by a farmer?' -> Yes
+  P1 SHARE 'Is the secret word a noun referring to a living organism?' = Yes
+  P0 ASK   'Is it a farm animal?' -> Yes
+  P1 ASK   'Is the object larger than a tennis ball?' -> No
+  P0 SHARE 'Is it a farm animal?' = Yes
+  P1 ASK   'Is the secret word larger than a pill?' -> No
+  P0 ASK   'Is it soft?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used by a farmer?' = Yes
+  P1 GUESS 'mule' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[3.0, 2.0]  returns=[0.7300000190734863, -0.6800000071525574]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Does the object naturally occur in nature?' -> Yes
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the secret word a natural feature or living organism?' -> Yes
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 SHARE 'Is the secret word a natural feature or living organism?' = Yes
+  P0 ASK   'Is the object a living organism?' -> Yes
+  P1 ASK   'Is it used in summer?' -> No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 ASK   'Is it something you can grow?' -> No
+  P1 ASK   'Does the object belong to a living creature?' -> Yes
+  P0 ASK   'Is it associated with the beach?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Does it have four legs?' -> Yes
+  P0 SHARE 'Does it have a face?' = Yes
+  P1 SHARE 'Does it have four legs?' = Yes
+  P0 SHARE 'Is it something you can grow?' = No
+  P1 SHARE 'Does the object belong to a living creature?' = Yes
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[3.0, 3.0]  returns=[11.5, 11.399999618530273]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it a household item?' -> No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Does the object involve nature in some way?' -> Yes
+  P0 SHARE 'Is it used for entertainment?' = Yes
+  P1 ASK   'Is it used in summer?' -> No
+  P0 ASK   'Is the secret word associated with a living creature?' -> Yes
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 ASK   'Does it have a tail?' -> No
+  P0 SHARE 'Is the secret word associated with a living creature?' = Yes
+  P1 SHARE 'Does it have a tail?' = No
+  P0 ASK   'Is the object a living animal?' -> Yes
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 ASK   'Does it have four legs?' -> Yes
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 SHARE 'Does it have four legs?' = Yes
+  P0 ASK   'Is it wet?' -> No
+  P1 SHARE 'Does the object involve nature in some way?' = Yes
+  P0 GUESS 'bear' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[2.0, 3.0]  returns=[-0.4399999976158142, -0.3799999952316284]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 ASK   'Is it used in a restaurant?' -> No
+  P0 ASK   'Is the secret word a noun referring to a living organism?' -> Yes
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Is the secret word an animal?' -> Yes
+  P1 SHARE 'Is it an animal?' = Yes
+  P0 ASK   'Does it have teeth?' -> Yes
+  P1 ASK   'Is the secret word related to technology or nature?' -> Yes
+  P0 SHARE 'Does it have teeth?' = Yes
+  P1 SHARE 'Is the secret word related to technology or nature?' = Yes
+  P0 ASK   'Is the secret word a living thing?' -> Yes
+  P1 ASK   'Is the object larger than a stapler?' -> Yes
+  P0 SHARE 'Is the secret word a living thing?' = Yes
+  P1 ASK   'Is it bigger than a person?' -> Yes
+  P0 ASK   'Is it alive?' -> No
+  P1 ASK   'Is it heavy?' -> Yes
+  P0 ASK   'Can it swim?' -> No
+  P1 ASK   'Is it salty?' -> No
+  P0 SHARE 'Is the secret word an animal?' = Yes
+  P1 SHARE 'Is it bigger than a person?' = Yes
+  P0 GUESS 'tiger' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[3.0, 3.0]  returns=[11.729999542236328, 11.84000015258789]

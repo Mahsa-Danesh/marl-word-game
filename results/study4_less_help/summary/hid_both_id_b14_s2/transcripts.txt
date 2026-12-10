@@ -1,0 +1,212 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 ASK   'Is the secret word related to technology or nature?' -> No
+  P0 ASK   'Is it used by a farmer?' -> Yes
+  P1 SHARE 'Is the secret word related to technology or nature?' = No
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 ASK   'Is the secret word a tangible object found in a home?' -> No
+  P0 SHARE 'Is it used for cooking?' = No
+  P1 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 SHARE 'Is the object a solid item you can hold in one hand?' = No
+  P1 SHARE 'Is it something you see every day?' = No
+  P0 ASK   'Is it used for work?' -> No
+  P1 SHARE 'Is the secret word a tangible object found in a home?' = No
+  P0 SHARE 'Is it used for work?' = No
+  P1 ASK   'Are any of the words related to plants?' -> No
+  P0 SHARE 'Is it used by a farmer?' = Yes
+  P1 ASK   'Is it used in a restaurant?' -> No
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 ASK   'Does it have an "e" in it?' -> No
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 SHARE 'Is it a symbol of something?' = No
+  P1 SHARE 'Does it have an "e" in it?' = No
+  P0 ASK   'Do most people own one?' -> No
+  P1 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P0 SHARE 'Do most people own one?' = No
+  P1 SHARE 'Is it used in a restaurant?' = No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used in a sport?' -> No
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is the object used outdoors?' -> No
+  P0 SUMMARY "land mammal"
+  P1 ASK   'Does it have water associated with its use?' -> No
+  P0 SUMMARY "farm-related"
+  P1 ASK   'Is it soft?' -> No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it heavy?' -> No
+  P0 SHARE 'Is it used by children?' = Yes
+  P1 GUESS NOW -> CORRECT
+  success=True  questions=[9.0, 14.0]  shares=[9.0, 5.0]  returns=[9.25, 8.960000038146973]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P1 ASK   'Does it have an "a" in it?' -> No
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 SHARE 'Does it have an "a" in it?' = No
+  P0 ASK   'Is it something you see every day?' -> No
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 SHARE 'Does the object have a living organism associated with it?' = Yes
+  P1 ASK   'Does it have an "e" in it?' -> Yes
+  P0 SHARE 'Does it have an "a" in it?' = No
+  P1 ASK   'Is the object larger than a smartphone?' -> No
+  P0 SHARE 'Is it something you see every day?' = No
+  P1 SHARE 'Does it have an "e" in it?' = Yes
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 ASK   'Is the object larger than a stapler?' -> No
+  P0 SHARE 'Is it used for fun?' = Yes
+  P1 ASK   'Is the secret word associated with a natural tree?' -> No
+  P0 ASK   'Is the secret word a household object?' -> No
+  P1 ASK   'Does the object have air-related uses?' -> No
+  P0 ASK   'Is it soft?' -> No
+  P1 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P0 SHARE 'Is it soft?' = No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 PASS
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 PASS
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 PASS
+  P1 SHARE 'Is the secret word a tangible object you can touch?' = No
+  P0 PASS
+  P1 ASK   'Is it alive?' -> No
+  P0 ASK   'Is the secret word larger than a pill?' -> No
+  P1 SHARE 'Does the object have air-related uses?' = No
+  P0 SHARE 'Is the secret word larger than a pill?' = No
+  P1 ASK   'Is the object associated with outdoor activities?' -> Yes
+  P0 SUMMARY "not electronic device"
+  P1 ASK   'Is it heavy?' -> No
+  P0 SUMMARY "not a fish"
+  P1 GUESS NOW -> CORRECT
+  success=True  questions=[7.0, 13.0]  shares=[6.0, 6.0]  returns=[9.40999984741211, 9.020000457763672]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is it larger than a hand-held object?' -> No
+  P1 ASK   'Does the object belong to a living creature?' -> Yes
+  P0 SHARE 'Is it larger than a hand-held object?' = No
+  P1 ASK   'Does it have a P?' -> No
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 SHARE 'Does it have a P?' = No
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 SHARE 'Is the object a solid item you can hold in one hand?' = No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 SHARE 'Is the secret word a common household item?' = No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 ASK   'Is the object associated with outdoor activities?' -> Yes
+  P0 SHARE 'Does it have an "e" in it?' = Yes
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Does it have teeth?' -> Yes
+  P1 SHARE 'Is the object associated with outdoor activities?' = Yes
+  P0 SHARE 'Does it have teeth?' = Yes
+  P1 SHARE 'Is it something you see every day?' = No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the object have living components?' -> Yes
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 SUMMARY "natural element or creature"
+  P1 ASK   'Is it man-made?' -> No
+  P0 SUMMARY "four-legged creature"
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 SUMMARY "farmed or wild animal"
+  P1 ASK   'Is it used in medicine or health care?' -> No
+  P0 ASK   'Is the object related to food preparation or consumption?' -> No
+  P1 SHARE 'Is it man-made?' = No
+  P0 SHARE 'Is the object related to food preparation or consumption?' = No
+  P1 ASK   'Is it flexible?' -> No
+  P0 SUMMARY "small mammals"
+  P1 ASK   'Is the secret word related to a home or outdoor item?' -> No
+  P0 PASS
+  P1 GUESS NOW -> CORRECT
+  success=True  questions=[8.0, 14.0]  shares=[8.0, 6.0]  returns=[9.260000228881836, 9.010000228881836]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is the object a soft item?' -> No
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 ASK   'Is the object used outdoors?' -> No
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 ASK   'Does the object have a food-related meaning?' -> No
+  P0 SHARE 'Is it heavy?' = Yes
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 SHARE 'Does the object have a food-related meaning?' = No
+  P0 SHARE 'Is it a symbol of something?' = No
+  P1 SHARE 'Is the object used outdoors?' = No
+  P0 SHARE 'Can you hold it in one hand?' = No
+  P1 SHARE 'Is it used with water?' = No
+  P0 ASK   'Does it have leaves?' -> No
+  P1 ASK   'Does it have an "a" in it?' -> No
+  P0 SHARE 'Does it have leaves?' = No
+  P1 ASK   'Is the object used indoors?' -> No
+  P0 ASK   'Is the object larger than a tennis ball?' -> Yes
+  P1 SHARE 'Does it have an "a" in it?' = No
+  P0 SHARE 'Is the object larger than a tennis ball?' = Yes
+  P1 ASK   'Is the secret word a tangible object found in a home?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 SUMMARY "not a fish"
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 ASK   'Is the secret word a household item?' -> No
+  P1 ASK   'Does it have a P?' -> No
+  P0 SHARE 'Is the secret word a household item?' = No
+  P1 SHARE 'Does it have a P?' = No
+  P0 SUMMARY "not electronic device"
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Is it used for work?' -> No
+  P1 ASK   'Does it have buttons?' -> No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it used for eating or drinking?' -> No
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 ASK   'Is it something you can ride?' -> No
+  P0 SHARE 'Is it used for work?' = No
+  P1 GUESS NOW -> wrong
+  success=False  questions=[9.0, 13.0]  shares=[9.0, 7.0]  returns=[-2.7300000190734863, -2.950000047683716]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Does it have leaves?' -> No
+  P1 ASK   'Is it used in a game?' -> Yes
+  P0 SHARE 'Does it have leaves?' = No
+  P1 ASK   'Is the secret word a noun referring to an object or tool?' -> No
+  P0 ASK   'Is it used in a sport?' -> No
+  P1 ASK   'Does it have water-related uses?' -> No
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 SHARE 'Is it used in a sport?' = No
+  P1 SHARE 'Is it used with water?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it used by children?' -> No
+  P1 SHARE 'Is it used in a game?' = Yes
+  P0 SHARE 'Is it used by children?' = No
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 ASK   'Is the secret word larger than a pill?' -> Yes
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 SHARE 'Is the secret word a noun referring to an object or tool?' = No
+  P0 SHARE 'Does it have an "a" in it?' = No
+  P1 ASK   'Is the object larger than a stapler?' -> Yes
+  P0 ASK   'Is it larger than a hand-held object?' -> Yes
+  P1 ASK   'Does it have an "e" in it?' -> No
+  P0 SHARE 'Is it larger than a hand-held object?' = Yes
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 SHARE 'Is there usually more than one of it?' = No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 SUMMARY "something alive"
+  P1 SHARE 'Is it something you see every day?' = No
+  P0 ASK   'Is it man-made?' -> No
+  P1 SHARE 'Is there usually more than one of it?' = No
+  P0 ASK   'Is the secret word related to technology or nature?' -> Yes
+  P1 ASK   'Does the object involve nature in some way?' -> Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is the object associated with a living creature?' -> Yes
+  P0 SHARE 'Is the secret word related to technology or nature?' = Yes
+  P1 ASK   'Does it have a P?' -> No
+  P0 SUMMARY "living organism"
+  P1 GUESS NOW -> wrong
+  success=False  questions=[10.0, 13.0]  shares=[8.0, 6.0]  returns=[-2.799999952316284, -2.9800000190734863]

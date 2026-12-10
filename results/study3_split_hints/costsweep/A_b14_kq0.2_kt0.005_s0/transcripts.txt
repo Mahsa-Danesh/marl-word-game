@@ -1,0 +1,156 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 PASS
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 PASS
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 PASS
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 PASS
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 PASS
+  P1 SHARE 'Does the word contain the letter E?' = No
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 ASK   'Is it a living thing?' -> No
+  P0 SHARE 'Does the word contain a double letter?' = Yes
+  P1 SHARE 'Is it a living thing?' = No
+  P0 PASS
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 PASS
+  P1 SHARE 'Is it something you see every day?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it used for music?' -> No
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 ASK   'Is it heavy?' -> No
+  P0 PASS
+  P1 SHARE 'Is it heavy?' = No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it a food?' -> No
+  P0 SHARE 'Is it man-made?' = No
+  P1 ASK   'Is it used in the rain?' -> No
+  P0 PASS
+  P1 ASK   'Is it a farm animal?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it associated with fairy tales or magic?' -> No
+  P0 PASS
+  P1 GUESS 'cow' -> CORRECT
+  success=True  questions=[3.0, 11.0]  shares=[3.0, 6.0]  returns=[9.199999809265137, 7.199999809265137]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it man-made?' = No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 PASS
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a wild animal?' -> No
+  P0 PASS
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[1.0, 8.0]  shares=[1.0, 1.0]  returns=[9.739999771118164, 8.100000381469727]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you lift it easily?' -> No
+  P0 PASS
+  P1 SHARE 'Can you lift it easily?' = No
+  P0 PASS
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it used with water?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 PASS
+  P1 ASK   'Does it have legs?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it brown?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[0.0, 8.0]  shares=[0.0, 1.0]  returns=[10.0, 8.100000381469727]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it light in weight?' -> No
+  P0 PASS
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 PASS
+  P1 ASK   'Is it found indoors?' -> No
+  P0 PASS
+  P1 SHARE 'Does the word start with a vowel?' = No
+  P0 PASS
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a predator?' -> No
+  P0 PASS
+  P1 ASK   'Does it have teeth?' -> Yes
+  P0 PASS
+  P1 SHARE 'Is it a predator?' = No
+  P0 PASS
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 SHARE 'Is it light in weight?' = No
+  P0 PASS
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 PASS
+  P1 ASK   'Is the word longer than six letters?' -> No
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 PASS
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 PASS
+  P1 ASK   'Does it have horns or antlers?' -> Yes
+  P0 PASS
+  P1 GUESS 'moose' -> CORRECT
+  success=True  questions=[0.0, 12.0]  shares=[0.0, 3.0]  returns=[10.0, 7.099999904632568]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 PASS
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it used for art?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it made of leather?' -> Yes
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 GUESS 'tiger' -> CORRECT
+  success=True  questions=[0.0, 7.0]  shares=[0.0, 0.0]  returns=[10.0, 8.380000114440918]

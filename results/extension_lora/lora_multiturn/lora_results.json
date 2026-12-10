@@ -1,0 +1,85 @@
+{
+  "config": {
+    "player": "Qwen/Qwen2.5-0.5B-Instruct",
+    "oracle": "Qwen/Qwen2.5-1.5B-Instruct",
+    "player_device": "cuda:0",
+    "oracle_device": "cuda:1",
+    "device_all": null,
+    "n_words": 200,
+    "k": 12,
+    "steps": 200,
+    "states_per_step": 8,
+    "group": 8,
+    "lr": 2e-05,
+    "kl": 0.02,
+    "rank": 16,
+    "eval_states": 64,
+    "eval_every": 25,
+    "seed": 0,
+    "multi_turn": true,
+    "turns": 3,
+    "out": "results/lora_multiturn"
+  },
+  "trainable_params": 2162688,
+  "total_params": 496195456,
+  "bank": {
+    "bank_random": 0.05989583333333332,
+    "bank_best_of_8": 0.31770833333333326
+  },
+  "frozen_player": {
+    "reward": -0.19661458333333337,
+    "split_quality_valid": 0.046948356807511735,
+    "valid_rate": 0.5546875,
+    "unique_rate": 1.0
+  },
+  "lora_player": {
+    "reward": 0.6744791666666666,
+    "split_quality_valid": 0.6744791666666666,
+    "valid_rate": 1.0,
+    "unique_rate": 0.03515625
+  },
+  "multi_turn_eval": {
+    "lora": {
+      "split_per_turn": [
+        0.6796875,
+        0.6673566017316018,
+        0.5410342261904763
+      ],
+      "split_mean": 0.6293594426406927,
+      "words_left": 2.25,
+      "distinct_questions": 1.0
+    },
+    "frozen": {
+      "split_per_turn": [
+        0.0,
+        -0.052083333333333336,
+        -0.08309659090909091
+      ],
+      "split_mean": -0.04505997474747475,
+      "words_left": 11.453125,
+      "distinct_questions": 0.796875
+    },
+    "bank_random": {
+      "split_per_turn": [
+        0.04947916666666666,
+        0.0527935606060606,
+        0.06131628787878787
+      ],
+      "split_mean": 0.05452967171717171,
+      "words_left": 10.71875,
+      "distinct_questions": 1.0
+    },
+    "bank_best_of_8": {
+      "split_per_turn": [
+        0.28124999999999994,
+        0.2778814935064935,
+        0.26244814213564216
+      ],
+      "split_mean": 0.27385987854737853,
+      "words_left": 5.203125,
+      "distinct_questions": 1.0
+    }
+  },
+  "train_time_s": 363.58758306503296,
+  "oracle_calls": 74369
+}

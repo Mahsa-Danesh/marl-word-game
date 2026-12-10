@@ -1,0 +1,115 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it found under the ground?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 PASS
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it made of leather?' -> No
+  P1 ASK   'Is it eaten for breakfast?' -> No
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 ASK   'Is it hard?' -> No
+  P1 ASK   'Is it associated with royalty?' -> No
+  P0 ASK   'Is it something you can climb?' -> No
+  P1 ASK   'Is it used to tie or fasten things?' -> No
+  P0 PASS
+  P1 ASK   'Is it valuable or expensive?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.450000047683716]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the word longer than six letters?' -> No
+  P0 ASK   'Is it a wild animal?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it a food?' -> No
+  P1 ASK   'Is it used for art?' -> No
+  P0 ASK   'Does the word start with the letter B?' -> No
+  P1 ASK   'Is it used for personal hygiene?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Is it something children are afraid of?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.450000047683716]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it eat meat?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it soft?' -> No
+  P0 ASK   'Is it white?' -> No
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is it used to carry things?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Is it a pet?' -> No
+  P0 ASK   'Is it blue?' -> No
+  P1 ASK   'Is it striped or spotted?' -> No
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it colorful?' -> No
+  P0 PASS
+  P1 ASK   'Is it used for transport?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.430000066757202]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Does the word start with a vowel?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it used in the army?' -> No
+  P1 ASK   'Does it have moving parts?' -> No
+  P0 ASK   'Is it something you can ride?' -> No
+  P1 ASK   'Is it used for transport?' -> No
+  P0 ASK   'Is it an insect?' -> No
+  P1 ASK   'Is it used at a party?' -> No
+  P0 ASK   'Is it used to dig?' -> No
+  P1 ASK   'Is it a condiment or sauce?' -> No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Is it salty?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.440000057220459]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it found in the sky?' -> No
+  P1 ASK   'Is it used for reading?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it found in a garage?' -> No
+  P0 ASK   'Is it used by children?' -> No
+  P1 ASK   'Is it an amphibian?' -> No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Is it brown?' -> No
+  P1 ASK   'Is it found in a kitchen?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.430000066757202, -2.440000057220459]

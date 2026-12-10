@@ -1,0 +1,60 @@
+=== episode 0: hidden word = 'w0', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 1: hidden word = 'w1', starter = P1 ===
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 2: hidden word = 'w2', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 3: hidden word = 'w3', starter = P1 ===
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 4: hidden word = 'w4', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]

@@ -1,0 +1,108 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 ASK   'Can you lift it easily?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it used for transport?' -> No
+  P0 ASK   'Is it a vegetable?' -> No
+  P1 PASS
+  P0 ASK   'Is it used for travel?' -> No
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 ASK   'Does it have feathers?' -> No
+  P1 ASK   'Is it found on a beach?' -> No
+  P0 ASK   'Do most people own one?' -> No
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it used for opening or closing things?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.450000047683716]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Does it have a seat?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it a part of a car?' -> No
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Does the word start with the letter S?' -> Yes
+  P1 ASK   'Do most people own one?' -> No
+  P0 ASK   'Is it a vegetable?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it used for travel?' -> No
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 ASK   'Can it hold liquid?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.450000047683716]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it a dessert?' -> No
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Does it have a motor?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 ASK   'Is it a material or substance?' -> No
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 ASK   'Is it a baked good?' -> No
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 PASS
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 ASK   'Is it used to hold food?' -> No
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[5.0, 5.0]  shares=[0.0, 0.0]  returns=[9.680000305175781, 9.680000305175781]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does it grow in the ground?' -> No
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Does it grow in the ground?' -> No
+  P0 ASK   'Is it a plant?' -> No
+  P1 PASS
+  P0 ASK   'Is it red when ripe?' -> No
+  P1 ASK   'Is it used in a restaurant?' -> No
+  P0 ASK   'Is it an internal organ?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> No
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you can wear?' -> No
+  P1 ASK   'Is it used by children?' -> No
+  P0 PASS
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it used in a game?' -> Yes
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.450000047683716]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Do people live in it?' -> No
+  P1 ASK   'Is it a part of a car?' -> No
+  P0 PASS
+  P1 ASK   'Does it need to be plugged in?' -> No
+  P0 ASK   'Is it a drink?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 PASS
+  P1 ASK   'Is it a material or substance?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 ASK   'Is it a nut or seed?' -> No
+  P1 ASK   'Is it something you can climb?' -> No
+  P0 ASK   'Is it a kitchen item?' -> No
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Does it have feathers?' -> No
+  P1 PASS
+  P0 ASK   'Does it have strings?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[-2.440000057220459, -2.450000047683716]

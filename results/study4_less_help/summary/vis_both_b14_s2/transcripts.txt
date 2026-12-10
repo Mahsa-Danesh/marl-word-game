@@ -1,0 +1,175 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you can read?' -> No
+  P1 PASS
+  P0 SHARE 'Is it something you can read?' = No
+  P1 PASS
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it larger than a hand-held object?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 PASS
+  P0 SUMMARY "animal"
+  P1 PASS
+  P0 SUMMARY "not electronic device"
+  P1 SUMMARY "animal"
+  P0 ASK   'Is the secret word a living organism?' -> No
+  P1 PASS
+  P0 ASK   'Does it smell strong?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is the object associated with outdoor activities?' -> Yes
+  P1 PASS
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[10.0, 0.0]  shares=[1.0, 0.0]  returns=[9.3100004196167, 10.0]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does the object involve animal life?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 PASS
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 SUMMARY "not electronic device"
+  P1 SUMMARY "not electronic device"
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 PASS
+  P0 SUMMARY "living thing"
+  P1 PASS
+  P0 SUMMARY "biological entity"
+  P1 SUMMARY "living thing"
+  P0 SUMMARY "something alive"
+  P1 PASS
+  P0 ASK   'Does it have teeth?' -> No
+  P1 SUMMARY "something alive"
+  P0 SUMMARY "animal"
+  P1 SUMMARY "living organism"
+  P0 ASK   'Is the object larger than a stapler?' -> No
+  P1 PASS
+  P0 SUMMARY "living organism"
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 SUMMARY "animal"
+  P0 ASK   'Is the secret word larger than a pill?' -> No
+  P1 PASS
+  P0 SUMMARY "land mammal"
+  P1 SUMMARY "land mammal"
+  P0 SHARE 'Is the object larger than a stapler?' = No
+  P1 SUMMARY "land creature"
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[8.0, 0.0]  shares=[1.0, 0.0]  returns=[9.40999984741211, 9.960000038146973]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 SHARE 'Is the secret word a common household item?' = No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Are any of the words living things?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 SUMMARY "four-legged creature"
+  P1 SUMMARY "animal"
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 SUMMARY "non-human animal"
+  P1 SUMMARY "four-legged creature"
+  P0 ASK   'Does it have an "a" in it?' -> Yes
+  P1 SUMMARY "non-human animal"
+  P0 ASK   'Is the object larger than a mobile phone?' -> No
+  P1 SUMMARY "not electronic device"
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it brown?' -> Yes
+  P1 PASS
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[10.0, 1.0]  shares=[1.0, 1.0]  returns=[9.319999694824219, 9.899999618530273]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used for cooking?' = No
+  P1 PASS
+  P0 ASK   'Does the object involve animal life?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is the secret word a living creature?' -> Yes
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Is it used with water?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used with water?' = No
+  P1 PASS
+  P0 SUMMARY "natural organism"
+  P1 SUMMARY "not a fish"
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 SUMMARY "natural organism"
+  P0 ASK   'Is the secret word a natural feature or living organism?' -> Yes
+  P1 SUMMARY "not electronic device"
+  P0 ASK   'Are any of these words related to birds?' -> No
+  P1 PASS
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 PASS
+  P0 ASK   'Does the object have living parts?' -> No
+  P1 PASS
+  P0 ASK   'Is the object larger than a smartphone?' -> Yes
+  P1 PASS
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[12.0, 1.0]  shares=[2.0, 1.0]  returns=[9.180000305175781, 9.90999984741211]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is the object used primarily for making or serving food?' -> No
+  P1 PASS
+  P0 SHARE 'Is the object used primarily for making or serving food?' = No
+  P1 PASS
+  P0 ASK   'Is the object a tool or a household item?' -> No
+  P1 ASK   'Is the object typically used outdoors?' -> No
+  P0 SHARE 'Is the object a tool or a household item?' = No
+  P1 PASS
+  P0 ASK   'Is the object associated with a living creature?' -> Yes
+  P1 ASK   'Does it have an "a" in it?' -> No
+  P0 ASK   'Is the secret word associated with a living creature?' -> Yes
+  P1 SHARE 'Is the object typically used outdoors?' = No
+  P0 ASK   'Is it a predator?' -> Yes
+  P1 SHARE 'Does it have an "a" in it?' = No
+  P0 SUMMARY "living thing"
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it have teeth?' -> Yes
+  P1 PASS
+  P0 SUMMARY "living things"
+  P1 SUMMARY "living thing"
+  P0 PASS
+  P1 SUMMARY "living organism"
+  P0 SUMMARY "not electronic device"
+  P1 SUMMARY "something alive"
+  P0 ASK   'Does the object have living parts?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the object associated with outdoor activities?' -> Yes
+  P1 SUMMARY "not electronic device"
+  P0 ASK   'Is the object larger than a donut?' -> Yes
+  P1 PASS
+  P0 GUESS 'tiger' -> CORRECT
+  success=True  questions=[9.0, 2.0]  shares=[2.0, 2.0]  returns=[9.34000015258789, 9.800000190734863]

@@ -1,0 +1,123 @@
+# mammals
+dog cat horse cow pig sheep goat rabbit mouse rat hamster squirrel deer moose elk bear wolf fox lion tiger
+leopard cheetah jaguar panther zebra giraffe elephant rhinoceros hippopotamus camel llama alpaca donkey mule
+kangaroo koala panda monkey gorilla chimpanzee orangutan baboon lemur sloth armadillo anteater hedgehog porcupine
+skunk raccoon otter beaver badger weasel ferret mole bat whale dolphin seal walrus bison buffalo antelope gazelle
+hyena coyote jackal opossum platypus chipmunk ox reindeer yak puppy kitten calf lamb pony
+# birds
+eagle hawk falcon owl parrot penguin ostrich emu flamingo swan duck goose chicken rooster turkey pigeon dove
+crow raven sparrow robin bluejay cardinal hummingbird woodpecker peacock pelican seagull stork heron crane
+vulture canary finch quail pheasant kiwi toucan magpie albatross
+# fish and sea animals
+shark salmon tuna trout cod goldfish catfish eel stingray swordfish octopus squid jellyfish starfish crab lobster
+shrimp oyster clam mussel snail seahorse coral sponge sardine anchovy
+# reptiles and amphibians
+snake lizard crocodile alligator turtle tortoise iguana chameleon gecko frog toad salamander newt cobra python dinosaur
+# insects and small creatures
+ant bee wasp hornet butterfly moth fly mosquito beetle ladybug grasshopper cricket dragonfly termite cockroach
+spider scorpion worm caterpillar flea tick slug centipede firefly
+# trees and plants
+tree oak pine maple birch willow palm bamboo cactus fern moss grass ivy vine bush shrub hedge seaweed mushroom
+weed reed clover dandelion
+# flowers
+rose tulip daisy sunflower lily orchid lotus lavender poppy violet daffodil carnation jasmine marigold
+# fruits
+apple banana orange lemon lime grape cherry strawberry blueberry raspberry blackberry peach pear plum apricot
+mango pineapple papaya coconut watermelon melon cantaloupe kiwifruit pomegranate fig date grapefruit avocado
+olive cranberry tangerine nectarine raisin prune
+# vegetables
+carrot potato tomato onion garlic lettuce cabbage spinach broccoli cauliflower celery cucumber pepper pumpkin
+zucchini eggplant pea bean corn radish beet turnip asparagus artichoke leek kale squash ginger yam
+# foods
+bread rice pasta noodle pizza sandwich hamburger hotdog taco burrito sushi soup salad cheese butter yogurt egg
+bacon sausage ham steak chicken_wing meatball pancake waffle cereal oatmeal cookie cake pie muffin donut croissant
+bagel pretzel popcorn chocolate candy lollipop icecream pudding jam honey sugar salt flour cracker toast omelet
+dumpling curry tofu peanut almond walnut cashew chestnut acorn seed nut gum
+# drinks
+water milk coffee tea juice soda lemonade wine beer smoothie cocoa
+# kitchen
+spoon fork knife plate bowl cup mug glass bottle jar pot pan kettle teapot oven stove microwave refrigerator
+freezer toaster blender dishwasher sink faucet spatula ladle whisk grater colander cutting_board rolling_pin
+napkin tray lid straw chopsticks corkscrew can_opener apron
+# tools
+hammer screwdriver wrench pliers saw drill axe shovel rake hoe ladder chisel file nail screw bolt
+tape_measure ruler level toolbox wheelbarrow crowbar clamp sandpaper paintbrush roller trowel pickaxe
+sledgehammer mallet scissors needle thread rope chain hook magnet funnel bucket hose sprinkler lawnmower
+# vehicles
+car truck bus van taxi motorcycle bicycle scooter skateboard train subway tram airplane helicopter jet rocket
+boat ship canoe kayak sailboat yacht submarine ferry raft tractor bulldozer ambulance firetruck tank
+wagon carriage sled snowmobile limousine jeep
+# clothing
+shirt pants jeans shorts skirt dress coat jacket sweater hoodie vest suit tie scarf glove mitten hat cap
+helmet sock shoe boot sandal slipper sneaker belt pajamas uniform raincoat bathrobe apron_dress bikini swimsuit
+underwear bra tuxedo gown kimono
+# accessories and jewelry
+ring necklace bracelet earring watch crown tiara brooch wallet purse handbag backpack suitcase umbrella
+sunglasses eyeglasses mask badge medal button zipper
+# furniture
+chair table desk bed sofa couch stool bench shelf bookcase cabinet dresser wardrobe drawer cupboard crib
+hammock armchair ottoman nightstand
+# household
+lamp candle clock mirror curtain carpet rug pillow blanket mattress towel soap shampoo toothbrush toothpaste
+comb hairbrush razor bathtub shower toilet broom mop vacuum dustpan sponge_cloth trashcan basket box
+key lock door window doorbell fan heater radiator thermostat vase frame painting photograph calendar
+iron hanger laundry_basket washing_machine dryer cushion doormat fireplace chimney
+# electronics
+computer laptop tablet phone smartphone television radio camera microphone speaker headphones keyboard
+mouse_device monitor printer router battery charger cable lightbulb flashlight remote_control robot drone
+calculator projector
+# office and school
+pen pencil eraser crayon marker notebook book paper envelope stamp stapler paperclip glue chalk blackboard
+whiteboard backpack_bag folder map globe dictionary newspaper magazine letter postcard ticket passport
+# music
+piano guitar violin cello drum flute trumpet trombone saxophone clarinet harp harmonica accordion banjo
+ukulele tambourine xylophone bagpipes bell whistle
+# sports and games
+ball football basketball baseball tennis_ball golf_ball bat_stick racket hockey_stick skis snowboard surfboard
+frisbee kite dumbbell treadmill trampoline net goal dice chess cards puzzle balloon doll teddy_bear yoyo
+marble jumprope swing slide seesaw
+# buildings and places
+house apartment castle palace tower skyscraper church temple mosque school hospital library museum bank
+hotel restaurant cafe bakery supermarket shop mall factory farm barn garage shed tent cabin hut igloo lighthouse
+bridge tunnel road street highway airport station harbor stadium theater cinema prison zoo park garden
+playground office warehouse pyramid fountain statue windmill well dam
+# nature and landforms
+mountain hill valley canyon cliff cave volcano island beach desert forest jungle swamp lake river ocean sea
+pond waterfall glacier iceberg rock stone pebble sand mud soil dirt dust
+# weather and sky
+sun moon star planet comet cloud rain snow hail fog lightning thunder rainbow wind tornado hurricane
+# materials and substances
+wood metal gold silver copper iron_metal steel aluminum plastic rubber leather cotton wool silk glass_material
+paper_material clay concrete brick marble_stone diamond pearl crystal coal oil gasoline ice steam smoke fire
+# body parts
+head hair face eye ear nose mouth tooth tongue lip neck shoulder arm elbow hand finger thumb nail_finger leg knee
+foot toe heel heart brain lung stomach bone skull skin blood muscle beard
+# people and jobs
+doctor nurse teacher student farmer chef baker pilot sailor soldier police_officer firefighter king queen prince
+princess knight pirate wizard witch clown baby child grandmother artist dentist scientist astronaut judge
+# weapons and historic objects
+sword shield spear bow arrow cannon gun bomb dagger armor catapult
+# containers and misc objects
+bag sack barrel crate cage nest beehive web feather shell horn tusk egg_shell flag sign poster coin banknote
+credit_card receipt gift ribbon wreath trophy treasure chest anchor compass telescope microscope binoculars
+hourglass thermometer stethoscope syringe bandage pill wheelchair crutch cane torch lantern match lighter
+cigarette pipe whistle_toy tire wheel engine propeller sail paddle oar mast parachute
+# more animals
+mole_rat seal_pup octopus_baby leech mantis wasp_nest
+# garden and outdoors
+fence gate mailbox birdhouse flowerpot greenhouse scarecrow compost pond_lily campfire picnic_table
+grill hose_reel shovel_snow
+# more food
+broth gravy ketchup mustard mayonnaise vinegar sauce syrup cinnamon vanilla pepperoni lasagna spaghetti
+risotto quiche nacho fries chips granola brownie cupcake macaron caramel marshmallow
+# more household and tools
+padlock keychain doorknob staircase elevator escalator balcony roof wall floor ceiling attic basement porch
+pillowcase bedsheet quilt duvet coaster placemat tablecloth teacup saucer pitcher thermos lunchbox
+# more vehicles and transport parts
+trailer caravan minivan pickup steering_wheel seatbelt bumper windshield headlight anchor_chain
+# more clothes
+mitt beanie bandana overalls apron_chef poncho cardigan blouse leggings tights
+# more instruments and devices
+metronome speaker_box amplifier turntable record cassette compact_disc joystick console vending_machine
+# misc
+toy puppet mask_party wig crown_paper candle_holder ashtray umbrella_stand hatbox

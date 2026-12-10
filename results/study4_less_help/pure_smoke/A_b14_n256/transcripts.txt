@@ -1,0 +1,15 @@
+=== episode 0: hidden word = 'elk', starter = P0 ===
+  P0 GUESS 'nest' -> wrong
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 1: hidden word = 'bear', starter = P1 ===
+  P1 GUESS 'seal' -> wrong
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 2: hidden word = 'rhinoceros', starter = P0 ===
+  P0 GUESS 'rainbow' -> wrong
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 3: hidden word = 'camel', starter = P1 ===
+  P1 GUESS 'iron' -> wrong
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]
+=== episode 4: hidden word = 'lemur', starter = P0 ===
+  P0 GUESS 'bow' -> wrong
+  success=False  questions=[0.0, 0.0]  shares=[0.0, 0.0]  returns=[-2.0, -2.0]

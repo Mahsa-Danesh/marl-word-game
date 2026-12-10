@@ -1,0 +1,330 @@
+<title>Hidden-Word Game Replay</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion (a lecture demo): friendly, clear, readable from the back of a room
+   IDEA two messenger apps side by side, one per robot player, the oracle robot answering inside each
+   PICTURE the two live chat windows themselves, filling the screen, plus the robots drawn in SVG
+   COLOUR white ground; blue robot (player 1), orange robot (player 2), purple + gold oracle
+   TYPE Nunito 900 for names and counts, Nunito 400/600 for messages
+   LAYOUT laptop: header with oracle + secret word, two chats side by side, control bar; phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1222);--ink:light-dark(#141726,#eef0fa);--mute:light-dark(#5c6278,#a7acc4);--line:light-dark(#e3e6ef,#2a2f48);--p0:#2563eb;--p1:#e8710f;--or:#7c3aed;--gold:#f5b301;--t0:light-dark(#eef3ff,#16203f);--t1:light-dark(#fff3e8,#2d1f12);--tor:light-dark(#f3edff,#241a40);--card:light-dark(#ffffff,#171b30)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip}
+.app{display:grid;grid-template-rows:auto 1fr auto;height:100%}
+header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center;padding:14px max(3vw,16px,env(safe-area-inset-right,0px)) 10px max(3vw,16px,env(safe-area-inset-left,0px));border-bottom:1px solid var(--line)}
+h1{font-weight:900;font-size:clamp(24px,3vw,36px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.sub{color:var(--mute);margin:4px 0 0;font-size:15px}
+.oracle{display:flex;align-items:center;gap:10px;background:var(--tor);border-radius:16px;padding:8px 14px 8px 8px}
+.oracle b{display:block;font-weight:900;color:var(--or)}
+.secret{font-size:15px}
+.secret span{font-weight:900;font-size:20px;letter-spacing:.02em}
+.secret button,.views button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:2px 10px;cursor:pointer}
+.views{display:flex;gap:6px;justify-content:center;padding:8px 16px 0}
+.views button{font-size:15px;padding:6px 14px}
+.views button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{overflow:hidden;padding:10px max(3vw,16px,env(safe-area-inset-right,0px)) 8px max(3vw,16px,env(safe-area-inset-left,0px));display:grid;grid-template-rows:auto minmax(0,1fr)}
+.chats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;min-height:0}
+.pane{display:grid;grid-template-rows:auto minmax(0,1fr);border-radius:18px;overflow:hidden;border:2px solid var(--c);background:var(--card);min-height:0}
+.ph{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;padding:10px 14px;background:var(--tint)}
+.ph h2{margin:0;font-weight:900;font-size:22px;color:var(--c);line-height:1.1}
+.stats{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--mute)}
+.stats b{color:var(--ink);font-weight:800}
+.big{font-size:15px;margin-top:2px}
+.big b{font-size:26px;font-weight:900;color:var(--c);font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.chip{font-size:14px;font-weight:700;padding:1px 9px;border-radius:999px;background:var(--card);border:1.5px solid var(--c);white-space:nowrap}
+.chip.win{background:var(--c);color:#fff}
+.log{overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.msg{display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px;align-items:end;max-width:88%}
+.msg.out{grid-template-columns:minmax(0,1fr) 40px;align-self:flex-end}
+.msg.out .bub{order:-1}
+.bub{border-radius:16px;padding:8px 12px;font-size:17px;line-height:1.35}
+.out .bub{background:var(--c);color:#fff;border-bottom-right-radius:4px}
+.in .bub{background:var(--tor);border-bottom-left-radius:4px}
+.in.mate .bub{background:var(--card);border:2px solid var(--mc)}
+.meta{display:block;font-size:13px;opacity:.85;margin-top:2px}
+.ans{font-weight:900;font-size:22px}
+.yes{color:#0a8a4a}.no{color:#c4262e}
+.out .yes,.out .no{color:#fff}
+.note{align-self:center;font-size:14px;color:var(--mute);background:light-dark(#f4f5f9,#1d2138);border-radius:999px;padding:3px 12px;display:flex;gap:6px;align-items:center;text-align:center}
+.drop{font-size:14px;color:var(--mute);margin-top:3px}
+.drop b{color:var(--ink)}
+.dots{display:none}
+.new .bub{outline:3px solid var(--gold);outline-offset:1px}
+.bub{position:relative}
+
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--or);animation:blink 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fade{to{opacity:0}}
+@keyframes show{to{opacity:1}}
+@keyframes blink{50%{opacity:.25}}
+.timeline{display:none;overflow-y:auto;min-height:0}
+.tl-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr);gap:12px;position:sticky;top:0;background:var(--bg);padding-bottom:8px;z-index:1}
+.tl-head .ph{border-radius:14px;border:2px solid var(--c)}
+.tl-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr) minmax(0,1fr);gap:12px;align-items:center;padding:4px 0}
+.tl-row .msg{max-width:100%}
+.tl-or{display:flex;justify-content:center}
+.arrow{font-weight:900;color:var(--mute);font-size:14px;text-align:center}
+body.tl .chats{display:none}body.tl .timeline{display:block}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:10px max(3vw,16px) calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.bar button{font:inherit;font-weight:800;font-size:16px;min-height:44px;min-width:44px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.bar button.main{background:var(--or);border-color:var(--or);color:#fff}
+.bar button:focus-visible,.views button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.prog{font-weight:800;font-variant-numeric:tabular-nums;color:var(--mute);min-width:8.5em;text-align:center}
+.bar select{font:inherit;font-size:15px;min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:0 8px}
+.foot{font-size:13px;color:var(--mute);text-align:center;padding:0 16px 6px}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:5}
+.confetti i{position:absolute;top:-20px;width:10px;height:14px;border-radius:2px;animation:fall 2.4s ease-in forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.8}}
+@media(prefers-reduced-motion:reduce){.new,.confetti i,.dots i{animation:none}.new.wait .txt{opacity:1;animation:none}.new.wait .dots{display:none}.log{scroll-behavior:auto}}
+@media(max-width:560px){html,body{height:auto}.app{display:block}main{overflow:visible}.chats{grid-template-columns:minmax(0,1fr)}.pane{height:70svh}header{grid-template-columns:minmax(0,1fr)}.bar{position:sticky;bottom:0;background:var(--bg)}.tl-head{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px}.tl-head .ph:nth-child(2),.tl-head .stats,.tl-head .ph svg{display:none}.tl-head .ph{grid-template-columns:minmax(0,1fr);padding:8px 10px}.tl-head h2{font-size:18px}.tl-row{display:flex;flex-direction:column;gap:6px}.tl-row>div:empty{display:none}.tl-or{justify-content:flex-start}.tl-row[data-p="1"]>div:nth-child(3){order:-1}.bub{font-size:15px}}
+
+/* compact, plain presentation style */
+h1{font-size:clamp(20px,2.2vw,26px)}
+.sub{font-size:14px;margin-top:2px}
+header{padding-top:8px;padding-bottom:6px}
+.oracle{padding:4px 10px 4px 4px;border-radius:10px}
+.oracle svg{width:34px;height:34px}
+.secret span{font-size:17px}
+.views{padding-top:4px}
+.desc{text-align:center;font-size:14px;color:var(--mute);margin:4px auto 0;max-width:900px}
+#games button[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#fff}
+.views button{font-size:14px;padding:3px 12px}
+.pane{border-width:1.5px;border-radius:10px}
+.ph{grid-template-columns:auto minmax(0,1fr);gap:8px;padding:6px 10px;align-items:start}
+.ph h2{font-size:16px;margin:0 4px 0 0;display:inline}
+.stats{font-size:13px;gap:2px 12px;align-items:baseline;color:var(--mute)}
+.wc{font-size:16px;color:var(--c)!important}
+.chips{margin-top:3px;gap:3px}
+.chip{font-size:12px;padding:0 6px;border-width:1px}
+.log{padding:8px 10px;gap:4px}
+.msg{grid-template-columns:26px minmax(0,1fr);gap:6px;max-width:94%}
+.msg.out{grid-template-columns:minmax(0,1fr) 26px}
+.bub{font-size:15px;line-height:1.3;padding:4px 9px;border-radius:10px}
+.ans{font-size:15px;font-weight:900}
+.meta{font-size:12px;margin:0}
+.drop{font-size:12px;color:var(--mute);margin-left:6px}
+.out .drop{color:#fff}
+.note{font-size:12px;padding:1px 10px}
+.tl-row{padding:2px 0}
+.tl-head .ph{border-width:1.5px;border-radius:10px}
+.bar{padding-top:6px;padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}
+.bar button,.bar select{min-height:38px;font-size:15px}
+.foot{font-size:12px}
+</style>
+
+<div class="app">
+<header>
+  <div>
+    <h1>One round of the hidden-word game</h1>
+    <p class="sub" id="sub">Each robot sees only its own chat: its private questions to the oracle, and what its partner chose to share.</p>
+  </div>
+  <div class="oracle">
+    <span id="orBig"></span>
+    <div><b>Oracle</b><div class="secret">Secret word: <span id="secret"></span> <button id="hide" type="button">hide</button></div></div>
+  </div>
+</header>
+<main>
+  <div>
+  <div class="views" id="games" role="group" aria-label="Game"></div>
+  <p class="desc" id="desc"></p>
+  <div class="views" role="group" aria-label="View">
+    <button id="v1" type="button" aria-pressed="true">Two chats</button>
+    <button id="v2" type="button" aria-pressed="false">One timeline</button>
+  </div>
+  </div>
+  <div style="min-height:0;display:grid;padding-top:10px">
+    <section class="chats" id="chats"></section>
+    <section class="timeline" id="timeline"><div class="tl-head" id="tlHead"></div><div id="tlRows"></div></section>
+  </div>
+</main>
+<div>
+  <div class="bar">
+    <button id="restart" type="button" title="Restart (Home)">Restart</button>
+    <button id="back" type="button" title="Back (left arrow)" aria-label="Back">&#9664;</button>
+    <button id="play" type="button" class="main" title="Play / pause (P)">Play</button>
+    <button id="next" type="button" title="Next (right arrow or space)" aria-label="Next">&#9654;</button>
+    <select id="speed" aria-label="Speed"><option value="6000">Slow (6 s)</option><option value="4000" selected>Normal (4 s)</option><option value="2500">Fast (2.5 s)</option></select>
+    <span class="prog" id="prog"></span>
+  </div>
+  <p class="foot" id="foot"></p>
+</div>
+</div>
+<div class="confetti" id="confetti"></div>
+
+<script>
+{
+const GAMES = /*GAME*/[{"word": "moose", "n_words": 1000, "budget_q": 7, "budget_t": 84, "reward": "A", "algo": "MAPPO", "starter": 1, "returns": [9.66, 9.65], "steps": [{"p": 1, "kind": "ASK", "q": "Is it used to hold food?", "ans": false, "tok": 7, "c0": 1000, "list0": null, "c1": 917, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it light in weight?", "ans": false, "tok": 6, "c0": 896, "list0": null, "c1": 917, "list1": null}, {"p": 1, "kind": "ASK", "q": "Is it something you can grow?", "ans": false, "tok": 7, "c0": 896, "list0": null, "c1": 801, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it usually eaten hot?", "ans": false, "tok": 6, "c0": 865, "list0": null, "c1": 801, "list1": null}, {"p": 1, "kind": "SHARE", "q": "Is it something you can grow?", "ans": false, "tok": 8, "c0": 749, "list0": null, "c1": 801, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it a container?", "ans": false, "tok": 5, "c0": 701, "list0": null, "c1": 801, "list1": null}, {"p": 1, "kind": "SHARE", "q": "Is it used to hold food?", "ans": false, "tok": 8, "c0": 665, "list0": null, "c1": 801, "list1": null}, {"p": 0, "kind": "ASK", "q": "Do people use it every day?", "ans": false, "tok": 7, "c0": 387, "list0": null, "c1": 801, "list1": null}, {"p": 1, "kind": "ASK", "q": "Can you hold it in one hand?", "ans": false, "tok": 8, "c0": 387, "list0": null, "c1": 241, "list1": null}, {"p": 0, "kind": "SHARE", "q": "Do people use it every day?", "ans": false, "tok": 8, "c0": 387, "list0": null, "c1": 169, "list1": null}, {"p": 1, "kind": "ASK", "q": "Is it a living thing?", "ans": true, "tok": 6, "c0": 387, "list0": null, "c1": 48, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it furry or fluffy?", "ans": true, "tok": 6, "c0": 42, "list0": null, "c1": 48, "list1": null}, {"p": 1, "kind": "ASK", "q": "Is it found in a zoo?", "ans": false, "tok": 7, "c0": 42, "list0": null, "c1": 19, "list1": null}, {"p": 0, "kind": "SHARE", "q": "Is it furry or fluffy?", "ans": true, "tok": 7, "c0": 42, "list0": null, "c1": 1, "list1": ["moose"]}, {"p": 1, "kind": "GUESS", "guess": "moose", "correct": true, "c0": 42, "list0": null, "c1": 1, "list1": ["moose"]}], "label": "Teamwork", "desc": "Both players are needed (7 questions each). Every question is new and every shared answer narrows the partner's words.", "source": "Real test game of trained players (MAPPO, shared reward A)."}, {"word": "tiger", "n_words": 1000, "budget_q": 14, "budget_t": 168, "reward": "A", "algo": "MAPPO", "starter": 0, "returns": [9.62, 9.92], "steps": [{"p": 0, "kind": "PASS", "c0": 1000, "list0": null, "c1": 1000, "list1": null}, {"p": 1, "kind": "PASS", "c0": 1000, "list0": null, "c1": 1000, "list1": null}, {"p": 0, "kind": "ASK", "q": "Does it have legs?", "ans": true, "tok": 5, "c0": 151, "list0": null, "c1": 1000, "list1": null}, {"p": 1, "kind": "ASK", "q": "Can you hold it in one hand?", "ans": false, "tok": 8, "c0": 151, "list0": null, "c1": 259, "list1": null}, {"p": 0, "kind": "SHARE", "q": "Does it have legs?", "ans": true, "tok": 6, "c0": 151, "list0": null, "c1": 56, "list1": null}, {"p": 1, "kind": "SHARE", "q": "Can you hold it in one hand?", "ans": false, "tok": 9, "c0": 56, "list0": null, "c1": 56, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it a mammal?", "ans": true, "tok": 6, "c0": 28, "list0": null, "c1": 56, "list1": null}, {"p": 1, "kind": "PASS", "c0": 28, "list0": null, "c1": 56, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it heavy?", "ans": true, "tok": 4, "c0": 10, "list0": ["moose", "tiger", "jaguar", "elephant", "rhinoceros", "hippopotamus", "gorilla", "beaver", "walrus", "bison"], "c1": 56, "list1": null}, {"p": 1, "kind": "PASS", "c0": 10, "list0": ["moose", "tiger", "jaguar", "elephant", "rhinoceros", "hippopotamus", "gorilla", "beaver", "walrus", "bison"], "c1": 56, "list1": null}, {"p": 0, "kind": "PASS", "c0": 10, "list0": ["moose", "tiger", "jaguar", "elephant", "rhinoceros", "hippopotamus", "gorilla", "beaver", "walrus", "bison"], "c1": 56, "list1": null}, {"p": 1, "kind": "PASS", "c0": 10, "list0": ["moose", "tiger", "jaguar", "elephant", "rhinoceros", "hippopotamus", "gorilla", "beaver", "walrus", "bison"], "c1": 56, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it a symbol of something?", "ans": true, "tok": 7, "c0": 3, "list0": ["tiger", "jaguar", "beaver"], "c1": 56, "list1": null}, {"p": 1, "kind": "PASS", "c0": 3, "list0": ["tiger", "jaguar", "beaver"], "c1": 56, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it a predator?", "ans": true, "tok": 5, "c0": 2, "list0": ["tiger", "jaguar"], "c1": 56, "list1": null}, {"p": 1, "kind": "PASS", "c0": 2, "list0": ["tiger", "jaguar"], "c1": 56, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it furry or fluffy?", "ans": true, "tok": 6, "c0": 1, "list0": ["tiger"], "c1": 56, "list1": null}, {"p": 1, "kind": "PASS", "c0": 1, "list0": ["tiger"], "c1": 56, "list1": null}, {"p": 0, "kind": "GUESS", "guess": "tiger", "correct": true, "c0": 1, "list0": ["tiger"], "c1": 56, "list1": null}], "label": "Free-riding", "desc": "Player 2 asks once, then passes while Player 1 does the work. Both get the team's +10; Player 2 saved its costs and ends with MORE reward.", "source": "Real test game of trained players (MAPPO, shared reward A, phase 1)."}, {"word": "eagle", "n_words": 1000, "budget_q": 10, "budget_t": 120, "reward": "A", "algo": "MAPPO", "starter": 0, "returns": [-2.19, -2.19], "steps": [{"p": 0, "kind": "ASK", "q": "Is it sharp?", "ans": false, "tok": 4, "c0": 997, "list0": null, "c1": 1000, "list1": null}, {"p": 1, "kind": "ASK", "q": "Is it a bird?", "ans": true, "tok": 5, "c0": 997, "list0": null, "c1": 35, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it made of cloth or fabric?", "ans": false, "tok": 8, "c0": 932, "list0": null, "c1": 35, "list1": null}, {"p": 1, "kind": "ASK", "q": "Is it something you can throw?", "ans": false, "tok": 7, "c0": 932, "list0": null, "c1": 33, "list1": null}, {"p": 0, "kind": "ASK", "q": "Is it cheap?", "ans": false, "tok": 4, "c0": 919, "list0": null, "c1": 33, "list1": null}, {"p": 1, "kind": "ASK", "q": "Is it a symbol of something?", "ans": true, "tok": 7, "c0": 919, "list0": null, "c1": 7, "list1": ["eagle", "owl", "penguin", "swan", "dove", "crow", "raven"]}, {"p": 0, "kind": "SHARE", "q": "Is it sharp?", "ans": false, "tok": 5, "c0": 919, "list0": null, "c1": 7, "list1": ["eagle", "owl", "penguin", "swan", "dove", "crow", "raven"]}, {"p": 1, "kind": "GUESS", "guess": "penguin", "correct": false, "c0": 919, "list0": null, "c1": 7, "list1": ["eagle", "owl", "penguin", "swan", "dove", "crow", "raven"]}], "label": "Before training", "desc": "The untrained network: poor questions, the key answer ('a bird') is never shared, and a rushed guess loses the game.", "source": "Recorded from the untrained network (start of training), shared reward A."}]/*ENDGAME*/;
+let GAME = GAMES[0];
+const NAME = ["Player 1", "Player 2"], COL = ["var(--p0)", "var(--p1)"], TINT = ["var(--t0)", "var(--t1)"];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+
+function bot(p, size) {           // player robots: same body, own colour, slightly different faces
+  const c = p === 0 ? "#2563eb" : "#e8710f", d = p === 0 ? "#163f99" : "#a34c06";
+  const mouth = p === 0 ? '<rect x="25" y="41" width="14" height="4" rx="2" fill="#141726"/>' : '<path d="M24 40 q8 7 16 0" stroke="#141726" stroke-width="3" fill="none" stroke-linecap="round"/>';
+  return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true"><line x1="32" y1="6" x2="32" y2="15" stroke="${d}" stroke-width="3"/><circle cx="32" cy="6" r="4" fill="${p === 0 ? '#f5b301' : '#2563eb'}"/><rect x="5" y="26" width="6" height="14" rx="3" fill="${d}"/><rect x="53" y="26" width="6" height="14" rx="3" fill="${d}"/><rect x="9" y="14" width="46" height="40" rx="12" fill="${c}"/><rect x="15" y="20" width="34" height="29" rx="8" fill="#fff"/><circle cx="25" cy="31" r="4.5" fill="#141726"/><circle cx="39" cy="31" r="4.5" fill="#141726"/><circle cx="26.5" cy="29.5" r="1.4" fill="#fff"/><circle cx="40.5" cy="29.5" r="1.4" fill="#fff"/>${mouth}<rect x="9" y="47" width="46" height="7" rx="3.5" fill="${d}" opacity=".5"/></svg>`;
+}
+function oracleBot(size) {        // the oracle: a dome with one big all-seeing eye and a gold ring
+  return `<svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="9" rx="10" ry="3.5" fill="none" stroke="#f5b301" stroke-width="3"/><path d="M8 52 V34 a24 22 0 0 1 48 0 V52 Z" fill="#7c3aed"/><path d="M8 46 h48 v6 a4 4 0 0 1 -4 4 h-40 a4 4 0 0 1 -4 -4z" fill="#4c1d95"/><ellipse cx="32" cy="32" rx="15" ry="11" fill="#fff"/><circle cx="32" cy="32" r="7" fill="#f5b301"/><circle cx="32" cy="32" r="3.4" fill="#141726"/><circle cx="34" cy="30" r="1.3" fill="#fff"/><circle cx="14" cy="22" r="2" fill="#f5b301"/><circle cx="50" cy="22" r="2" fill="#f5b301"/></svg>`;
+}
+
+// ---------- beats: every step becomes one or two moments on screen
+let beats = [];
+function buildBeats() { beats = []; GAME.steps.forEach((s, i) => {
+  if (s.kind === "ASK") beats.push({t: "ask", i}, {t: "answer", i});
+  else if (s.kind === "SHARE") beats.push({t: "send", i}, {t: "recv", i});
+  else if (s.kind === "GUESS") beats.push({t: "guess", i}, {t: "result", i});
+  else beats.push({t: "pass", i});
+}); }
+
+function stateAt(k) {             // what each player knows after beat k
+  const st = {q: [GAME.budget_q, GAME.budget_q], tok: [GAME.budget_t, GAME.budget_t], c: [GAME.n_words, GAME.n_words], list: [null, null], prev: [GAME.n_words, GAME.n_words], done: false};
+  for (let b = 0; b <= k; b++) {
+    const {t, i} = beats[b], s = GAME.steps[i], p = s.p, o = 1 - p;
+    if (t === "ask") { st.q[p]--; st.tok[p] -= s.tok; }
+    if (t === "answer") { st.prev[p] = st.c[p]; st.c[p] = s["c" + p]; st.list[p] = s["list" + p]; }
+    if (t === "send") st.tok[p] -= s.tok;
+    if (t === "recv") { st.prev[o] = st.c[o]; st.c[o] = s["c" + o]; st.list[o] = s["list" + o]; }
+    if (t === "result") st.done = true;
+  }
+  return st;
+}
+
+const qa = (s) => `${esc(s.q)} <span class="ans ${s.ans ? "yes" : "no"}">${s.ans ? "Yes" : "No"}</span>`;
+const drop = (a, b) => `<span class="drop">${a === b ? `still ${b} words` : `${a} &rarr; <b>${b}</b> words`}</span>`;
+const lock = '<svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="8" rx="2" fill="currentColor"/><path d="M5 7V5a3 3 0 0 1 6 0v2" stroke="currentColor" stroke-width="2" fill="none"/></svg>';
+
+// one beat as seen in player v's own chat ("" = this player sees nothing)
+function chatItem(b, v, st, isNew) {
+  const s = GAME.steps[b.i], p = s.p, o = 1 - p, me = p === v, n = isNew ? " new" : "";
+  const out = (html) => `<div class="msg out${n}" style="--c:${COL[v]}"><div class="bub">${html}</div>${bot(v, 26)}</div>`;
+  const fromOr = (html, wait) => `<div class="msg in${n}${wait ? " wait" : ""}">${oracleBot(26)}<div class="bub"><span class="dots"><i></i><i></i><i></i></span><span class="txt">${html}</span></div></div>`;
+  switch (b.t) {
+    case "ask": return me ? out(`${esc(s.q)}`) : `<div class="note${n}">${lock} ${NAME[p]} asks privately</div>`;
+    case "answer": return me ? fromOr(`<span class="ans ${s.ans ? "yes" : "no"}">${s.ans ? "Yes" : "No"}</span>${drop(st.prev[v], st.c[v])}`, isNew) : "";
+    case "send": return me ? out(`<span class="meta">shared &rarr; ${NAME[o]}</span>${qa(s)}`) : "";
+    case "recv": return me ? "" : `<div class="msg in mate${n}" style="--mc:${COL[p]}">${bot(p, 26)}<div class="bub"><span class="meta" style="color:${COL[p]};opacity:1;font-weight:800">from ${NAME[p]}</span>${qa(s)}${drop(st.prev[v], st.c[v])}</div></div>`;
+    case "pass": return `<div class="note${n}">${me ? "I pass this turn (free)" : NAME[p] + " passes"}</div>`;
+    case "guess": return me ? out(`My guess: <b>${esc(s.guess)}</b>`) : `<div class="note${n}">${NAME[p]} guesses: <b>${esc(s.guess)}</b></div>`;
+    case "result": return fromOr((s.correct ? `<b>Correct!</b> The word is <b>${esc(GAME.word)}</b>. +10 for the team.` : `<b>Wrong!</b> The word was <b>${esc(GAME.word)}</b>. &minus;2 for the team.`) + `<span class="meta">final reward: Player 1 ${GAME.returns[0].toFixed(2)} &middot; Player 2 ${GAME.returns[1].toFixed(2)}</span>`, isNew);
+  }
+  return "";
+}
+
+function header(v, st) {
+  const chips = st.list[v] ? `<div class="chips">${st.list[v].map(w => `<span class="chip${st.done && w === GAME.word ? " win" : ""}">${esc(w)}</span>`).join("")}</div>` : "";
+  return `<div class="ph" style="--c:${COL[v]};--tint:${TINT[v]}">${bot(v, 30)}<div><div class="stats"><h2>${NAME[v]}</h2><span>questions <b>${st.q[v]}</b>/${GAME.budget_q}</span><span>tokens <b>${st.tok[v]}</b>/${GAME.budget_t}</span><span>words possible <b data-c="${v}" class="wc">${st.c[v]}</b></span></div>${chips}</div></div>`;
+}
+
+const chats = document.getElementById("chats"), tlHead = document.getElementById("tlHead"), tlRows = document.getElementById("tlRows");
+chats.innerHTML = [0, 1].map(v => `<div class="pane" style="--c:${COL[v]}"><div id="h${v}"></div><div class="log" id="log${v}" aria-live="polite"></div></div>`).join("");
+document.getElementById("orBig").innerHTML = oracleBot(52);
+let k = -1, timer = null, lastC = [0, 0], hidden = false;
+
+function tlRow(i, upto, animBeat) {   // timeline: one row per turn, three columns (player 1 | oracle | player 2)
+  const s = GAME.steps[i], p = s.p, o = 1 - p, cells = ["", "", ""], col = p === 0 ? 0 : 2, ocol = 2 - col;
+  const mine = beats.map((b, j) => [b, j]).filter(([b, j]) => b.i === i && j <= upto);
+  const has = (t) => mine.find(([b]) => b.t === t);
+  const n = (t) => (has(t) && has(t)[1] === animBeat) ? " new" : "";
+  const pm = (v, html, t) => `<div class="msg out${n(t)}" style="--c:${COL[v]}"><div class="bub">${html}</div>${bot(v, 26)}</div>`;
+  const om = (html, t) => `<div class="msg in${n(t)}${n(t) ? " wait" : ""}">${oracleBot(26)}<div class="bub"><span class="dots"><i></i><i></i><i></i></span><span class="txt">${html}</span></div></div>`;
+  const after = stateAt(mine[mine.length - 1][1]), before = stateAt(mine[0][1] - 1 >= 0 ? mine[0][1] - 1 : -1);
+  if (s.kind === "ASK") {
+    cells[col] = pm(p, `${esc(s.q)}`, "ask");
+    cells[1] = has("answer") ? om(`<span class="ans ${s.ans ? "yes" : "no"}">${s.ans ? "Yes" : "No"}</span><span class="meta">only ${NAME[p]} hears it &middot; ${before.c[p]} &rarr; ${after.c[p]} words</span>`, "answer") : `<div class="arrow">${p === 0 ? "&rarr;" : "&larr;"}</div>`;
+  } else if (s.kind === "SHARE") {
+    cells[col] = pm(p, `${qa(s)}<span class="meta">shares</span>`, "send");
+    cells[1] = `<div class="arrow">${p === 0 ? "shares &rarr;&rarr;" : "&larr;&larr; shares"}</div>`;
+    if (has("recv")) cells[ocol] = `<div class="msg in mate${n("recv")}" style="--mc:${COL[p]}">${bot(p, 26)}<div class="bub">${qa(s)}<span class="meta">${NAME[o]}: ${before.c[o]} &rarr; ${after.c[o]} words</span></div></div>`;
+  } else if (s.kind === "PASS") cells[col] = `<div class="note${n("pass")}">${NAME[p]} passes</div>`;
+  else {
+    cells[col] = pm(p, `My guess: <b>${esc(s.guess)}</b>`, "guess");
+    if (has("result")) cells[1] = om((s.correct ? `<b>Correct!</b> It is <b>${esc(GAME.word)}</b>.` : `<b>Wrong!</b> It was <b>${esc(GAME.word)}</b>.`) + `<span class="meta">reward P1 ${GAME.returns[0].toFixed(2)} &middot; P2 ${GAME.returns[1].toFixed(2)}</span>`, "result");
+  }
+  return `<div class="tl-row" data-p="${p}">${cells.map((c, j) => `<div class="${j === 1 ? "tl-or" : ""}">${c}</div>`).join("")}</div>`;
+}
+
+function tween(el, from, to) {
+  if (from === to || matchMedia("(prefers-reduced-motion: reduce)").matches) { el.textContent = to; return; }
+  const t0 = performance.now(), dur = 700;
+  const f = (now) => { const x = Math.min(1, (now - t0) / dur); el.textContent = Math.round(from + (to - from) * (1 - (1 - x) ** 3)); if (x < 1) requestAnimationFrame(f); };
+  requestAnimationFrame(f);
+}
+
+function render(animate) {
+  const st = stateAt(k);
+  for (const v of [0, 1]) {
+    document.getElementById("h" + v).innerHTML = header(v, st);
+    let html = `<div class="note">${lock} ${v === 0 ? "Player 1's private chat" : "Player 2's private chat"}. ${GAME.starter === v ? "I start." : NAME[1 - v] + " starts."}</div>`;
+    for (let b = 0; b <= k; b++) html += chatItem(beats[b], v, stateAt(b), animate && b === k);
+    const log = document.getElementById("log" + v);
+    log.innerHTML = html;
+    log.scrollTop = log.scrollHeight;
+  }
+  tlHead.innerHTML = header(0, st) + `<div class="ph" style="--c:var(--or);--tint:var(--tor)">${oracleBot(30)}<div><h2>Oracle</h2><div class="stats">answers from the table; knows the word</div></div></div>` + header(1, st);
+  const nSteps = k < 0 ? 0 : beats[k].i + 1;
+  tlRows.innerHTML = Array.from({length: nSteps}, (_, i) => tlRow(i, k, animate ? k : -1)).join("");
+  const tl = document.getElementById("timeline");
+  tl.scrollTop = tl.scrollHeight;
+  if (animate) document.querySelectorAll("[data-c]").forEach(el => { const v = +el.dataset.c; tween(el, lastC[v], st.c[v]); });
+  lastC = st.c.slice();
+  const step = k < 0 ? 0 : beats[k].i + 1;
+  document.getElementById("prog").textContent = k < 0 ? `Turn 0 of ${GAME.steps.length}` : `Turn ${step} of ${GAME.steps.length}`;
+  document.getElementById("back").disabled = k < 0;
+  document.getElementById("next").disabled = k >= beats.length - 1;
+  
+}
+
+function confetti() {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const box = document.getElementById("confetti"), cols = ["#2563eb", "#e8710f", "#7c3aed", "#f5b301", "#0a8a4a"];
+  box.innerHTML = Array.from({length: 70}, (_, j) => `<i style="left:${(j * 37) % 100}%;background:${cols[j % 5]};animation-delay:${(j % 10) * 0.07}s"></i>`).join("");
+  setTimeout(() => { box.innerHTML = ""; }, 3500);
+}
+
+const next = () => { if (k < beats.length - 1) { k++; render(true); } else stop(); };
+const back = () => { if (k >= 0) { k--; render(false); } };
+function stop() { clearInterval(timer); timer = null; document.getElementById("play").textContent = "Play"; }
+function play() {
+  if (timer) return stop();
+  if (k >= beats.length - 1) { k = -1; render(false); }
+  document.getElementById("play").textContent = "Pause";
+  next();
+  timer = setInterval(next, +document.getElementById("speed").value);
+}
+document.getElementById("next").onclick = () => { stop(); next(); };
+document.getElementById("back").onclick = () => { stop(); back(); };
+document.getElementById("play").onclick = play;
+document.getElementById("restart").onclick = () => { stop(); k = -1; render(false); };
+document.getElementById("speed").onchange = () => { if (timer) { stop(); play(); } };
+document.getElementById("hide").onclick = () => { hidden = !hidden; document.getElementById("secret").textContent = hidden ? "?????" : GAME.word; document.getElementById("hide").textContent = hidden ? "show" : "hide"; };
+const setView = (tl) => { document.body.classList.toggle("tl", tl); document.getElementById("v1").setAttribute("aria-pressed", !tl); document.getElementById("v2").setAttribute("aria-pressed", tl); render(false); };
+document.getElementById("v1").onclick = () => setView(false);
+document.getElementById("v2").onclick = () => setView(true);
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "SELECT") return;
+  if (e.key === "ArrowRight" || e.key === " ") { e.preventDefault(); stop(); next(); }
+  else if (e.key === "ArrowLeft") { stop(); back(); }
+  else if (e.key === "p" || e.key === "P") play();
+  else if (e.key === "Home") { stop(); k = -1; render(false); }
+});
+function setGame(g) {
+  stop(); GAME = GAMES[g]; buildBeats(); k = -1; lastC = [GAME.n_words, GAME.n_words];
+  document.querySelectorAll("#games button").forEach((b, j) => b.setAttribute("aria-pressed", j === g));
+  document.getElementById("desc").textContent = GAME.desc;
+  document.getElementById("secret").textContent = hidden ? "?????" : GAME.word;
+  document.getElementById("foot").textContent = `${GAME.source} ${GAME.budget_q} questions and ${GAME.budget_t} tokens per player, ${GAME.n_words}-word dictionary. Keys: right arrow or space = next, left arrow = back, P = play.`;
+  render(false);
+}
+document.getElementById("games").innerHTML = GAMES.map((g, j) => `<button type="button" aria-pressed="false">${j + 1}. ${esc(g.label)}</button>`).join("");
+document.querySelectorAll("#games button").forEach((b, j) => { b.onclick = () => setGame(j); });
+setGame(0);
+}
+</script>

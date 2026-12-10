@@ -1,0 +1,10 @@
+torch>=2.4
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pytest>=8.0
+tabulate>=0.9
+# LLM steps (oracle table, embeddings, question proposals)
+transformers>=4.45
+accelerate>=0.33
+peft>=0.12          # LoRA proof of concept (scripts/lora_questions.py)

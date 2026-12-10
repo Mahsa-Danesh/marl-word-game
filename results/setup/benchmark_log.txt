@@ -1,0 +1,8 @@
+device cuda  n_envs 1024  budget 14
+  one iteration: 2.17 s (rollout 0.56 s)  = 472 episodes/s
+  one run of 500 iterations (0.51M episodes): 0.30 h (alone on a GPU)
+  grid pilot     ( 4 runs, 6 in parallel, ~1.5x slowdown when sharing): 0.3 h
+  grid core      (18 runs, 6 in parallel, ~1.5x slowdown when sharing): 1.4 h
+  grid medium    ( 9 runs, 6 in parallel, ~1.5x slowdown when sharing): 0.7 h
+  grid controls  (18 runs, 6 in parallel, ~1.5x slowdown when sharing): 1.4 h
+  grid ablations (22 runs, 6 in parallel, ~1.5x slowdown when sharing): 1.7 h

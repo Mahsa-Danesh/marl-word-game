@@ -1,0 +1,282 @@
+secret word: gun
+- Is it man-made? Yes
+- Is the object used indoors? No
+- Is it found outdoors? No
+- Is the secret word larger than a pill? No
+- Is the secret word related to something you might find on an airplane? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.9 bits)   best bank label: None
+
+secret word: ambulance
+- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? Yes
+- Can you hold it in one hand? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.9 bits)   best bank label: None
+
+secret word: hanger
+- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object larger than a mobile phone? Yes
+- Is the secret word a solid object you can hold in your hand? No
+  LLM summary: "1-object"  (true: False, keeps 8% of possible words, 3.4 bits; pairs give 4.0 bits)   best bank label: None
+
+secret word: head
+- Is it man-made? No
+- Is the object associated with a living creature? Yes
+- Is the secret word related to technology or nature? No
+- Is it alive at some point of its life? No
+- Does the object belong to a living creature? No
+- Is it something you can read? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 6.5 bits)   best bank label: None
+
+secret word: mushroom
+- Do people use it every day? No
+- Does the object naturally occur in nature? Yes
+- Does the object involve animal life? No
+- Is it a natural material? Yes
+- Is the object a solid item you can hold in one hand? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 5.1 bits)   best bank label: None
+
+secret word: crowbar
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is it a household item? Yes
+- Is it larger than a hand-held object? No
+- Is the secret word a vehicle or tool? Yes
+- Does it have a handle? Yes
+  LLM summary: "1-object"  (true: True, keeps 53% of possible words, 3.4 bits; pairs give 6.1 bits)   best bank label: tool
+
+secret word: fries
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it found in most homes? Yes
+- Is the secret word larger than a pill? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.0 bits)   best bank label: None
+
+secret word: oil
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it an object made by people? No
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.3 bits)   best bank label: None
+
+secret word: kiwi
+- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does the object belong to a living creature? Yes
+- Does it lay eggs? No
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.9 bits)   best bank label: None
+
+secret word: cello
+- Is it man-made? Yes
+- Is it found in most homes? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 1.9 bits)   best bank label: None
+
+secret word: refrigerator
+- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? Yes
+- Is the object a tool or a plant? No
+  LLM summary: "Man-made object"  (true: True, keeps 95% of possible words, 1.4 bits; pairs give 3.9 bits)   best bank label: object with a specific function
+
+secret word: cable
+- Is it man-made? Yes
+- Is the object used indoors? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 1.9 bits)   best bank label: None
+
+secret word: mud
+- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does it refer to an animal? No
+- Is the secret word related to technology or nature? Yes
+- Are any of the words related to plants? Yes
+- Is the object a living plant? No
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 6.2 bits)   best bank label: something found outdoors
+
+secret word: student
+- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a tangible object you can touch? No
+- Do people use it every day? Yes
+  LLM summary: "2 - Something alive"  (true: False, keeps 1% of possible words, 2.4 bits; pairs give 3.8 bits)   best bank label: None
+
+secret word: pancake
+- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.9 bits)   best bank label: None
+
+secret word: cafe
+- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object involve nature in some way? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.2 bits)   best bank label: None
+
+secret word: leek
+- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the object typically used outdoors? No
+- Is it something you would give as a gift? No
+- Is the secret word a tangible object found in a home? Yes
+- Is the secret word a common household item? Yes
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 6.1 bits)   best bank label: item
+
+secret word: scientist
+- Is it man-made? No
+- Is the object associated with a living creature? No
+- Does the object have a food-related meaning? No
+- Is the object typically used outdoors? No
+  LLM summary: "1-object"  (true: False, keeps 2% of possible words, 3.4 bits; pairs give 4.0 bits)   best bank label: None
+
+secret word: panda
+- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it an animal? Yes
+- Is it larger than a hand-held object? Yes
+- Does it have four legs? Yes
+  LLM summary: "Something alive"  (true: True, keeps 100% of possible words, 2.3 bits; pairs give 4.9 bits)   best bank label: four-legged creature
+
+secret word: wasp
+- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is the object a living animal? No
+- Is the secret word associated with a living creature? Yes
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.0 bits)   best bank label: None
+
+secret word: smoothie
+- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.9 bits)   best bank label: None
+
+secret word: farm
+- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it a living thing? No
+- Is it something you can grow? Yes
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.2 bits)   best bank label: None
+
+secret word: date
+- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.9 bits)   best bank label: None
+
+secret word: dumpling
+- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Do most people own one? No
+- Is the object a solid item you can hold in one hand? Yes
+- Is the secret word a common household item? No
+- Is it used in a restaurant? Yes
+  LLM summary: "1-object"  (true: False, keeps 0% of possible words, 3.4 bits; pairs give 5.8 bits)   best bank label: food
+
+secret word: cheese
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is the secret word a common household item? No
+- Is the secret word a noun referring to an object or tool? No
+- Is the secret word related to food? Yes
+- Are any of the words related to plants? No
+  LLM summary: "Food"  (true: True, keeps 100% of possible words, 2.6 bits; pairs give 6.0 bits)   best bank label: food
+
+secret word: pretzel
+- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Do people use it every day? No
+  LLM summary: "1-object"  (true: False, keeps 29% of possible words, 3.4 bits; pairs give 4.9 bits)   best bank label: None
+
+secret word: oven
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 2.1 bits)   best bank label: None
+
+secret word: king
+- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? No
+- Is it something you can read? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.1 bits)   best bank label: None
+
+secret word: temple
+- Is it man-made? Yes
+- Is the object used indoors? No
+- Is the object larger than a stapler? No
+- Is the object a solid item you can hold in one hand? No
+  LLM summary: "1-object"  (true: False, keeps 0% of possible words, 3.4 bits; pairs give 3.9 bits)   best bank label: None
+
+secret word: comb
+- Is it man-made? Yes
+- Is the object used indoors? No
+- Do people use it every day? Yes
+  LLM summary: "1-object"  (true: False, keeps 13% of possible words, 3.4 bits; pairs give 2.9 bits)   best bank label: None
+
+secret word: tiger
+- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 1.9 bits)   best bank label: None
+
+secret word: violet
+- Is it man-made? No
+- Is the object associated with a living creature? No
+- Does the object have a food-related meaning? No
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.0 bits)   best bank label: None
+
+secret word: screw
+- Do people use it every day? Yes
+- Is it used for fun? No
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 2.1 bits)   best bank label: None
+
+secret word: glove
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is the secret word a common household item? Yes
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 3.2 bits)   best bank label: None
+
+secret word: chocolate
+- Do people use it every day? Yes
+- Is it an object made by people? No
+- Is it found indoors? Yes
+- Is the object used indoors? Yes
+- Are any of these objects used in a kitchen? Yes
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 5.1 bits)   best bank label: not animals
+
+secret word: cane
+- Do people use it every day? Yes
+- Is it used for fun? No
+- Is the object larger than a mobile phone? No
+- Is it something you see every day? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 4.1 bits)   best bank label: None
+
+secret word: magpie
+- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 2.1 bits)   best bank label: None
+
+secret word: crow
+- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes
+- Is the object a living organism? Yes
+- Is the secret word a natural feature or living organism? Yes
+- Is the secret word larger than a pill? No
+  LLM summary: "2"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 5.1 bits)   best bank label: something alive
+
+secret word: shed
+- Is it man-made? Yes
+- Is the secret word a common household item? Yes
+- Is the object larger than a smartphone? Yes
+- Is it a part of a house? No
+- Is the secret word a vehicle or tool? No
+- Is it used by children? No
+  LLM summary: "1-object"  (true: False, keeps 38% of possible words, 3.4 bits; pairs give 6.0 bits)   best bank label: everyday object
+
+secret word: tusk
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+  LLM summary: "1"  (true: False, keeps 0% of possible words, 10.0 bits; pairs give 2.1 bits)   best bank label: None
+

@@ -1,0 +1,68 @@
+{
+  "Qwen/Qwen2.5-1.5B-Instruct": {
+    "memory_GB": 3.088347136,
+    "3_facts": {
+      "top1": 0.0,
+      "top5": 0.0,
+      "in_dictionary": 0.7429718875502008,
+      "consistent": 0.36936936936936937,
+      "ideal_top1": 0.007990470071126191,
+      "ideal_top5": 0.03995235035563096,
+      "median_words_fitting": 127.5
+    },
+    "6_facts": {
+      "top1": 0.0,
+      "top5": 0.013333333333333334,
+      "in_dictionary": 0.7213333333333334,
+      "consistent": 0.09981515711645102,
+      "ideal_top1": 0.06379278833767996,
+      "ideal_top5": 0.31896394168839987,
+      "median_words_fitting": 16.0
+    },
+    "10_facts": {
+      "top1": 0.02,
+      "top5": 0.06666666666666667,
+      "in_dictionary": 0.6533333333333333,
+      "consistent": 0.02040816326530612,
+      "ideal_top1": 0.9633333333333334,
+      "ideal_top5": 1.0,
+      "median_words_fitting": 1.0
+    },
+    "seconds_per_prompt_batched": 0.014650504853990344,
+    "projected_hours_per_run": 4.46725471402392,
+    "projected_grid_hours_on_2_GPUs": 34.84458676938658
+  },
+  "Qwen/Qwen2.5-3B-Instruct": {
+    "memory_GB": 6.286355968,
+    "3_facts": {
+      "top1": 0.0,
+      "top5": 0.006666666666666667,
+      "in_dictionary": 0.6493333333333333,
+      "consistent": 0.38809034907597534,
+      "ideal_top1": 0.007990470071126191,
+      "ideal_top5": 0.03995235035563096,
+      "median_words_fitting": 127.5
+    },
+    "6_facts": {
+      "top1": 0.0,
+      "top5": 0.013333333333333334,
+      "in_dictionary": 0.596,
+      "consistent": 0.09843400447427293,
+      "ideal_top1": 0.06379278833767996,
+      "ideal_top5": 0.31896394168839987,
+      "median_words_fitting": 16.0
+    },
+    "10_facts": {
+      "top1": 0.03333333333333333,
+      "top5": 0.06,
+      "in_dictionary": 0.628,
+      "consistent": 0.021231422505307854,
+      "ideal_top1": 0.9633333333333334,
+      "ideal_top5": 1.0,
+      "median_words_fitting": 1.0
+    },
+    "seconds_per_prompt_batched": 0.013490265740288629,
+    "projected_hours_per_run": 4.137231143904321,
+    "projected_grid_hours_on_2_GPUs": 48.40560438368056
+  }
+}

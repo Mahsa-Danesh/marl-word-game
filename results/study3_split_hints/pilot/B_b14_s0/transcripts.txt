@@ -1,0 +1,90 @@
+=== episode 0: hidden word = 'elk', starter = P0 ===
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 ASK   'Is it flexible?' -> No
+  P0 ASK   'Is it used for eating or drinking?' -> No
+  P1 ASK   'Is it a living thing?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is it found in a forest?' -> Yes
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 ASK   'Does it live in cold places?' -> Yes
+  P0 ASK   'Is it found in a forest?' -> Yes
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 ASK   'Is the word shorter than five letters?' -> Yes
+  P0 ASK   'Is it found in the mountains?' -> No
+  P1 GUESS 'elk' -> CORRECT
+  success=True  questions=[8.0, 7.0]  shares=[0.0, 0.0]  returns=[0.6899999976158142, 11.960000038146973]
+=== episode 1: hidden word = 'bear', starter = P1 ===
+  P1 ASK   'Does the word contain the letter E?' -> Yes
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 ASK   'Is it brown?' -> No
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Does it have four legs?' -> Yes
+  P0 ASK   'Does it live in cold places?' -> Yes
+  P1 ASK   'Is it bigger than a person?' -> Yes
+  P0 ASK   'Does it have a tail?' -> No
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 ASK   'Does the word start with the letter B?' -> Yes
+  P1 GUESS 'bear' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[0.0, 0.0]  returns=[1.559999942779541, 11.0600004196167]
+=== episode 2: hidden word = 'rhinoceros', starter = P0 ===
+  P0 ASK   'Is it found in a bathroom?' -> No
+  P1 ASK   'Is it colorful?' -> No
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Is it associated with the past or history?' -> No
+  P0 ASK   'Is it found on a farm?' -> No
+  P1 ASK   'Is it found on a farm?' -> No
+  P0 ASK   'Can it swim?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> Yes
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Is it furry or fluffy?' -> No
+  P1 ASK   'Is it a living thing?' -> Yes
+  P0 ASK   'Does it move by itself?' -> No
+  P1 ASK   'Does it have teeth?' -> Yes
+  P0 GUESS 'rhinoceros' -> CORRECT
+  success=True  questions=[8.0, 8.0]  shares=[0.0, 0.0]  returns=[12.319999694824219, 0.20000000298023224]
+=== episode 3: hidden word = 'camel', starter = P1 ===
+  P1 ASK   'Does the word contain a double letter?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Is it a food?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Does it have a face?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it a plant?' -> No
+  P1 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P0 ASK   'Can a person ride it?' -> Yes
+  P1 ASK   'Is it found in a bathroom?' -> No
+  P0 GUESS 'camel' -> CORRECT
+  success=True  questions=[6.0, 7.0]  shares=[0.0, 0.0]  returns=[12.109999656677246, 0.7200000286102295]
+=== episode 4: hidden word = 'lemur', starter = P0 ===
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does the word start with the letter C?' -> No
+  P0 ASK   'Is it used in summer?' -> No
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it used for eating or drinking?' -> No
+  P0 ASK   'Is it heavy?' -> No
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does it live in cold places?' -> No
+  P0 ASK   'Is it light in weight?' -> No
+  P1 ASK   'Is it brown?' -> No
+  P0 ASK   'Does it eat meat?' -> No
+  P1 ASK   'Does it lay eggs?' -> Yes
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 GUESS 'lemur' -> CORRECT
+  success=True  questions=[9.0, 8.0]  shares=[0.0, 0.0]  returns=[1.2100000381469727, 11.600000381469727]

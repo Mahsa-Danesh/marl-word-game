@@ -1,0 +1,330 @@
+# One yes/no question per line. Lines starting with # are ignored.
+# Kingdom / living
+Is it alive?
+Is it a living thing?
+Is it an animal?
+Is it a plant?
+Is it a person?
+Is it a job or a role a person can have?
+Is it a mammal?
+Is it a bird?
+Is it a fish?
+Is it an insect?
+Is it a reptile?
+Is it an amphibian?
+Does it live in the ocean?
+Does it live in water?
+Can it fly?
+Can it swim?
+Does it have legs?
+Does it have four legs?
+Does it have more than four legs?
+Does it have wings?
+Does it have feathers?
+Does it have fur?
+Does it have scales?
+Does it have a shell?
+Does it have a tail?
+Does it have horns or antlers?
+Does it lay eggs?
+Is it a wild animal?
+Is it a pet?
+Is it a farm animal?
+Does it live in Africa?
+Does it live in the jungle?
+Does it live in cold places?
+Is it a predator?
+Does it eat meat?
+Is it dangerous to humans?
+Is it venomous or poisonous?
+Is it a baby animal?
+Is it a tree?
+Is it a flower?
+Does it grow in the ground?
+Does it have leaves?
+Does it have thorns?
+# Food
+Can you eat it?
+Is it a food?
+Is it a fruit?
+Is it a vegetable?
+Is it a drink?
+Is it a dessert?
+Is it sweet?
+Is it sour?
+Is it spicy?
+Is it salty?
+Is it a snack?
+Is it a dairy product?
+Is it made from meat?
+Is it a baked good?
+Is it eaten for breakfast?
+Is it usually eaten hot?
+Is it usually eaten cold?
+Is it a condiment or sauce?
+Is it a nut or seed?
+Is it yellow when ripe?
+Is it red when ripe?
+Is it green?
+Does it grow on trees?
+Does it have a pit or stone inside?
+Does it have to be peeled before eating?
+Is it a liquid?
+Does it contain caffeine?
+Does it contain alcohol?
+Is it made from flour?
+Is it a dish from Asia?
+Is it a dish from Italy?
+Is it a dish from Mexico?
+Is it fast food?
+# Artifacts / function
+Is it man-made?
+Is it an object made by people?
+Is it a tool?
+Is it a kitchen item?
+Is it used for cooking?
+Is it used for eating or drinking?
+Is it used for cleaning?
+Is it used for building or repairing?
+Is it used in the garden?
+Is it a vehicle?
+Does it have wheels?
+Does it have an engine?
+Does it travel on water?
+Does it travel in the air?
+Does it travel on rails?
+Can a person ride it?
+Can it carry more than ten people?
+Is it used for transport?
+Is it clothing?
+Is it worn on the head?
+Is it worn on the feet?
+Is it worn on the hands?
+Is it worn around the neck?
+Is it worn in cold weather?
+Is it jewelry?
+Is it an accessory?
+Is it furniture?
+Can you sit on it?
+Can you sleep on it?
+Is it found in a bedroom?
+Is it found in a bathroom?
+Is it found in a kitchen?
+Is it found in a living room?
+Is it found in an office?
+Is it found in a school?
+Is it found in a garage?
+Is it found outdoors?
+Is it found indoors?
+Is it a household item?
+Is it electronic?
+Does it use electricity?
+Does it use batteries?
+Does it have a screen?
+Does it make sound?
+Is it used to communicate?
+Is it used for entertainment?
+Is it a musical instrument?
+Do you blow into it to play it?
+Does it have strings?
+Do you hit it to make sound?
+Is it a toy?
+Is it used in a sport?
+Is it a ball?
+Is it used in a game?
+Is it used for writing or drawing?
+Is it made of paper?
+Is it used to store things?
+Is it a container?
+Can it hold liquid?
+Does it have a lid?
+Does it have a handle?
+Does it have a blade?
+Is it sharp?
+Is it pointed?
+Is it a weapon?
+Is it used for safety or protection?
+Is it used in medicine or health care?
+Is it used for personal hygiene?
+Is it used to measure something?
+Is it used for seeing or looking?
+Does it give off light?
+Does it give off heat?
+Is it used for opening or closing things?
+Does it have buttons?
+Does it have a lock?
+Can it be folded?
+Is it used by a doctor?
+Is it used by a farmer?
+Is it used by a soldier?
+Is it used at a party?
+Is it associated with Christmas or winter holidays?
+Is it associated with the beach?
+Is it associated with the sea or sailing?
+Is it associated with school?
+Is it associated with royalty?
+Is it associated with fairy tales or magic?
+Is it associated with the past or history?
+Is it a modern invention from the last hundred years?
+Is it a part of a car?
+Is it a part of a house?
+Is it a part of the body?
+Is it an internal organ?
+Is it on the face?
+Is it part of the arm or hand?
+Is it part of the leg or foot?
+# Places / nature
+Is it a place?
+Is it a building?
+Can you go inside it?
+Do people live in it?
+Is it a place where people work?
+Is it a place where you buy things?
+Is it a religious building?
+Is it a natural feature of the landscape?
+Is it a body of water?
+Is it found in the sky?
+Is it in outer space?
+Is it a weather phenomenon?
+Is it made of water or ice?
+Is it a natural material?
+Is it a material or substance?
+Is it a metal?
+Is it valuable or expensive?
+Is it a precious stone or gem?
+Is it made of wood?
+Is it made of metal?
+Is it made of glass?
+Is it made of plastic?
+Is it made of cloth or fabric?
+Is it made of leather?
+Is it made of stone or rock?
+Is it a gas?
+Does it burn?
+Is it related to fire?
+# Physical properties
+Is it bigger than a person?
+Is it bigger than a car?
+Is it bigger than a house?
+Is it smaller than a hand?
+Is it smaller than a coin?
+Can you hold it in one hand?
+Can you lift it easily?
+Is it heavy?
+Is it light in weight?
+Is it round?
+Is it long and thin?
+Is it flat?
+Is it square or rectangular?
+Is it soft?
+Is it hard?
+Is it fragile?
+Is it flexible?
+Is it hollow?
+Is it wet?
+Is it hot?
+Is it cold?
+Is it white?
+Is it black?
+Is it brown?
+Is it red?
+Is it blue?
+Is it yellow?
+Is it orange?
+Is it colorful?
+Is it shiny?
+Is it transparent?
+Does it smell strong?
+Is it noisy?
+Does it move by itself?
+Does it have moving parts?
+Does it have a door?
+Does it have windows?
+Does it have a motor?
+Does it have a seat?
+Does it come in pairs?
+Is there usually more than one of it?
+Does it have a face?
+Does it have teeth?
+Does it have eyes?
+Does it have a hole in it?
+Does it need to be plugged in?
+Is it sticky?
+Is it furry or fluffy?
+Is it striped or spotted?
+# Use and context
+Do most people own one?
+Do people use it every day?
+Is it found in most homes?
+Is it cheap?
+Is it disposable?
+Is it used only by adults?
+Is it used by children?
+Is it alive at some point of its life?
+Is it used in summer?
+Is it used in winter?
+Is it used at night?
+Is it used in the rain?
+Is it used for sleeping?
+Is it used for decoration?
+Is it used for fun?
+Is it used for work?
+Is it used for travel?
+Is it used for sports or exercise?
+Is it used for music?
+Is it used for art?
+Is it used for reading?
+Is it used for money or payment?
+Is it used to tell time?
+Is it used to carry things?
+Is it used to tie or fasten things?
+Is it used to cut things?
+Is it used to hit things?
+Is it used to dig?
+Is it used to hold food?
+Is it used with water?
+Is it used with fire?
+Is it used in a hospital?
+Is it used in a restaurant?
+Is it used on a farm?
+Is it used on a ship?
+Is it used in the army?
+Is it found in a zoo?
+Is it found in a forest?
+Is it found in a desert?
+Is it found on a beach?
+Is it found in a city?
+Is it found on a farm?
+Is it found in the garden?
+Is it found under the ground?
+Is it found in the mountains?
+Is it something you can wear?
+Is it something you can drink?
+Is it something you can ride?
+Is it something you can climb?
+Is it something you can open?
+Is it something you can plant?
+Is it something you can throw?
+Is it something you can grow?
+Is it something you can read?
+Is it something you can play?
+Is it something you can break easily?
+Is it something you would give as a gift?
+Is it something children are afraid of?
+Is it something you see every day?
+Is it a symbol of something?
+# Word form
+Is the word longer than six letters?
+Is the word shorter than five letters?
+Does the word start with a vowel?
+Does the word start with the letter S?
+Does the word start with the letter C?
+Does the word start with the letter B?
+Does the word start with the letter P?
+Does the word start with a letter from A to M?
+Does the word contain the letter E?
+Does the word contain the letter A?
+Is the word made of two words?
+Does the word end with the letter E?
+Does the word end with the letter R?
+Does the word contain a double letter?

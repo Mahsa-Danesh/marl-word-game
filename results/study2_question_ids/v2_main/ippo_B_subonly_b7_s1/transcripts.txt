@@ -1,0 +1,106 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used for seeing or looking?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Is it a modern invention from the last hundred years?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 PASS
+  P1 ASK   'Is it used for work?' -> No
+  P0 PASS
+  P1 ASK   'Is it usually eaten hot?' -> No
+  P0 PASS
+  P1 SHARE 'Is it usually eaten hot?' = No
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 SHARE 'Is it used for work?' = No
+  P0 ASK   'Is it found on a farm?' -> Yes
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it used for seeing or looking?' -> No
+  P0 ASK   'Is it something you see every day?' -> No
+  success=False  questions=[7.0, 6.0]  shares=[0.0, 4.0]  returns=[-2.4600000381469727, -2.450000047683716]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it found in a city?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it a symbol of something?' -> No
+  P0 PASS
+  P1 ASK   'Is it sweet?' -> No
+  P0 ASK   'Is it found on a beach?' -> No
+  P1 ASK   'Is it an object made by people?' -> No
+  P0 PASS
+  P1 ASK   'Do most people own one?' -> No
+  P0 ASK   'Is it a modern invention from the last hundred years?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it associated with the past or history?' -> No
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 SHARE 'Is it an object made by people?' = No
+  P0 ASK   'Does the word contain the letter E?' -> Yes
+  P1 SHARE 'Is it man-made?' = No
+  P0 SHARE 'Does the word contain the letter E?' = Yes
+  P1 PASS
+  success=False  questions=[7.0, 7.0]  shares=[1.0, 3.0]  returns=[-2.4700000286102295, -2.5]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is it brown?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 ASK   'Is it a material or substance?' -> No
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 ASK   'Is it alive?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it bigger than a person?' -> No
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[4.0, 5.0]  shares=[0.0, 0.0]  returns=[-0.25999999046325684, 9.6899995803833]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it sour?' -> No
+  P0 PASS
+  P1 ASK   'Is it associated with school?' -> No
+  P0 PASS
+  P1 ASK   'Does it grow in the ground?' -> No
+  P0 ASK   'Is it bigger than a person?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it flat?' -> No
+  P1 ASK   'Is it a modern invention from the last hundred years?' -> No
+  P0 ASK   'Is it round?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Is it used by children?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 SHARE 'Is it used by children?' = No
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 SHARE 'Is it a modern invention from the last hundred years?' = No
+  P0 SHARE 'Is it used for entertainment?' = Yes
+  P1 SHARE 'Is it sour?' = No
+  success=False  questions=[7.0, 7.0]  shares=[1.0, 3.0]  returns=[-2.450000047683716, -2.490000009536743]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it made of cloth or fabric?' -> No
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it associated with school?' -> No
+  P1 ASK   'Is it used for seeing or looking?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it used for cooking?' -> No
+  P0 ASK   'Is it something you can wear?' -> No
+  P1 SHARE 'Is it used with water?' = No
+  P0 ASK   'Is it used by children?' -> No
+  P1 SHARE 'Is it used for seeing or looking?' = No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Is it something you can wear?' -> No
+  P0 SHARE 'Does it have legs?' = Yes
+  P1 SHARE 'Is it used for cooking?' = No
+  P0 SHARE 'Is it used by children?' = No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 PASS
+  P1 ASK   'Does the word contain the letter A?' -> No
+  P0 PASS
+  success=False  questions=[7.0, 7.0]  shares=[2.0, 3.0]  returns=[-2.4600000381469727, -2.5]

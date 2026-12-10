@@ -1,0 +1,131 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it found in a school?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 SHARE 'Is it a symbol of something?' = No
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 SHARE 'Is it a living thing?' = No
+  P0 SHARE 'Is it found in a school?' = No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 PASS
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it used for work?' -> No
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Is it a household item?' -> No
+  P1 ASK   'Is it used by a farmer?' -> Yes
+  P0 ASK   'Does the word end with the letter R?' -> No
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 ASK   'Is it man-made?' -> No
+  P1 GUESS 'donkey' -> wrong
+  success=False  questions=[9.0, 10.0]  shares=[2.0, 2.0]  returns=[0.5400000214576721, 0.20999999344348907]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the word longer than six letters?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Does the word start with the letter S?' -> Yes
+  P1 ASK   'Is it a symbol of something?' -> No
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 ASK   'Does the word contain the letter A?' -> No
+  P0 ASK   'Does the word end with the letter R?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[7.0, 8.0]  shares=[0.0, 0.0]  returns=[12.010000228881836, 1.2699999809265137]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Is it a kitchen item?' -> No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 PASS
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Can it hold liquid?' -> No
+  P1 ASK   'Is it colorful?' -> No
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 SHARE 'Is it heavy?' = No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it found in a kitchen?' -> No
+  P0 ASK   'Is it found in a forest?' -> Yes
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Does the word end with the letter R?' -> Yes
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[10.0, 10.0]  shares=[1.0, 1.0]  returns=[1.7899999618530273, 11.0]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 ASK   'Is it used for decoration?' -> No
+  P0 SHARE 'Is it found in a kitchen?' = No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it bigger than a person?' -> Yes
+  P1 SHARE 'Is it used for decoration?' = No
+  P0 ASK   'Does it eat meat?' -> No
+  P1 ASK   'Is it a modern invention from the last hundred years?' -> No
+  P0 ASK   'Is it used in the army?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> No
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 SHARE 'Is it a modern invention from the last hundred years?' = No
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 ASK   'Is it used by children?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 SHARE 'Is it used by children?' = No
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 ASK   'Is it colorful?' -> No
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 ASK   'Is it used in a game?' -> Yes
+  P0 ASK   'Does it have more than four legs?' -> Yes
+  P1 ASK   'Is it an object made by people?' -> No
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[10.0, 8.0]  shares=[1.0, 3.0]  returns=[12.770000457763672, 0.14000000059604645]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Does the word start with the letter S?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used in summer?' -> No
+  P0 ASK   'Is it used by children?' -> No
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 SHARE 'Does the word start with the letter S?' = No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 ASK   'Does the word contain a double letter?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Does the word contain the letter E?' -> No
+  P1 ASK   'Does the word contain the letter A?' -> No
+  P0 ASK   'Does the word start with a vowel?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 ASK   'Is it heavy?' -> Yes
+  P0 GUESS 'panther' -> wrong
+  success=False  questions=[10.0, 10.0]  shares=[1.0, 2.0]  returns=[-1.0399999618530273, 1.7999999523162842]

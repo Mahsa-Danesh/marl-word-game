@@ -1,0 +1,215 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object larger than a stapler?' -> No
+  P1 PASS
+  P0 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P1 ASK   'Does it refer to a natural element or a man-made object?' -> No
+  P0 ASK   'Is it used for art?' -> No
+  P1 SHARE 'Does it refer to a natural element or a man-made object?' = No
+  P0 SHARE 'Is it used for art?' = No
+  P1 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P0 ASK   'Does it have a P?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Does it have a P?' = No
+  P1 SHARE 'Is the object a solid item you can hold in one hand?' = No
+  P0 ASK   'Is it used for work?' -> No
+  P1 ASK   'Does the object have water-related components or concepts?' -> No
+  P0 SHARE 'Is it used for work?' = No
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 SHARE 'Is the object larger than a stapler?' = No
+  P1 SHARE 'Does the object have water-related components or concepts?' = No
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 ASK   'Is the secret word larger than a pill?' -> Yes
+  P0 SHARE 'Does the object involve nature in some way?' = Yes
+  P1 SHARE 'Is the secret word larger than a pill?' = Yes
+  P0 ASK   'Is the secret word related to something you might find on an airplane?' -> No
+  P1 ASK   'Is the object a household item?' -> No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 SHARE 'Is the object a household item?' = No
+  P0 ASK   'Is the secret word an item found in a kitchen?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 ASK   'Does the object have air-related uses?' -> No
+  P1 SHARE 'Is it found in a bedroom?' = No
+  P0 ASK   'Is it used in a sport?' -> No
+  P1 ASK   'Is it soft?' -> No
+  P0 ASK   'Is the secret word an object typically associated with clothing or food?' -> No
+  P1 SHARE 'Is it soft?' = No
+  P0 SUMMARY "animal"
+  P1 SUMMARY "animal"
+  P0 GUESS NOW -> wrong
+  success=False  questions=[14.0, 9.0]  shares=[5.0, 9.0]  returns=[-3.0299999713897705, -2.7799999713897705]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Is it used in medicine or health care?' -> No
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Is it something you see every day?' -> No
+  P1 ASK   'Does the object involve nature in some way?' -> Yes
+  P0 ASK   'Is it used in a restaurant?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it something you see every day?' = No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Is the secret word related to technology or nature?' -> No
+  P1 SHARE 'Is it a mammal?' = Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 SHARE 'Does the object involve nature in some way?' = Yes
+  P0 SHARE 'Is it used in medicine or health care?' = No
+  P1 SUMMARY "animal"
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Does the object have air-related uses?' -> No
+  P0 SHARE 'Is it used in a restaurant?' = No
+  P1 SHARE 'Does the object have air-related uses?' = No
+  P0 ASK   'Is the secret word larger than a pill?' -> No
+  P1 ASK   'Is it used for seeing or looking?' -> No
+  P0 ASK   'Is the secret word a noun referring to an object or tool?' -> No
+  P1 SHARE 'Is it used for seeing or looking?' = No
+  P0 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P1 ASK   'Is the secret word a tangible object found in a home?' -> No
+  P0 ASK   'Does the object have water-related components or concepts?' -> No
+  P1 SHARE 'Is the secret word a tangible object found in a home?' = No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Is the object something you typically wear?' -> No
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 SHARE 'Is the object something you typically wear?' = No
+  P0 SHARE 'Is it found in most homes?' = No
+  P1 ASK   'Do most people own one?' -> No
+  P0 ASK   'Is it used for art?' -> No
+  P1 SHARE 'Do most people own one?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does it refer to a natural element or a man-made object?' -> No
+  P0 GUESS NOW -> wrong
+  success=False  questions=[14.0, 10.0]  shares=[5.0, 9.0]  returns=[-3.0399999618530273, -2.8299999237060547]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 SHARE 'Is the secret word a common household item?' = No
+  P1 ASK   'Does it have a P?' -> No
+  P0 ASK   'Is the secret word associated with electronics or technology?' -> No
+  P1 ASK   'Is it used for safety or protection?' -> No
+  P0 ASK   'Does it have a P?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is the object related to food preparation?' -> No
+  P1 SHARE 'Does it have a P?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Is the secret word related to a home or outdoor item?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Do people use it every day?' -> No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Is the secret word related to technology or nature?' -> Yes
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 SHARE 'Is it used for safety or protection?' = No
+  P0 SHARE 'Is there usually more than one of it?' = No
+  P1 SHARE 'Is it something you see every day?' = No
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P0 SHARE 'Do people use it every day?' = No
+  P1 SHARE 'Does the object have a living organism associated with it?' = Yes
+  P0 ASK   'Do most people own one?' -> No
+  P1 ASK   'Is the object a household item?' -> No
+  P0 ASK   'Is the object related to food preparation or consumption?' -> No
+  P1 SHARE 'Is the object a household item?' = No
+  P0 SHARE 'Does it have a P?' = No
+  P1 ASK   'Does the object have water-related components or concepts?' -> No
+  P0 SUMMARY "something alive"
+  P1 SHARE 'Does the object have water-related components or concepts?' = No
+  P0 GUESS NOW -> CORRECT
+  success=True  questions=[14.0, 10.0]  shares=[5.0, 10.0]  returns=[8.960000038146973, 9.1899995803833]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is the object a soft item?' -> No
+  P0 ASK   'Is it something you can wear?' -> No
+  P1 SHARE 'Is the object a soft item?' = No
+  P0 SHARE 'Is it something you can wear?' = No
+  P1 ASK   'Is it a material or substance?' -> No
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 SHARE 'Is it a material or substance?' = No
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Is the object larger than a shoe?' -> Yes
+  P0 SHARE 'Can you hold it in one hand?' = No
+  P1 SHARE 'Is the object larger than a shoe?' = Yes
+  P0 SHARE 'Does it have a face?' = Yes
+  P1 SUMMARY "animal"
+  P0 ASK   'Is it something you can drink?' -> No
+  P1 ASK   'Does the object have air-related uses?' -> No
+  P0 SHARE 'Is it something you can drink?' = No
+  P1 SHARE 'Does the object have air-related uses?' = No
+  P0 ASK   'Is the object larger than a tennis ball?' -> Yes
+  P1 PASS
+  P0 ASK   'Does the object have water-related components or concepts?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it found indoors?' -> No
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Is the secret word related to a home or outdoor item?' -> No
+  P1 ASK   'Does it have a P?' -> No
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 SUMMARY "natural organism"
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 PASS
+  P0 ASK   'Is the object larger than a stapler?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 ASK   'Does the object have water-related components or concepts?' -> No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 SHARE 'Does it have a P?' = No
+  P0 ASK   'Is the secret word related to indoor objects?' -> No
+  P1 SHARE 'Does the object have water-related components or concepts?' = No
+  P0 GUESS NOW -> wrong
+  success=False  questions=[14.0, 8.0]  shares=[6.0, 7.0]  returns=[-3.0299999713897705, -2.640000104904175]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 PASS
+  P0 ASK   'Is it a household item?' -> No
+  P1 ASK   'Is the object a tool or a household item?' -> No
+  P0 ASK   'Is it used in a sport?' -> No
+  P1 SHARE 'Is the object a tool or a household item?' = No
+  P0 ASK   'Is the secret word related to something you might find on an airplane?' -> No
+  P1 ASK   'Is it used for seeing or looking?' -> No
+  P0 SHARE 'Is it used in a sport?' = No
+  P1 SHARE 'Is it used for seeing or looking?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P1 ASK   'Is the secret word larger than a pill?' -> Yes
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 SHARE 'Is it a household item?' = No
+  P1 ASK   'Is the object larger than a stapler?' -> Yes
+  P0 ASK   'Is it used in summer?' -> No
+  P1 ASK   'Is it soft?' -> No
+  P0 SHARE 'Do people use it every day?' = No
+  P1 SHARE 'Is the secret word larger than a pill?' = Yes
+  P0 ASK   'Is it something you can grow?' -> No
+  P1 SHARE 'Is there usually more than one of it?' = No
+  P0 SHARE 'Is there usually more than one of it?' = No
+  P1 ASK   'Does the object have water-related components or concepts?' -> No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 SHARE 'Does the object have a living organism associated with it?' = Yes
+  P0 ASK   'Is the secret word related to technology or nature?' -> Yes
+  P1 SHARE 'Is the object larger than a stapler?' = Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 SHARE 'Does the object have water-related components or concepts?' = No
+  P0 ASK   'Is the object larger than a donut?' -> Yes
+  P1 ASK   'Does it have a P?' -> No
+  P0 SUMMARY "something alive"
+  P1 SUMMARY "animal"
+  P0 GUESS NOW -> wrong
+  success=False  questions=[14.0, 10.0]  shares=[5.0, 8.0]  returns=[-3.0199999809265137, -2.8399999141693115]

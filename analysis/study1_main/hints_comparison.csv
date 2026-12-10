@@ -1,0 +1,24 @@
+reward,budget,setting,success,free_ride,seeds
+A,7,no hints (v2),0.363,0.0,3
+A,7,with hints (phase 1),0.565,0.0,5
+A,10,no hints (v2),0.82,0.0,3
+A,10,with hints (phase 1),0.946,0.0,5
+A,14,no hints (v2),0.979,0.006,3
+A,14,with hints (phase 1),0.994,0.302,5
+B,7,no hints (v2),0.232,0.0,3
+B,7,with hints (phase 1),0.311,0.0,5
+B,10,no hints (v2),0.554,0.0,3
+B,10,with hints (phase 1),0.666,0.0,5
+B,14,no hints (v2),0.873,0.0,3
+B,14,with hints (phase 1),0.941,0.0,5
+B_qonly,7,no hints (v2),0.352,0.0,3
+B_qonly,7,with hints (phase 1),0.552,0.0,5
+B_qonly,10,no hints (v2),0.792,0.0,3
+B_qonly,14,no hints (v2),0.974,0.0,3
+B_qonly,14,with hints (phase 1),0.993,0.0,5
+C,7,no hints (v2),0.308,0.0,3
+C,7,with hints (phase 1),0.504,0.0,5
+C,10,no hints (v2),0.71,0.0,3
+C,10,with hints (phase 1),0.9,0.0,5
+C,14,no hints (v2),0.912,0.0,3
+C,14,with hints (phase 1),0.981,0.0,5

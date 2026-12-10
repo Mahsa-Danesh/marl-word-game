@@ -1,0 +1,109 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it found in a school?' -> No
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it found on a beach?' -> No
+  P0 ASK   'Is it used in summer?' -> No
+  P1 SHARE 'Does the word contain the letter E?' = No
+  P0 SHARE 'Is it associated with Christmas or winter holidays?' = No
+  P1 SHARE 'Is it found on a beach?' = No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 SHARE 'Is it used in the garden?' = No
+  P1 ASK   'Is it used for travel?' -> No
+  P0 SHARE 'Is it used with water?' = No
+  success=False  questions=[7.0, 6.0]  shares=[3.0, 4.0]  returns=[-0.9399999976158142, -1.6399999856948853]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the word longer than six letters?' -> No
+  P0 ASK   'Does the word end with the letter E?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Does the word start with the letter S?' -> Yes
+  P1 SHARE 'Is it used by children?' = Yes
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Does the word end with the letter R?' -> No
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 GUESS 'slide' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[0.0, 1.0]  returns=[0.12999999523162842, 1.2400000095367432]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word start with the letter S?' -> Yes
+  P0 PASS
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is it found in a bathroom?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is it used with water?' -> No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 SHARE 'Does the word contain the letter E?' = No
+  P0 SHARE 'Does it have a tail?' = Yes
+  success=False  questions=[7.0, 7.0]  shares=[2.0, 1.0]  returns=[-1.6299999952316284, 0.03999999910593033]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it light in weight?' -> No
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 PASS
+  P0 ASK   'Is it used with water?' -> No
+  P1 SHARE 'Is it light in weight?' = No
+  P0 SHARE 'Is it found in a kitchen?' = No
+  P1 ASK   'Is it associated with the past or history?' -> No
+  P0 PASS
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 PASS
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 ASK   'Is the word longer than six letters?' -> No
+  P1 SHARE 'Does the word contain the letter E?' = No
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 ASK   'Is it used by children?' -> No
+  P0 SHARE 'Is it a symbol of something?' = No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Does the word contain the letter A?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Does the word end with the letter R?' -> No
+  P1 SHARE 'Is it used by children?' = No
+  success=False  questions=[6.0, 7.0]  shares=[2.0, 3.0]  returns=[-1.2799999713897705, -0.6499999761581421]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 PASS
+  P1 ASK   'Is it a symbol of something?' -> Yes
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 PASS
+  P1 ASK   'Is it used with water?' -> No
+  P0 PASS
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word contain the letter E?' -> No
+  P0 ASK   'Is it found in the sky?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 PASS
+  P1 ASK   'Does the word start with the letter S?' -> No
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 ASK   'Is it a natural material?' -> No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Is it found in a garage?' -> No
+  P1 GUESS 'lion' -> wrong
+  success=False  questions=[5.0, 7.0]  shares=[1.0, 2.0]  returns=[-0.03999999910593033, 0.14000000059604645]

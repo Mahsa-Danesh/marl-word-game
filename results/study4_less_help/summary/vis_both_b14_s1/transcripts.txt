@@ -1,0 +1,173 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object larger than a stapler?' -> No
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Is it something you can read?' = No
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 ASK   'Does it have legs?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the object a living animal?' -> No
+  P1 PASS
+  P0 SHARE 'Is the object larger than a stapler?' = No
+  P1 PASS
+  P0 SHARE 'Is the object a living animal?' = No
+  P1 PASS
+  P0 ASK   'Does the object have living components?' -> Yes
+  P1 PASS
+  P0 SUMMARY "animal"
+  P1 SUMMARY "not electronic device"
+  P0 SUMMARY "biological entity"
+  P1 SUMMARY "animal"
+  P0 ASK   'Does it smell strong?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 SUMMARY "farm product"
+  P1 SUMMARY "farm-related"
+  P0 SUMMARY "land creature"
+  P1 SUMMARY "farm animals"
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[7.0, 1.0]  shares=[3.0, 1.0]  returns=[9.470000267028809, 9.899999618530273]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does the object involve animal life?' -> Yes
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 SHARE 'Do people use it every day?' = No
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 SHARE 'Does the object involve animal life?' = Yes
+  P1 PASS
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 PASS
+  P0 SUMMARY "living organism"
+  P1 SUMMARY "not electronic device"
+  P0 ASK   'Is it larger than a hand-held object?' -> No
+  P1 PASS
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 PASS
+  P0 SUMMARY "biological entity"
+  P1 SUMMARY "living organism"
+  P0 SUMMARY "something alive"
+  P1 SUMMARY "biological entity"
+  P0 ASK   'Is the secret word a living organism?' -> No
+  P1 PASS
+  P0 SHARE 'Is the secret word a living organism?' = No
+  P1 PASS
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 SUMMARY "not a fish"
+  P0 ASK   'Is it used on a farm?' -> Yes
+  P1 PASS
+  P0 SUMMARY "mammal"
+  P1 PASS
+  P0 SUMMARY "farm animals"
+  P1 PASS
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[9.0, 1.0]  shares=[2.0, 1.0]  returns=[9.350000381469727, 9.890000343322754]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 SHARE 'Is the secret word a common household item?' = No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Are any of the words living things?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the object larger than a stapler?' -> No
+  P1 PASS
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 SUMMARY "land mammal"
+  P1 SUMMARY "not a fish"
+  P0 SUMMARY "land creature"
+  P1 PASS
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 PASS
+  P0 SUMMARY "wild creature"
+  P1 SUMMARY "mammal"
+  P0 SUMMARY "mammal"
+  P1 SUMMARY "land mammal"
+  P0 SUMMARY "animal"
+  P1 SUMMARY "living things"
+  P0 ASK   'Does it eat meat?' -> No
+  P1 SUMMARY "land creature"
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[8.0, 1.0]  shares=[1.0, 1.0]  returns=[9.420000076293945, 9.890000343322754]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used for cooking?' = No
+  P1 PASS
+  P0 ASK   'Does the object involve animal life?' -> Yes
+  P1 PASS
+  P0 ASK   'Are any of the items living organisms?' -> No
+  P1 PASS
+  P0 ASK   'Is the secret word a living creature?' -> Yes
+  P1 PASS
+  P0 SUMMARY "living things"
+  P1 SUMMARY "living things"
+  P0 SHARE 'Are any of the items living organisms?' = No
+  P1 SUMMARY "living thing"
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 SUMMARY "living organism"
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 PASS
+  P0 ASK   'Is the secret word a natural feature or living organism?' -> Yes
+  P1 PASS
+  P0 SUMMARY "something alive"
+  P1 SUMMARY "something alive"
+  P0 SUMMARY "wild animal"
+  P1 SUMMARY "not a fish"
+  P0 SUMMARY "animal"
+  P1 SUMMARY "wild animal"
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it found on a farm?' -> No
+  P1 PASS
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 SUMMARY "biological entity"
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[12.0, 0.0]  shares=[2.0, 0.0]  returns=[9.15999984741211, 9.949999809265137]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is the object used primarily for making or serving food?' -> No
+  P1 PASS
+  P0 ASK   'Does the object belong to a living creature?' -> Yes
+  P1 PASS
+  P0 SHARE 'Is the object used primarily for making or serving food?' = No
+  P1 ASK   'Is the object typically used outdoors?' -> No
+  P0 ASK   'Can it swim?' -> No
+  P1 SHARE 'Is the object typically used outdoors?' = No
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 PASS
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 ASK   'Does it refer to an animal?' -> Yes
+  P0 SUMMARY "living thing"
+  P1 PASS
+  P0 SUMMARY "biological entity"
+  P1 SHARE 'Does it refer to an animal?' = Yes
+  P0 ASK   'Does the object have living parts?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have teeth?' -> Yes
+  P1 SUMMARY "living organism"
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 SUMMARY "living thing"
+  P0 ASK   'Is the object associated with outdoor activities?' -> Yes
+  P1 SUMMARY "biological entity"
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 PASS
+  P0 SUMMARY "wild creature"
+  P1 PASS
+  P0 ASK   'Is the object larger than a shoe?' -> Yes
+  P1 SUMMARY "something alive"
+  P0 GUESS 'tiger' -> CORRECT
+  success=True  questions=[11.0, 2.0]  shares=[1.0, 2.0]  returns=[9.25, 9.8100004196167]

@@ -1,0 +1,782 @@
+[
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "picnic table",
+  "guesses": [
+   "Car",
+   "Truck",
+   "Furniture",
+   "Statue",
+   "Boat"
+  ],
+  "n_words_fitting_facts": 138
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "shorts",
+  "guesses": [
+   "Car",
+   "Phone",
+   "Tree",
+   "Sun",
+   "Rainbow"
+  ],
+  "n_words_fitting_facts": 120
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "scooter",
+  "guesses": [
+   "Car",
+   "Computer",
+   "Telescope",
+   "Microscope",
+   "Safe"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "earring",
+  "guesses": [
+   "Gemstone",
+   "Pebble",
+   "Fossil",
+   "Seeds",
+   "Berries"
+  ],
+  "n_words_fitting_facts": 124
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "bomb",
+  "guesses": [
+   "Math theorem",
+   "Fossil",
+   "Quasar",
+   "Volcano",
+   "Meteorite"
+  ],
+  "n_words_fitting_facts": 135
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "puzzle",
+  "guesses": [
+   "Fantasy creature",
+   "Spacecraft",
+   "Cryptocurrency",
+   "Art installation",
+   "Supernatural phenomenon"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "sheep",
+  "guesses": [
+   "Eagle",
+   "Bear",
+   "Whale",
+   "Deer",
+   "Turtle"
+  ],
+  "n_words_fitting_facts": 133
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "propeller",
+  "guesses": [
+   "Treehouse",
+   "Fence",
+   "Bench",
+   "Statue",
+   "Birdhouse"
+  ],
+  "n_words_fitting_facts": 132
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "campfire",
+  "guesses": [
+   "Rock",
+   "Mineral",
+   "Meteorite",
+   "Fossil",
+   "Crystal"
+  ],
+  "n_words_fitting_facts": 125
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "risotto",
+  "guesses": [
+   "Fantasy creature",
+   "Spacecraft",
+   "Cryptocurrency",
+   "Art installation",
+   "Supernatural phenomenon"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "hose",
+  "guesses": [
+   "Key",
+   "Coin",
+   "Watch",
+   "Gemstone",
+   "Token"
+  ],
+  "n_words_fitting_facts": 105
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "dinosaur",
+  "guesses": [
+   "Tree",
+   "Plant",
+   "Fungus",
+   "Moss",
+   "Bacteria"
+  ],
+  "n_words_fitting_facts": 111
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "tape measure",
+  "guesses": [
+   "Toothbrush",
+   "Scissors",
+   "Remote Control",
+   "Bottle",
+   "Plate"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "mayonnaise",
+  "guesses": [
+   "Phone",
+   "Computer",
+   "Wallet",
+   "Watch",
+   "Book"
+  ],
+  "n_words_fitting_facts": 113
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "street",
+  "guesses": [
+   "Sky",
+   "Wind",
+   "Cloud",
+   "Rain",
+   "Sun"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "pea",
+  "guesses": [
+   "Apple",
+   "Pear",
+   "Corn",
+   "Wheat",
+   "Olive"
+  ],
+  "n_words_fitting_facts": 110
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "mosquito",
+  "guesses": [
+   "Tree",
+   "Bee",
+   "Mushroom",
+   "Snail",
+   "Coral"
+  ],
+  "n_words_fitting_facts": 113
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "wallet",
+  "guesses": [
+   "\u6c99\u53d1",
+   "\u51b0\u7bb1",
+   "\u4e66\u684c",
+   "\u7535\u89c6",
+   "\u5e8a"
+  ],
+  "n_words_fitting_facts": 115
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "purse",
+  "guesses": [
+   "Fridge",
+   "Table",
+   "Chair",
+   "Laptop",
+   "Bookshelf"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "waffle",
+  "guesses": [
+   "Fantasy creature",
+   "Spacecraft",
+   "Cryptocurrency",
+   "Art installation",
+   "Supernatural phenomenon"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "globe",
+  "guesses": [
+   "Rock",
+   "Mineral",
+   "Meteorite",
+   "Fossil",
+   "Geode"
+  ],
+  "n_words_fitting_facts": 121
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "ashtray",
+  "guesses": [
+   "Car",
+   "Furniture",
+   "Appliance",
+   "Tool",
+   "Structure"
+  ],
+  "n_words_fitting_facts": 138
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "skateboard",
+  "guesses": [
+   "Car",
+   "Bike",
+   "Truck",
+   "Boat",
+   "Plane"
+  ],
+  "n_words_fitting_facts": 132
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "robin",
+  "guesses": [
+   "Quartz",
+   "Rock",
+   "Mineral",
+   "Gemstone",
+   "Fossil"
+  ],
+  "n_words_fitting_facts": 109
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "ear",
+  "guesses": [
+   "Technology",
+   "Service",
+   "Information",
+   "Communication",
+   "Money"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "fork",
+  "guesses": [
+   "Coin",
+   "Nail",
+   "Button",
+   "Pea",
+   "Penny"
+  ],
+  "n_words_fitting_facts": 110
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "suit",
+  "guesses": [
+   "Statue",
+   "Monument",
+   "Fountain",
+   "Obelisk",
+   "Statuary"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "taco",
+  "guesses": [
+   "Car",
+   "Boat",
+   "Plane",
+   "Bike",
+   "Truck"
+  ],
+  "n_words_fitting_facts": 137
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "pajamas",
+  "guesses": [
+   "Coin",
+   "Nail",
+   "Button",
+   "Pea",
+   "Penny"
+  ],
+  "n_words_fitting_facts": 110
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "bottle",
+  "guesses": [
+   "spoon",
+   "knife",
+   "toothbrush",
+   "bottle",
+   "remote"
+  ],
+  "n_words_fitting_facts": 117
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "calf",
+  "guesses": [
+   "Tree",
+   "Flower",
+   "Fungus",
+   "Bee",
+   "Mushroom"
+  ],
+  "n_words_fitting_facts": 124
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "seesaw",
+  "guesses": [
+   "Software",
+   "Service",
+   "Concept",
+   "Innovation",
+   "Algorithm"
+  ],
+  "n_words_fitting_facts": 142
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "ladder",
+  "guesses": [
+   "Technology",
+   "Service",
+   "Information",
+   "Communication",
+   "Money"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "engine",
+  "guesses": [
+   "Car",
+   "Phone",
+   "Bike",
+   "Truck",
+   "Boat"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "cup",
+  "guesses": [
+   "Furniture",
+   "Couch",
+   "TV",
+   "Bed",
+   "Table"
+  ],
+  "n_words_fitting_facts": 115
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "yacht",
+  "guesses": [
+   "Telescope",
+   "Microscope",
+   "Binoculars",
+   "\u671b\u8fdc\u955c",
+   "\u663e\u5fae\u955c"
+  ],
+  "n_words_fitting_facts": 135
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "silk",
+  "guesses": [
+   "Rock",
+   "Tree",
+   "Mountain",
+   "Island",
+   "Cliff"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "tie",
+  "guesses": [
+   "Calendar",
+   "Software",
+   "Event",
+   "Concept",
+   "Service"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "trumpet",
+  "guesses": [
+   "Car",
+   "Boat",
+   "Truck",
+   "Bike",
+   "Chair"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "soup",
+  "guesses": [
+   "Fantasy creature",
+   "Spacecraft",
+   "Cryptocurrency",
+   "Art installation",
+   "Supernatural phenomenon"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "mop",
+  "guesses": [
+   "Toothbrush",
+   "Scissors",
+   "Remote Control",
+   "Bottle",
+   "Plate"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "heart",
+  "guesses": [
+   "Fossil",
+   "Rock",
+   "Mineral",
+   "Gemstone",
+   "Shell"
+  ],
+  "n_words_fitting_facts": 113
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "pony",
+  "guesses": [
+   "Concept",
+   "Thought",
+   "Dream",
+   "Nature",
+   "Knowledge"
+  ],
+  "n_words_fitting_facts": 139
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "squirrel",
+  "guesses": [
+   "Eagle",
+   "Fish",
+   "Monkey",
+   "Snake",
+   "Cat"
+  ],
+  "n_words_fitting_facts": 128
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "napkin",
+  "guesses": [
+   "Battery",
+   "Keychain",
+   "Coin",
+   "Flashlight",
+   "Remote Control"
+  ],
+  "n_words_fitting_facts": 121
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "bow",
+  "guesses": [
+   "Dice",
+   "Board",
+   "Card",
+   "Token",
+   "Ball"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "bra",
+  "guesses": [
+   "TV",
+   "Phone",
+   "Board game",
+   "Book",
+   "Card deck"
+  ],
+  "n_words_fitting_facts": 109
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "map",
+  "guesses": [
+   "Tree",
+   "Rain",
+   "Wind",
+   "Cloud",
+   "Flower"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "gum",
+  "guesses": [
+   "Car",
+   "Phone",
+   "Bike",
+   "Truck",
+   "Boat"
+  ],
+  "n_words_fitting_facts": 136
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "mattress",
+  "guesses": [
+   "Furniture",
+   "Decoration",
+   "Appliance",
+   "Game",
+   "Artwork"
+  ],
+  "n_words_fitting_facts": 128
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "museum",
+  "guesses": [
+   "Furniture",
+   "Decoration",
+   "Appliance",
+   "Game",
+   "Artwork"
+  ],
+  "n_words_fitting_facts": 128
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "goal",
+  "guesses": [
+   "Math theorem",
+   "Fossil",
+   "Quasar",
+   "Volcano",
+   "Meteorite"
+  ],
+  "n_words_fitting_facts": 135
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "tractor",
+  "guesses": [
+   "Artwork",
+   "Furniture",
+   "Technology Device",
+   "Jewelry",
+   "Antique"
+  ],
+  "n_words_fitting_facts": 138
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "pillow",
+  "guesses": [
+   "Toothbrush",
+   "Scissors",
+   "Remote Control",
+   "Bottle",
+   "Plate"
+  ],
+  "n_words_fitting_facts": 123
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "dice",
+  "guesses": [
+   "Key",
+   "Token",
+   "Tag",
+   "Badge",
+   "Charm"
+  ],
+  "n_words_fitting_facts": 131
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "sailor",
+  "guesses": [
+   "Quartz",
+   "Rock",
+   "Mineral",
+   "Gemstone",
+   "Fossil"
+  ],
+  "n_words_fitting_facts": 109
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "tablet",
+  "guesses": [
+   "spoon",
+   "knife",
+   "toothbrush",
+   "bottle",
+   "remote"
+  ],
+  "n_words_fitting_facts": 117
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "rose",
+  "guesses": [
+   "Pollen",
+   "Seed",
+   "Spore",
+   "Fungus",
+   "Dust"
+  ],
+  "n_words_fitting_facts": 130
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "vulture",
+  "guesses": [
+   "Bird",
+   "Animal",
+   "Insect",
+   "Waterfall",
+   "Thunder"
+  ],
+  "n_words_fitting_facts": 121
+ },
+ {
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "facts": 3,
+  "secret": "whistle",
+  "guesses": [
+   "Treehouse",
+   "Fence",
+   "Shed",
+   "Bench",
+   "Grill"
+  ],
+  "n_words_fitting_facts": 132
+ }
+]

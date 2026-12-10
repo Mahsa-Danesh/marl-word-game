@@ -1,0 +1,53 @@
+{
+  "writer": "Qwen/Qwen2.5-0.5B-Instruct",
+  "prompt": "cautious",
+  "write_seconds_per_summary": 0.00988088846206665,
+  "n_states": 200,
+  "truthful_rate": 0.125,
+  "mean_recall": 0.10703456041802946,
+  "bits": {
+    "summary": 7.135542851118828,
+    "pairs": 3.9874439310162533,
+    "best_label": 0.3152084866385923
+  },
+  "tokens": {
+    "summary": 2.515,
+    "pairs": 35.715,
+    "best_label_when_available": 3.5757575757575757
+  },
+  "bits_per_token": {
+    "summary": 3.3486608084036855,
+    "pairs": 0.1148097210502702
+  },
+  "label_available_rate": 0.165,
+  "by_history_length": {
+    "truthful": {
+      "2": 0.14,
+      "3": 0.065,
+      "4": 0.1,
+      "5": 0.162,
+      "6": 0.154
+    },
+    "recall": {
+      "2": 0.105,
+      "3": 0.041,
+      "4": 0.098,
+      "5": 0.153,
+      "6": 0.13
+    },
+    "bits_summary": {
+      "2": 8.47,
+      "3": 7.81,
+      "4": 6.665,
+      "5": 6.897,
+      "6": 5.958
+    },
+    "bits_pairs": {
+      "2": 2.001,
+      "3": 3.031,
+      "4": 3.968,
+      "5": 4.981,
+      "6": 6.02
+    }
+  }
+}

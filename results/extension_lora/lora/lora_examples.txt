@@ -1,0 +1,42 @@
+===== FROZEN PLAYER (before) =====
+words: bakery, coal, eggplant, dog, refrigerator, rain, fries, flag, cucumber, llama, horn, car
+  Q: Do muffins correctly categorize all thirteen given fruit names?   split reward 0.00
+words: bakery, can opener, butterfly, horn, llama, cable, sea, refrigerator, beet, coaster, eggplant, goat
+  Q: Is there a word within the list that refers to eating sweet and savory things with multiple layers?   split reward -0.50
+words: flag, bridge, beet, cashew, ukulele, rain, fries, eggplant, cow, butterfly, helmet, bone
+  Q: Does the secret word "bone" stick with you if you break a stack of bananas?   split reward -0.50
+words: coaster, crystal, hummingbird, gazelle, mop, fries, dove, horn, ladybug, chisel, cap, goat
+  Q: Is there any word in the list that can be broken down to two separate words without changing its meaning within or between those   split reward -0.50
+words: camel, ladybug, crystal, cashew, beet, staircase, pig, cutting board, coaster, cucumber, goat, toe
+  Q: Is there a number between one and three that appears in more than half of the analyzed segments?   split reward -0.50
+words: ladybug, shrub, dog, lollipop, cutting board, fries, pig, frisbee, eggplant, toe, gazelle, can opener
+  Q: Which of these is the secret object? It contains exactly two other objects as split side-by-side text blocks in equal quantity   split reward -0.50
+words: horn, reed, llama, staircase, bridge, glue, flag, crystal, refrigerator, helmet, sugar, stomach
+  Q: Is there at least one distinct word from this list that appears more than once in multiple groups?   split reward -0.50
+words: eggplant, camel, lollipop, beet, squid, kayak, staircase, cucumber, cutting board, bakery, bone, toe
+  Q: Is "eggplant" and "cucumber" in the same group?   split reward 0.00
+words: refrigerator, camel, cable, kayak, cucumber, hummingbird, frisbee, cow, chisel, ukulele, flag, glue
+  Q: Is the secret word either "cucumber" or "flag"?   split reward 0.00
+words: fries, beet, butterfly, glue, sugar, helmet, gazelle, squid, coal, coaster, dog, refrigerator
+  Q: Which three out of these five concepts split your group evenly among them?   split reward -0.50
+===== LORA PLAYER (after) =====
+words: bakery, coal, eggplant, dog, refrigerator, rain, fries, flag, cucumber, llama, horn, car
+  Q: Is there an animal?   split reward 0.67
+words: bakery, can opener, butterfly, horn, llama, cable, sea, refrigerator, beet, coaster, eggplant, goat
+  Q: Is there an animal?   split reward 0.83
+words: flag, bridge, beet, cashew, ukulele, rain, fries, eggplant, cow, butterfly, helmet, bone
+  Q: Is there an animal?   split reward 0.83
+words: coaster, crystal, hummingbird, gazelle, mop, fries, dove, horn, ladybug, chisel, cap, goat
+  Q: Is there an animal?   split reward 1.00
+words: camel, ladybug, crystal, cashew, beet, staircase, pig, cutting board, coaster, cucumber, goat, toe
+  Q: Is there an animal?   split reward 0.83
+words: ladybug, shrub, dog, lollipop, cutting board, fries, pig, frisbee, eggplant, toe, gazelle, can opener
+  Q: Is there an animal?   split reward 0.83
+words: horn, reed, llama, staircase, bridge, glue, flag, crystal, refrigerator, helmet, sugar, stomach
+  Q: Is there an animal?   split reward 0.50
+words: eggplant, camel, lollipop, beet, squid, kayak, staircase, cucumber, cutting board, bakery, bone, toe
+  Q: Is there an animal?   split reward 1.00
+words: refrigerator, camel, cable, kayak, cucumber, hummingbird, frisbee, cow, chisel, ukulele, flag, glue
+  Q: Is there an animal?   split reward 0.83
+words: fries, beet, butterfly, glue, sugar, helmet, gazelle, squid, coal, coaster, dog, refrigerator
+  Q: Is there an animal?   split reward 0.83

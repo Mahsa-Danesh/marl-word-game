@@ -1,0 +1,99 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it a mammal?' = Yes
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it found in a zoo?' -> No
+  P1 ASK   'Is it a farm animal?' -> Yes
+  P0 ASK   'Does it have teeth?' -> No
+  P1 SHARE 'Is it a farm animal?' = Yes
+  P0 ASK   'Is it soft?' -> No
+  P1 ASK   'Does it have fur?' -> No
+  P0 ASK   'Is it used for transport?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Does it smell strong?' -> Yes
+  P1 GUESS 'cow' -> CORRECT
+  success=True  questions=[6.0, 5.0]  shares=[1.0, 1.0]  returns=[11.539999961853027, 11.720000267028809]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it used at a party?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 SHARE 'Is it something you can read?' = Yes
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Does it have legs?' -> Yes
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 SHARE 'Does it have legs?' = Yes
+  P0 SHARE 'Is it used by children?' = Yes
+  P1 ASK   'Is it a living thing?' -> Yes
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it used to dig?' -> No
+  P0 ASK   'Does it move by itself?' -> No
+  P1 ASK   'Is it a wild animal?' -> No
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[6.0, 6.0]  shares=[2.0, 2.0]  returns=[11.779999732971191, 11.739999771118164]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Do most people own one?' -> No
+  P0 SHARE 'Is it man-made?' = No
+  P1 SHARE 'Do most people own one?' = No
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 SHARE 'Is it a mammal?' = Yes
+  P1 ASK   'Is it used on a farm?' -> No
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 ASK   'Does it eat meat?' -> No
+  P1 SHARE 'Is it a wild animal?' = Yes
+  P0 ASK   'Is it brown?' -> Yes
+  P1 ASK   'Is it furry or fluffy?' -> Yes
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Is it used in the garden?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[7.0, 7.0]  shares=[2.0, 2.0]  returns=[13.510000228881836, 10.079999923706055]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it light in weight?' -> No
+  P1 ASK   'Is it used for travel?' -> No
+  P0 ASK   'Is it a part of a car?' -> No
+  P1 ASK   'Is it used in the garden?' -> No
+  P0 ASK   'Is it found in a city?' -> No
+  P1 SHARE 'Is it used in the garden?' = No
+  P0 SHARE 'Is it a part of a car?' = No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it round?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 ASK   'Is it wet?' -> No
+  P1 ASK   'Is it found in a zoo?' -> No
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 ASK   'Is it something you can read?' -> No
+  P0 SHARE 'Is it a living thing?' = Yes
+  P1 ASK   'Does it live in cold places?' -> Yes
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 SHARE 'Is it a mammal?' = Yes
+  P1 GUESS 'whale' -> wrong
+  success=False  questions=[7.0, 7.0]  shares=[3.0, 2.0]  returns=[-0.9700000286102295, -0.49000000953674316]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Is it found in an office?' -> No
+  P1 SHARE 'Is it used for fun?' = Yes
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 ASK   'Does it eat meat?' -> Yes
+  P0 SHARE 'Does it have eyes?' = Yes
+  P1 ASK   'Is it found in a zoo?' -> Yes
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 SHARE 'Does it eat meat?' = Yes
+  P0 SHARE 'Is it heavy?' = Yes
+  P1 ASK   'Does it live in cold places?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Is it used for art?' -> Yes
+  P0 ASK   'Is it used in summer?' -> No
+  P1 ASK   'Is it found in the mountains?' -> Yes
+  P0 ASK   'Is it found in the mountains?' -> Yes
+  P1 GUESS 'tiger' -> CORRECT
+  success=True  questions=[7.0, 6.0]  shares=[2.0, 2.0]  returns=[11.300000190734863, 12.460000038146973]

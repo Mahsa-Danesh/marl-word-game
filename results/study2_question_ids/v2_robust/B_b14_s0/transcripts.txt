@@ -1,0 +1,140 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it something you can read?' -> No
+  P1 ASK   'Does it live in cold places?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 ASK   'Is it associated with the past or history?' -> No
+  P0 ASK   'Is it used in summer?' -> No
+  P1 SHARE 'Does it live in cold places?' = No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 SHARE 'Is it associated with the past or history?' = No
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it used for travel?' -> No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it used in medicine or health care?' -> No
+  P0 ASK   'Does it have teeth?' -> No
+  P1 SHARE 'Is it used in medicine or health care?' = No
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[12.0, 9.0]  shares=[0.0, 3.0]  returns=[12.4399995803833, 0.12999999523162842]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it used at a party?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 ASK   'Is it used for eating or drinking?' -> No
+  P0 ASK   'Does it have teeth?' -> No
+  P1 ASK   'Does it have legs?' -> Yes
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 ASK   'Is it used in a restaurant?' -> No
+  P0 ASK   'Is it used in the garden?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is it something you can play?' -> No
+  P1 SHARE 'Is it used for eating or drinking?' = No
+  P0 ASK   'Is there usually more than one of it?' -> Yes
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it used in the garden?' -> No
+  P0 ASK   'Is it something you see every day?' -> No
+  P1 ASK   'Is it a symbol of something?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it found in a forest?' -> No
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[10.0, 10.0]  shares=[0.0, 1.0]  returns=[11.770000457763672, 0.8500000238418579]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it man-made?' -> No
+  P1 PASS
+  P0 ASK   'Does it have wings?' -> No
+  P1 ASK   'Is it used for travel?' -> No
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 ASK   'Does it have teeth?' -> Yes
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it used in a game?' -> Yes
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 ASK   'Is it used by a farmer?' -> No
+  P0 ASK   'Does it eat meat?' -> No
+  P1 ASK   'Is it a predator?' -> No
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[13.0, 12.0]  shares=[0.0, 0.0]  returns=[12.420000076293945, 0.49000000953674316]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is it used to hold food?' -> No
+  P0 ASK   'Is it light in weight?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it usually eaten hot?' -> No
+  P1 ASK   'Is it used in the garden?' -> No
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 SHARE 'Is it used to hold food?' = No
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does it have leaves?' -> No
+  P0 ASK   'Does it have a tail?' -> No
+  P1 ASK   'Is it something you can wear?' -> No
+  P0 ASK   'Does it have a face?' -> Yes
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[9.0, 8.0]  shares=[0.0, 2.0]  returns=[12.770000457763672, -0.20999999344348907]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Is it used to hold food?' -> No
+  P1 PASS
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 PASS
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 ASK   'Can you eat it?' -> No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 ASK   'Is it used for work?' -> No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Is it used in summer?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Can you eat it?' -> No
+  P0 ASK   'Is it used for entertainment?' -> Yes
+  P1 ASK   'Is it a wild animal?' -> Yes
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it associated with the beach?' -> No
+  P0 ASK   'Is it found in a forest?' -> Yes
+  P1 ASK   'Is it found on a farm?' -> No
+  P0 ASK   'Is it something you can read?' -> No
+  P1 SHARE 'Is there usually more than one of it?' = No
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 SHARE 'Is it used with water?' = No
+  P1 ASK   'Is it used by children?' -> No
+  P0 SHARE 'Is it used for fun?' = Yes
+  P1 ASK   'Is it found indoors?' -> No
+  P0 SHARE 'Is it something you can read?' = No
+  P1 ASK   'Does it eat meat?' -> Yes
+  P0 SHARE 'Can you eat it?' = No
+  P1 GUESS 'jaguar' -> wrong
+  success=False  questions=[14.0, 14.0]  shares=[4.0, 1.0]  returns=[1.350000023841858, -1.5]

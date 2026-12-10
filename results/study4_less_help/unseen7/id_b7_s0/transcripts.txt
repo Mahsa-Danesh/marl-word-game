@@ -1,0 +1,107 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object larger than a stapler?' -> No
+  P1 ASK   'Is the secret word related to technology or nature?' -> No
+  P0 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P1 ASK   'Is it found in a bathroom?' -> No
+  P0 SHARE 'Is the object larger than a stapler?' = No
+  P1 ASK   'Is the secret word a tangible object found in a home?' -> No
+  P0 SHARE 'Is the secret word a tangible object you can touch?' = No
+  P1 ASK   'Is it used for entertainment?' -> Yes
+  P0 ASK   'Does it have a P?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Is the secret word a tangible object found in a home?' -> No
+  P1 SHARE 'Is it used for entertainment?' = Yes
+  P0 ASK   'Is it used for work?' -> No
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 SHARE 'Does it have a P?' = No
+  P1 SHARE 'Is the secret word a tangible object found in a home?' = No
+  P0 ASK   'Does the object naturally occur in nature?' -> Yes
+  P1 SHARE 'Is the secret word related to technology or nature?' = No
+  P0 GUESS NOW -> wrong
+  success=False  questions=[6.0, 5.0]  shares=[3.0, 4.0]  returns=[-2.4600000381469727, -2.4000000953674316]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is the secret word related to indoor objects?' -> No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Does the object belong to a living creature?' -> Yes
+  P1 ASK   'Is the secret word larger than a crayon?' -> No
+  P0 SHARE 'Does the object belong to a living creature?' = Yes
+  P1 ASK   'Is it used for travel?' -> No
+  P0 ASK   'Is it used in a restaurant?' -> No
+  P1 SHARE 'Is it used for travel?' = No
+  P0 SHARE 'Is it used in a restaurant?' = No
+  P1 SHARE 'Is the secret word larger than a crayon?' = No
+  P0 ASK   'Is the secret word related to technology or nature?' -> No
+  P1 ASK   'Does the object have air-related uses?' -> No
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 SHARE 'Does the object have air-related uses?' = No
+  P0 ASK   'Is it used for building or repairing?' -> No
+  P1 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 ASK   'Does it have a P?' -> No
+  P0 GUESS NOW -> wrong
+  success=False  questions=[7.0, 6.0]  shares=[2.0, 4.0]  returns=[-2.509999990463257, -2.4600000381469727]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 ASK   'Is it a material or substance?' -> No
+  P0 SHARE 'Is the secret word a common household item?' = No
+  P1 ASK   'Does it have a P?' -> No
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Are any of these words related to food?' -> No
+  P1 SHARE 'Does it have a P?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Does it make sound?' = Yes
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 GUESS NOW -> wrong
+  success=False  questions=[7.0, 5.0]  shares=[2.0, 4.0]  returns=[-2.5, -2.359999895095825]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 ASK   'Is the object a soft item?' -> No
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 SHARE 'Is the object a soft item?' = No
+  P0 SHARE 'Is it heavy?' = Yes
+  P1 ASK   'Is it a material or substance?' -> No
+  P0 ASK   'Is it valuable or expensive?' -> No
+  P1 SHARE 'Is it a material or substance?' = No
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Is it found in a bedroom?' -> No
+  P0 SHARE 'Is it valuable or expensive?' = No
+  P1 SHARE 'Is it found in a bedroom?' = No
+  P0 ASK   'Does it grow in the ground?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Does it start with a consonant?' -> Yes
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Is the secret word a noun referring to an object or tool?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 ASK   'Is the object larger than a tennis ball?' -> Yes
+  P1 SHARE 'Is it found in most homes?' = No
+  P0 GUESS NOW -> wrong
+  success=False  questions=[7.0, 5.0]  shares=[2.0, 5.0]  returns=[-2.4800000190734863, -2.4000000953674316]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 ASK   'Is it used in a restaurant?' -> No
+  P0 SHARE 'Is the object a solid item you can hold in one hand?' = No
+  P1 SHARE 'Is it used in a restaurant?' = No
+  P0 ASK   'Is it used in a sport?' -> No
+  P1 ASK   'Is the secret word a vehicle or tool?' -> No
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Is it found in a garage?' -> No
+  P0 SHARE 'Is there usually more than one of it?' = No
+  P1 ASK   'Is the object used primarily for holding or carrying?' -> No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 SHARE 'Is it found in a garage?' = No
+  P0 ASK   'Is the secret word a kitchen appliance or food item?' -> No
+  P1 ASK   'Does the object have a living organism associated with it?' -> Yes
+  P0 ASK   'Do people use it every day?' -> No
+  P1 SHARE 'Does the object have a living organism associated with it?' = Yes
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 ASK   'Is the secret word larger than a pill?' -> Yes
+  P0 GUESS NOW -> wrong
+  success=False  questions=[7.0, 6.0]  shares=[2.0, 3.0]  returns=[-2.509999990463257, -2.4600000381469727]

@@ -1,0 +1,169 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it found in the garden?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it found in the garden?' = No
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 PASS
+  P0 SHARE 'Is it an object made by people?' = No
+  P1 PASS
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it a bird?' -> No
+  P1 PASS
+  P0 ASK   'Does the word contain a double letter?' -> Yes
+  P1 PASS
+  P0 SHARE 'Is it a bird?' = No
+  P1 PASS
+  P0 ASK   'Does it have teeth?' -> No
+  P1 PASS
+  P0 ASK   'Is it a reptile?' -> No
+  P1 PASS
+  P0 SHARE 'Does it have teeth?' = No
+  P1 PASS
+  P0 ASK   'Is it a farm animal?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Does the word contain a double letter?' -> Yes
+  P0 ASK   'Does it have fur?' -> No
+  P1 SHARE 'Does the word contain a double letter?' = Yes
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[10.0, 2.0]  shares=[4.0, 2.0]  returns=[7.53000020980835, 9.430000305175781]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 SHARE 'Is it man-made?' = No
+  P1 PASS
+  P0 ASK   'Is it a food?' -> No
+  P1 PASS
+  P0 SHARE 'Is it a food?' = No
+  P1 PASS
+  P0 ASK   'Is it found on a farm?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it a farm animal?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 PASS
+  P0 ASK   'Is it a bird?' -> No
+  P1 PASS
+  P0 ASK   'Does it have teeth?' -> No
+  P1 PASS
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[10.0, 1.0]  shares=[2.0, 1.0]  returns=[7.650000095367432, 9.720000267028809]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Is it associated with Christmas or winter holidays?' -> No
+  P1 PASS
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 PASS
+  P0 SHARE 'Is it something you would give as a gift?' = No
+  P1 PASS
+  P0 SHARE 'Is it associated with Christmas or winter holidays?' = No
+  P1 ASK   'Is it man-made?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 SHARE 'Is it man-made?' = No
+  P0 SHARE 'Does it have a tail?' = Yes
+  P1 PASS
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it live in the jungle?' -> No
+  P1 PASS
+  P0 ASK   'Is it found in a zoo?' -> No
+  P1 PASS
+  P0 ASK   'Does it have wings?' -> No
+  P1 PASS
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it brown?' -> Yes
+  P1 PASS
+  P0 ASK   'Can it swim?' -> No
+  P1 PASS
+  P0 ASK   'Does it move by itself?' -> Yes
+  P1 PASS
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[12.0, 1.0]  shares=[3.0, 1.0]  returns=[7.079999923706055, 9.739999771118164]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Is it found in a kitchen?' -> No
+  P1 PASS
+  P0 SHARE 'Is it found in a kitchen?' = No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it a plant?' -> No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 SHARE 'Is it a plant?' = No
+  P1 ASK   'Is it an animal?' -> Yes
+  P0 ASK   'Is it used in the army?' -> No
+  P1 SHARE 'Is it an animal?' = Yes
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 PASS
+  P0 SHARE 'Does it lay eggs?' = No
+  P1 PASS
+  P0 ASK   'Is it a predator?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used in the army?' = No
+  P1 PASS
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have teeth?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the word shorter than five letters?' -> No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 PASS
+  P0 ASK   'Does the word end with the letter R?' -> No
+  P1 PASS
+  P0 ASK   'Does it have a tail?' -> No
+  P1 PASS
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[12.0, 2.0]  shares=[4.0, 2.0]  returns=[7.090000152587891, 9.489999771118164]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it made of cloth or fabric?' -> No
+  P1 PASS
+  P0 SHARE 'Is it made of cloth or fabric?' = No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it found in an office?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 SHARE 'Is it found in an office?' = No
+  P1 PASS
+  P0 ASK   'Is it used for work?' -> No
+  P1 PASS
+  P0 SHARE 'Is it used for work?' = No
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 PASS
+  P0 ASK   'Does the word contain a double letter?' -> No
+  P1 PASS
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 PASS
+  P0 ASK   'Does it eat meat?' -> Yes
+  P1 PASS
+  P0 ASK   'Can it swim?' -> No
+  P1 PASS
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it used for art?' -> Yes
+  P1 PASS
+  P0 GUESS 'tiger' -> CORRECT
+  success=True  questions=[10.0, 1.0]  shares=[3.0, 1.0]  returns=[7.570000171661377, 9.720000267028809]

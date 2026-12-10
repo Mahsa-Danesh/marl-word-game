@@ -1,0 +1,35 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct": {
+    "memory_GB": 15.276322816,
+    "3_facts": {
+      "top1": 0.0,
+      "top5": 0.006666666666666667,
+      "in_dictionary": 0.464,
+      "consistent": 0.5804597701149425,
+      "ideal_top1": 0.007990470071126191,
+      "ideal_top5": 0.03995235035563096,
+      "median_words_fitting": 127.5
+    },
+    "6_facts": {
+      "top1": 0.0,
+      "top5": 0.02,
+      "in_dictionary": 0.49333333333333335,
+      "consistent": 0.13243243243243244,
+      "ideal_top1": 0.06379278833767996,
+      "ideal_top5": 0.31896394168839987,
+      "median_words_fitting": 16.0
+    },
+    "10_facts": {
+      "top1": 0.03333333333333333,
+      "top5": 0.07333333333333333,
+      "in_dictionary": 0.6466666666666666,
+      "consistent": 0.02268041237113402,
+      "ideal_top1": 0.9633333333333334,
+      "ideal_top5": 1.0,
+      "median_words_fitting": 1.0
+    },
+    "seconds_per_prompt_batched": 0.021690026389227974,
+    "projected_hours_per_run": 6.46960750626929,
+    "projected_grid_hours_on_2_GPUs": 116.45293511284723
+  }
+}

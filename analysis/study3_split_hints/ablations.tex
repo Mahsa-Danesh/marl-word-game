@@ -1,0 +1,19 @@
+\begin{tabular}{llrrrr}
+\toprule
+Condition & Change & \multicolumn{2}{c}{Success (\%)} & \multicolumn{2}{c}{Free-ride at 14 (\%)} \\
+ & & $B_q=7$ & $B_q=14$ & mean & std \\
+\midrule
+A & shared reward (reference) & 56.5 $\pm$ 2.0 & 99.5 $\pm$ 0.4 & 37.4 & 11.4 \\
+B & individual reward (reference) & 30.0 $\pm$ 1.0 & 94.2 $\pm$ 1.0 & 0.0 & 0.0 \\
+C & hybrid $\alpha=0.5$ (reference) & 49.0 $\pm$ 1.7 & 98.2 $\pm$ 0.4 & 0.0 & 0.0 \\
+A, shared costs & costs split equally between players & 56.7 $\pm$ 0.6 & 99.8 $\pm$ 0.1 & 7.1 & 2.4 \\
+C, $\alpha=0.25$ & alpha sweep & 54.8 $\pm$ 2.4 & 99.3 $\pm$ 0.2 & 0.0 & 0.0 \\
+C, $\alpha=0.75$ & alpha sweep & 49.2 $\pm$ 0.9 & 96.4 $\pm$ 0.6 & 0.0 & 0.0 \\
+B, bits credit & $\tfrac12\log_2$ instead of relative reduction & 28.9 $\pm$ 2.9 & 94.3 $\pm$ 0.5 & 0.0 & 0.0 \\
+\midrule
+A, no communication & & 17.6 $\pm$ 0.4 & 97.0 $\pm$ 0.6 & 0.1 & 0.1 \\
+A, ID instead of LLM features & & 54.3 $\pm$ 1.1 & 99.6 $\pm$ 0.2 & 18.8 & 18.1 \\
+B, no communication & & 15.8 $\pm$ 0.7 & 92.3 $\pm$ 0.7 & 0.0 & 0.0 \\
+B, ID instead of LLM features & & 29.0 $\pm$ 3.4 & 93.8 $\pm$ 0.7 & 0.0 & 0.0 \\
+\bottomrule
+\end{tabular}

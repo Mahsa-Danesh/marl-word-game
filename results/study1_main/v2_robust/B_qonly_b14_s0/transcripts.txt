@@ -1,0 +1,147 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is it something you can climb?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 SHARE 'Is it something you can climb?' = No
+  P1 ASK   'Is it a living thing?' -> No
+  P0 ASK   'Is it an object made by people?' -> No
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 ASK   'Is it found in a school?' -> No
+  P1 ASK   'Is it used for work?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 SHARE 'Can you hold it in one hand?' = Yes
+  P0 SHARE 'Can you hold it in one hand?' = Yes
+  P1 ASK   'Is it associated with the past or history?' -> No
+  P0 ASK   'Do most people own one?' -> No
+  P1 ASK   'Is it used for art?' -> No
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 ASK   'Is it heavy?' -> No
+  P0 ASK   'Is it used with water?' -> No
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Is it used for work?' -> No
+  P1 SHARE 'Is it used for art?' = No
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 SHARE 'Is it heavy?' = No
+  P0 SHARE 'Is it used for cooking?' = No
+  P1 SHARE 'Is it a living thing?' = No
+  P0 SHARE 'Is it used for work?' = No
+  P1 ASK   'Do most people own one?' -> No
+  P0 ASK   'Is it man-made?' -> No
+  P1 SHARE 'Is it associated with the past or history?' = No
+  P0 SHARE 'Is it found in a school?' = No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Does it have leaves?' -> No
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it found indoors?' -> No
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 SHARE 'Is it man-made?' = No
+  P1 SHARE 'Is it used for fun?' = Yes
+  P0 ASK   'Is it something you can read?' -> No
+  P1 SHARE 'Is it something you can grow?' = No
+  P0 ASK   'Is it found in a forest?' -> No
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 GUESS 'leg' -> wrong
+  success=False  questions=[14.0, 12.0]  shares=[6.0, 8.0]  returns=[0.3499999940395355, -1.350000023841858]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it used for music?' -> No
+  P0 ASK   'Is it something you can read?' -> Yes
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it used for cooking?' -> No
+  P1 ASK   'Is it used for eating or drinking?' -> No
+  P0 SHARE 'Is it something you can read?' = Yes
+  P1 ASK   'Does it have legs?' -> Yes
+  P0 ASK   'Is it something you can grow?' -> No
+  P1 ASK   'Is it used for cooking?' -> No
+  P0 ASK   'Is it found in most homes?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 SHARE 'Is it something you can grow?' = No
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is it alive at some point of its life?' -> Yes
+  P1 ASK   'Can you hold it in one hand?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does it lay eggs?' -> No
+  P0 ASK   'Does it lay eggs?' -> No
+  P1 ASK   'Does it eat meat?' -> No
+  P0 ASK   'Can you hold it in one hand?' -> Yes
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 SHARE 'Is it alive at some point of its life?' = Yes
+  P1 ASK   'Is it a symbol of something?' -> No
+  P0 SHARE 'Can you hold it in one hand?' = Yes
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Is it found in a forest?' -> No
+  P1 GUESS 'sheep' -> CORRECT
+  success=True  questions=[9.0, 12.0]  shares=[4.0, 1.0]  returns=[10.289999961853027, 12.829999923706055]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is it man-made?' -> No
+  P1 ASK   'Do most people own one?' -> No
+  P0 ASK   'Does it have wings?' -> No
+  P1 ASK   'Is it green?' -> No
+  P0 SHARE 'Does it have wings?' = No
+  P1 ASK   'Is it a mammal?' -> Yes
+  P0 SHARE 'Is it man-made?' = No
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 SHARE 'Is it found outdoors?' = Yes
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 SHARE 'Is it used for fun?' = Yes
+  P1 ASK   'Is it alive at some point of its life?' -> Yes
+  P0 ASK   'Is there usually more than one of it?' -> No
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 ASK   'Does it have a face?' -> Yes
+  P0 ASK   'Is it used by a farmer?' -> No
+  P1 ASK   'Is it used by children?' -> Yes
+  P0 SHARE 'Is there usually more than one of it?' = No
+  P1 ASK   'Is it something you can read?' -> Yes
+  P0 ASK   'Is it a plant?' -> No
+  P1 ASK   'Is it used in the garden?' -> Yes
+  P0 ASK   'Is it a living thing?' -> Yes
+  P1 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[9.0, 13.0]  shares=[5.0, 0.0]  returns=[10.25, 12.520000457763672]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it something you can grow?' -> No
+  P0 PASS
+  P1 ASK   'Is it used in the garden?' -> No
+  P0 ASK   'Does it have four legs?' -> Yes
+  P1 PASS
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Can you hold it in one hand?' -> No
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is it something you would give as a gift?' -> No
+  P0 ASK   'Is it found in a forest?' -> Yes
+  P1 SHARE 'Is it something you would give as a gift?' = No
+  P0 ASK   'Is it associated with royalty?' -> No
+  P1 ASK   'Is it something you can read?' -> No
+  P0 ASK   'Does it have a tail?' -> No
+  P1 SHARE 'Can you hold it in one hand?' = No
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[6.0, 5.0]  shares=[0.0, 2.0]  returns=[12.6899995803833, 9.880000114440918]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is it something you would give as a gift?' -> No
+  P1 ASK   'Is it used for fun?' -> Yes
+  P0 ASK   'Does it have leaves?' -> No
+  P1 SHARE 'Is it used for fun?' = Yes
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 ASK   'Does it eat meat?' -> Yes
+  P0 ASK   'Can you hold it in one hand?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is it associated with the past or history?' -> No
+  P1 ASK   'Is it something you can read?' -> No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 ASK   'Does it have a tail?' -> Yes
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 ASK   'Is it a natural material?' -> No
+  P0 ASK   'Does it have fur?' -> Yes
+  P1 ASK   'Is it something you see every day?' -> No
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 ASK   'Is it used in summer?' -> No
+  P0 ASK   'Is it furry or fluffy?' -> Yes
+  P1 ASK   'Is it used for cooking?' -> No
+  P0 GUESS 'tiger' -> CORRECT
+  success=True  questions=[11.0, 10.0]  shares=[0.0, 1.0]  returns=[12.979999542236328, 10.399999618530273]

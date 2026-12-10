@@ -1,0 +1,799 @@
+summary,k,truthful,recall,bits_summary,bits_pairs,tokens_summary,tokens_pairs,best_label,bits_label,tokens_label,facts,word
+airplane part,5,False,0.0,7.158429362604483,4.921390165303634,4,44,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is it found outdoors? No
+- Is the secret word larger than a pill? No
+- Is the secret word related to something you might find on an airplane? Yes",gun
+abstract concept,5,False,0.0,9.965784284662087,4.878321443411748,3,45,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? Yes
+- Can you hold it in one hand? No",ambulance
+home item,4,True,0.7741935483870968,2.4579896444633906,4.011587974275212,3,39,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object larger than a mobile phone? Yes
+- Is the secret word a solid object you can hold in your hand? No",hanger
+natural object,6,False,0.09090909090909091,3.795859283219775,6.50635266602479,3,56,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? Yes
+- Is the secret word related to technology or nature? No
+- Is it alive at some point of its life? No
+- Does the object belong to a living creature? No
+- Is it something you can read? No",head
+mineral,5,False,0.2,5.965784284662087,5.058893689053568,3,46,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? Yes
+- Does the object involve animal life? No
+- Is it a natural material? Yes
+- Is the object a solid item you can hold in one hand? Yes",mushroom
+tool,6,True,1.0,3.1713684183119812,6.058893689053568,2,56,tool,3.1713684183119812,2.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is it a household item? Yes
+- Is it larger than a hand-held object? No
+- Is the secret word a vehicle or tool? Yes
+- Does it have a handle? Yes",crowbar
+medicine,4,False,0.0,8.380821783940931,3.9885043611621707,2,40,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it found in most homes? Yes
+- Is the secret word larger than a pill? Yes",fries
+natural object,3,False,0.2571428571428571,3.795859283219775,3.2515387669959646,3,31,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it an object made by people? No",oil
+animal,4,False,0.9393939393939394,2.5994620704162714,3.9213901653036336,2,38,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does the object belong to a living creature? Yes
+- Does it lay eggs? No",kiwi
+artifact,2,False,0.01107011070110701,7.965784284662087,1.8836352433082155,2,14,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? No",cello
+indoor household item,4,True,0.8307692307692308,3.083141235300246,3.9434164716336326,5,34,object with a specific function,1.2618807112174235,6.0,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? Yes
+- Is the object a tool or a plant? No",refrigerator
+outdoor man-made object,2,False,0.34701492537313433,3.2108967824986188,1.8996950942043147,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",cable
+natural object,6,True,0.21428571428571427,3.816037165157405,6.158429362604483,3,59,something found outdoors,1.5145731728297582,4.0,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does it refer to an animal? No
+- Is the secret word related to technology or nature? Yes
+- Are any of the words related to plants? Yes
+- Is the object a living plant? No",mud
+digital device,4,False,0.02857142857142857,6.058893689053568,3.8365012677171206,3,36,,0.0,,"- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a tangible object you can touch? No
+- Do people use it every day? Yes",student
+natural phenomenon,4,False,0.0,6.50635266602479,3.8783214434117474,3,36,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? No",pancake
+natural object,3,False,0.01834862385321101,3.795859283219775,3.1975999598851605,3,28,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object involve nature in some way? No",cafe
+home appliance,6,False,0.26666666666666666,4.539519529959989,6.058893689053568,3,62,item,0.8809758968577255,2.0,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the object typically used outdoors? No
+- Is it something you would give as a gift? No
+- Is the secret word a tangible object found in a home? Yes
+- Is the secret word a common household item? Yes",leek
+natural object,4,False,0.12698412698412698,3.795859283219775,3.9885043611621707,3,34,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Does the object have a food-related meaning? No
+- Is the object typically used outdoors? No",scientist
+animal,5,True,1.0,2.5994620704162714,4.921390165303634,2,41,four-legged creature,3.5063526660247897,4.0,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it an animal? Yes
+- Is it larger than a hand-held object? Yes
+- Does it have four legs? Yes",panda
+something alive,4,True,0.78125,2.395928676331139,3.965784284662087,3,37,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is the object a living animal? No
+- Is the secret word associated with a living creature? Yes",wasp
+natural phenomenon,4,False,0.0,6.50635266602479,3.8783214434117474,3,36,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? No",smoothie
+plant,4,True,0.6481481481481481,3.857259827883918,4.210896782498619,2,33,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it a living thing? No
+- Is it something you can grow? Yes",farm
+digital device,4,False,0.03076923076923077,6.058893689053568,3.9434164716336326,3,41,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? No",date
+tableware,6,False,0.0,5.380821783940931,5.795859283219775,3,52,food,2.5907448533151625,2.0,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Do most people own one? No
+- Is the object a solid item you can hold in one hand? Yes
+- Is the secret word a common household item? No
+- Is it used in a restaurant? Yes",dumpling
+food item,6,True,1.0,2.6620035364849843,5.965784284662087,3,65,food,2.5907448533151625,2.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is the secret word a common household item? No
+- Is the secret word a noun referring to an object or tool? No
+- Is the secret word related to food? Yes
+- Are any of the words related to plants? No",cheese
+small man-made object,5,False,0.058823529411764705,4.539519529959989,4.878321443411748,5,46,,0.0,,"- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Do people use it every day? No",pretzel
+large man-made object,2,False,0.16317991631799164,4.50635266602479,2.0649174766813383,5,22,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes",oven
+digital object,4,False,0.0,6.965784284662087,4.083141235300246,3,34,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? No
+- Is it something you can read? Yes",king
+gadget,4,False,0.014925373134328358,4.237863830098888,3.8996950942043145,3,37,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is the object larger than a stapler? No
+- Is the object a solid item you can hold in one hand? No",temple
+indoor appliance,3,False,0.007352941176470588,4.058893689053568,2.8783214434117474,4,21,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Do people use it every day? Yes",comb
+natural object,2,False,0.09398496240601503,3.795859283219775,1.9105018491608974,3,21,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes",tiger
+natural object,3,False,0.264,3.795859283219775,3.0,3,26,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Does the object have a food-related meaning? No",violet
+daily necessity,2,True,0.6260504201680672,2.2310746644362487,2.0709665213541437,3,15,,0.0,,"- Do people use it every day? Yes
+- Is it used for fun? No",screw
+small household item,3,False,0.36363636363636365,3.3075728019102923,3.1844245711374275,4,32,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is the secret word a common household item? Yes",glove
+kitchen appliance,5,False,0.0,5.573466861883327,5.058893689053568,4,41,not animals,0.6259342817774622,3.0,"- Do people use it every day? Yes
+- Is it an object made by people? No
+- Is it found indoors? Yes
+- Is the object used indoors? Yes
+- Are any of these objects used in a kitchen? Yes",chocolate
+daily item,4,True,0.8448275862068966,1.300448367476911,4.107803289534515,3,34,,0.0,,"- Do people use it every day? Yes
+- Is it used for fun? No
+- Is the object larger than a mobile phone? No
+- Is it something you see every day? Yes",cane
+something alive,2,True,0.7679324894514767,2.395928676331139,2.077041035763828,3,18,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes",magpie
+living organism,5,True,1.0,2.286304185156641,5.107803289534515,3,51,something alive,2.3883554566263383,3.0,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes
+- Is the object a living organism? Yes
+- Is the secret word a natural feature or living organism? Yes
+- Is the secret word larger than a pill? No",crow
+common household item,6,True,1.0,1.3808217839409307,5.965784284662087,4,51,everyday object,1.5145731728297582,4.0,"- Is it man-made? Yes
+- Is the secret word a common household item? Yes
+- Is the object larger than a smartphone? Yes
+- Is it a part of a house? No
+- Is the secret word a vehicle or tool? No
+- Is it used by children? No",shed
+large man-made object,2,False,0.16877637130801687,4.50635266602479,2.077041035763828,5,22,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes",tusk
+artifact,5,False,0.038461538461538464,7.965784284662087,5.265344566520995,2,46,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is it found outdoors? No
+- Is the object larger than a stapler? Yes
+- Is the object larger than a donut? No",paintbrush
+large man-made object,2,False,0.16317991631799164,4.50635266602479,2.0649174766813383,5,22,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes",hockey stick
+man-made object,4,True,0.5833333333333334,1.4188898247744504,4.058893689053568,4,40,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is the secret word a household object? No
+- Is the object associated with outdoor activities? No",microphone
+office equipment,4,False,0.0,5.380821783940931,3.9434164716336326,3,29,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Do people use it every day? Yes
+- Is it used in a game? No",keychain
+artificial object,6,False,0.0625,1.994240730711315,5.965784284662087,4,57,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? No
+- Is it something you would give as a gift? No
+- Is it used in a game? No
+- Is the secret word a noun referring to an object or tool? No",syrup
+natural object,4,False,0.3225806451612903,3.795859283219775,4.011587974275212,3,36,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Are any of the words related to plants? No
+- Does the object involve nature in some way? Yes",planet
+natural object,5,False,0.041666666666666664,3.795859283219775,5.380821783940931,3,41,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object naturally occur in nature? No
+- Is it something you can read? No
+- Is it found indoors? No",foot
+natural object,2,False,0.20833333333333334,3.795859283219775,2.0588936890535687,3,18,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No",pear
+digital device,6,False,0.0,6.058893689053568,6.158429362604483,3,53,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is the object larger than a stapler? No
+- Is the object a solid item you can hold in one hand? No
+- Is it something you can read? Yes
+- Do people use it every day? No",hoe
+indoor man-made object,2,True,0.6274509803921569,2.380821783940931,1.971430847803229,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes",spatula
+indoor man-made object,2,True,0.6274509803921569,2.380821783940931,1.971430847803229,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes",placemat
+indoor man-made object,2,True,0.6235294117647059,2.3733272473940064,1.971430847803229,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes",colander
+animal,6,False,0.08333333333333333,2.5994620704162714,6.380821783940931,2,52,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object involve nature in some way? No
+- Is it something you can read? Yes
+- Is the object associated with a living creature? Yes
+- Does it make sound? Yes",cap
+natural object,2,False,0.20833333333333334,3.795859283219775,2.0588936890535687,3,18,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No",omelet
+animal,4,True,0.7936507936507936,2.5994620704162714,3.9885043611621707,2,28,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? Yes
+- Does it make sound? No
+- Is it found outdoors? Yes",caterpillar
+home appliance,4,False,0.203125,4.539519529959989,3.965784284662087,3,35,household item,1.6943212567577126,4.0,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object a tool or a household item? Yes
+- Is the object a tool or a plant? No",glue
+animal,2,True,0.6694214876033058,2.5994620704162714,2.0469210473874924,2,16,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? Yes",worm
+natural object,4,False,0.11428571428571428,3.795859283219775,3.8365012677171206,3,40,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes
+- Is the object a living organism? No
+- Is the secret word related to technology or nature? No",salad
+something alive,2,True,0.7679324894514767,2.395928676331139,2.077041035763828,3,18,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes",moth
+digital object,5,False,0.0,6.965784284662087,4.680382065799839,3,43,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? No
+- Do people use it every day? No
+- Is it something you can read? Yes
+- Is it found indoors? No",roller
+home appliance,4,True,0.2833333333333333,4.539519529959989,4.058893689053568,3,35,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Do most people own one? Yes
+- Is the secret word a solid object you can hold in your hand? No",faucet
+home appliance,6,True,0.125,4.539519529959989,5.965784284662087,3,48,everyday object,1.5145731728297582,4.0,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object a tool or a household item? No
+- Is it used in a game? Yes
+- Is the object used indoors? Yes
+- Is the object a household item? Yes",clock
+abstract concept,5,False,0.0,9.965784284662087,5.011587974275212,3,42,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Is it found indoors? No
+- Is it man-made? No
+- Is it something you can read? No",ham
+small man-made object,2,False,0.07327586206896551,4.539519529959989,2.107803289534515,5,22,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? No",bagel
+artifact,5,False,0.0,7.965784284662087,4.921390165303634,2,45,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? No
+- Is it man-made? Yes
+- Can you hold it in one hand? Yes",clamp
+watercraft,6,False,0.13333333333333333,6.795859283219775,6.058893689053568,3,52,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Does the object have a food-related meaning? No
+- Is the object typically used outdoors? Yes
+- Is the secret word larger than a pill? Yes
+- Does it have water-associated uses? Yes",cactus
+man-made object,4,False,0.6101694915254238,1.4188898247744504,4.083141235300246,4,43,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is it a household item? No
+- Is the object a solid item you can hold in one hand? Yes",lobster
+indoor household tool,3,False,0.0078125,4.237863830098888,2.965784284662087,5,24,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? No",cabinet
+daily household item,2,True,0.7280334728033473,2.1015981400078068,2.0649174766813383,4,20,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? Yes",plate
+man-made object,4,True,0.9210526315789473,1.4188898247744504,3.7178567712185013,4,40,,0.0,,"- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a noun referring to an object or tool? Yes
+- Is the object larger than a mobile phone? Yes",parachute
+food preparation,4,False,0.8148148148148148,3.1328942704973453,4.210896782498619,3,34,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Are any of these words related to food? Yes
+- Does the object involve food preparation? Yes",pumpkin
+food item,6,True,0.8235294117647058,2.6529013293777317,5.878321443411748,3,52,made of plant material,2.9213901653036336,5.0,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object naturally occur in nature? Yes
+- Does the object have a food-related meaning? Yes
+- Do people use it every day? No
+- Is it a natural material? No",broccoli
+something alive,5,True,0.25,2.395928676331139,5.158429362604483,3,42,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it an animal? No
+- Does the object belong to a living creature? No
+- Is it found in the garden? No",toad
+toy item,4,False,0.13559322033898305,6.058893689053568,4.083141235300246,3,35,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? No
+- Is it used for fun? Yes
+- Is the secret word a noun referring to an object or tool? Yes",crate
+natural object,4,False,0.36923076923076925,3.795859283219775,3.9434164716336326,3,38,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object involve nature in some way? Yes
+- Are any of the words related to plants? Yes",apple
+something alive,2,True,0.7679324894514767,2.395928676331139,2.077041035763828,3,18,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes",alligator
+home entertainment item,6,False,0.1875,5.321928094887363,5.965784284662087,4,53,household item,1.6943212567577126,4.0,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is it used for entertainment? Yes
+- Is the secret word related to something you might find on an airplane? Yes
+- Is the secret word related to indoor objects? Yes
+- Is it used by children? No",drawer
+microorganism,3,False,0.0,9.965784284662087,3.1844245711374275,4,30,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it found in most homes? No",almond
+common household appliance,6,False,0.07142857142857142,4.293358942690592,6.158429362604483,4,58,something you use daily,1.9268652953697847,5.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? No
+- Is the secret word a common household item? Yes
+- Do most people own one? Yes
+- Is it something you would give as a gift? No
+- Is it found in an office? No",plate
+plant,3,False,0.5175438596491229,3.816037165157405,3.1328942704973453,2,26,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Are any of the words related to plants? Yes",seaweed
+toy,3,False,0.04838709677419355,6.50635266602479,3.0115879742752116,2,30,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it used in a game? Yes",ring
+small household item,5,False,0.09375,3.3075728019102923,4.965784284662087,4,39,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? No
+- Is it used in a game? No
+- Is the object larger than a tennis ball? No
+- Is the object used indoors? Yes",ottoman
+man-made object,3,False,0.525,1.4188898247744504,3.0588936890535687,4,28,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the object typically used outdoors? No",goldfish
+man-made object,2,True,0.5905172413793104,1.4188898247744504,2.107803289534515,4,20,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No",picnic table
+airplane accessory,4,False,0.016129032258064516,6.058893689053568,4.011587974275212,4,45,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? Yes",belt
+natural object,3,False,0.35658914728682173,3.795859283219775,2.954557029238833,3,25,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? Yes
+- Does it refer to an animal? No",asparagus
+household object,5,False,0.14705882352941177,2.0709665213541437,4.878321443411748,4,43,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object larger than a tennis ball? No
+- Is the secret word larger than a pill? Yes
+- Is the secret word a household object? No",concrete
+virtual object,4,False,0.0,9.965784284662087,3.6989977439671855,3,32,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? No
+- Is it found indoors? No",risotto
+living organism,6,True,1.0,2.286304185156641,5.965784284662087,3,49,animal,2.5994620704162714,2.0,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it a living thing? Yes
+- Does it lay eggs? Yes
+- Is the secret word a living thing? Yes
+- Are any of the items living organisms? Yes",goldfish
+large man-made object,2,False,0.16317991631799164,4.50635266602479,2.0649174766813383,5,22,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes",eggplant
+desk accessory,5,False,0.08333333333333333,4.608232280044003,4.795859283219775,3,46,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it something you see every day? Yes
+- Is the secret word a solid object you can hold in your hand? No
+- Is the object larger than a smartphone? Yes",thermometer
+natural phenomenon,6,False,0.0,6.50635266602479,5.965784284662087,3,49,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Is it man-made? No
+- Is the object associated with a living creature? No
+- Is it used for eating or drinking? No
+- Is it found indoors? No",planet
+outdoor tool,6,False,0.16666666666666666,4.608232280044003,5.795859283219775,4,61,object with a specific function,1.2618807112174235,6.0,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is the object a solid item you can hold in one hand? No
+- Is the secret word a noun referring to an object or tool? Yes
+- Is the secret word related to a home or outdoor item? No
+- Is the object used outdoors? Yes",ambulance
+home item,2,True,0.5634920634920635,2.4579896444633906,1.9885043611621707,3,14,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? Yes",lamp
+airplane accessory,3,False,0.03669724770642202,6.058893689053568,3.1975999598851605,4,30,,0.0,,"- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? Yes
+- Do most people own one? No",lighter
+document,6,False,0.0,6.380821783940931,5.50635266602479,2,53,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? No
+- Is the secret word a tangible object you can touch? No
+- Is it something you can read? Yes
+- Is the object associated with a living creature? No
+- Is it found indoors? No",hoe
+gift item,5,False,0.10344827586206896,6.158429362604483,5.107803289534515,3,40,item,0.8809758968577255,2.0,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Do most people own one? Yes
+- Is the object larger than a smartphone? No
+- Is it something you would give as a gift? Yes",candle
+watercraft,6,False,0.0,6.795859283219775,6.158429362604483,3,64,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Is the secret word larger than a pill? No
+- Is the secret word a noun referring to a living organism? No
+- Is the secret word related to technology or nature? Yes
+- Does it have water-associated uses? Yes",soil
+indoor household item,3,True,0.248,3.0709665213541437,3.0,5,22,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it something you see every day? No",turntable
+daily item,2,True,0.8903508771929824,1.29689930039584,2.1328942704973453,3,17,,0.0,,"- Do people use it every day? Yes
+- Is it an object made by people? Yes",dice
+indoor man-made object,2,True,0.6235294117647059,2.3733272473940064,1.971430847803229,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes",sneaker
+microscopic object,5,False,0.0,9.965784284662087,5.107803289534515,4,50,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? No
+- Is it found indoors? No
+- Is the secret word a noun referring to an object or tool? Yes
+- Is it used in a game? No",hose
+man-made object,3,True,0.5363636363636364,1.4188898247744504,3.1844245711374275,4,33,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the secret word a tangible object found in a home? No",bus
+outdoor furniture,3,False,0.03571428571428571,7.158429362604483,3.158429362604483,4,28,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the object typically used outdoors? Yes",lighthouse
+artifact,4,False,0.0,7.965784284662087,4.058893689053568,2,32,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? No
+- Is it found indoors? Yes",attic
+natural outdoor object,4,True,0.4603174603174603,3.6803820657998387,3.9885043611621707,4,38,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does it refer to an animal? No
+- Is the object typically used outdoors? Yes",river
+daily necessity,4,True,0.2641509433962264,2.2310746644362487,4.237863830098888,3,41,,0.0,,"- Is it man-made? No
+- Is the secret word a noun referring to a living organism? No
+- Do people use it every day? Yes
+- Is the object a solid item you can hold in one hand? Yes",iron
+man-made object,5,False,0.6896551724137931,1.4188898247744504,5.107803289534515,4,52,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the secret word a tangible object found in a home? Yes
+- Is the object larger than a tennis ball? Yes
+- Is the object associated with outdoor activities? No",pumpkin
+household appliance,3,False,0.2786885245901639,4.265344566520995,3.0350469470992008,4,29,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is it a household item? Yes",tablet
+written word,5,False,0.2564102564102564,4.473931188332412,4.680382065799839,3,43,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? No
+- Is the secret word a tangible object you can touch? No
+- Is it something you can read? Yes
+- Is it man-made? No",uniform
+home entertainment device,4,False,0.0,6.965784284662087,3.9885043611621707,4,27,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it used for entertainment? Yes
+- Is it a household item? No",blouse
+outdoor man-made object,2,False,0.34701492537313433,3.2108967824986188,1.8996950942043147,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",pitcher
+natural object,4,False,0.4492753623188406,3.795859283219775,3.857259827883918,3,41,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object naturally occur in nature? Yes
+- Is the object a solid item you can hold in one hand? Yes",apricot
+animal,6,False,0.0,2.5994620704162714,6.158429362604483,2,57,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Does it have a tail? No
+- Are any of the words living things? No
+- Is the secret word larger than a pill? No
+- Is the secret word a noun referring to a living organism? Yes",palm
+animal,2,True,0.6694214876033058,2.5994620704162714,2.0469210473874924,2,16,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? Yes",calf
+natural object,3,False,0.14925373134328357,3.795859283219775,2.8996950942043145,3,26,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? Yes
+- Does the object involve animal life? No",gate
+plant,3,True,0.5,3.857259827883918,3.1328942704973453,2,26,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Are any of the words related to plants? Yes",pomegranate
+household appliance,5,True,0.27586206896551724,4.237863830098888,5.107803289534515,4,54,item,0.8809758968577255,2.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is the object a household item? Yes
+- Is it a part of a house? Yes
+- Is the secret word a solid object you can hold in your hand? No",refrigerator
+daily item,2,True,0.8947368421052632,1.300448367476911,2.1328942704973453,3,17,,0.0,,"- Do people use it every day? Yes
+- Is it an object made by people? Yes",faucet
+toy,5,False,0.10714285714285714,6.50635266602479,5.158429362604483,2,50,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes
+- Is it a household item? No
+- Is the object a solid item you can hold in one hand? Yes
+- Is it used for fun? Yes",leggings
+man-made object,6,True,0.9285714285714286,1.4188898247744504,6.158429362604483,4,64,household item,1.6943212567577126,4.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes
+- Is the object a household item? Yes
+- Is the secret word a solid object you can hold in your hand? Yes
+- Is it a part of a house? No
+- Is the object a tool or a plant? No",eyeglasses
+artificial object,4,False,0.1746031746031746,1.9885043611621707,3.9885043611621707,4,32,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? No
+- Is it found in most homes? No",hoodie
+natural object,4,False,0.16176470588235295,3.795859283219775,3.8783214434117474,3,40,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes
+- Is the secret word larger than a pill? Yes
+- Is the secret word a living creature? No",pineapple
+airplane accessory,5,False,0.03225806451612903,6.058893689053568,5.011587974275212,4,49,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? Yes
+- Is it used in a restaurant? No",heater
+animal,5,True,0.9722222222222222,2.5994620704162714,4.795859283219775,2,42,something alive,2.3883554566263383,3.0,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does it refer to an animal? Yes
+- Does it lay eggs? Yes
+- Does it make sound? Yes",lizard
+something alive,2,False,0.7679324894514767,2.395928676331139,2.077041035763828,3,18,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes",bush
+natural phenomenon,4,False,0.0,6.50635266602479,3.7563309190331373,3,41,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Is the object a living organism? No
+- Is the secret word related to technology or nature? No",pine
+something alive,4,True,0.935064935064935,2.395928676331139,3.6989977439671855,3,35,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? Yes
+- Does the object involve animal life? Yes
+- Is it larger than a hand-held object? No",raccoon
+toy,5,False,0.030303030303030304,6.50635266602479,4.921390165303634,2,40,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object a tool or a household item? No
+- Is the object used indoors? No
+- Is it used in a game? Yes",tent
+man-made object,5,True,0.25,1.4188898247744504,4.643856189774724,4,43,,0.0,,"- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a tangible object you can touch? No
+- Can you hold it in one hand? Yes
+- Is it found indoors? Yes",cards
+household appliance,4,False,0.3114754098360656,4.265344566520995,4.0350469470992,4,39,everyday object,1.5145731728297582,4.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is the object a household item? Yes
+- Is the object larger than a shoe? No",tray
+daily household item,6,False,0.35714285714285715,2.1015981400078068,6.158429362604483,4,52,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? Yes
+- Is it found in most homes? Yes
+- Is it used in a restaurant? No
+- Is it man-made? No",child
+animal,6,False,0.14285714285714285,2.5994620704162714,6.158429362604483,2,46,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? Yes
+- Is the secret word larger than a pill? No
+- Is it found outdoors? No
+- Is it something you can read? Yes
+- Is it found indoors? No",queen
+plant,5,False,0.6,3.857259827883918,4.836501267717121,2,46,natural item,2.0057823525940064,3.0,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes
+- Does it refer to an animal? No
+- Is the object typically used outdoors? No
+- Is it something you can grow? Yes",grape
+animal,4,True,0.9436619718309859,2.5994620704162714,3.816037165157405,2,34,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? Yes
+- Does the object belong to a living creature? Yes
+- Does it lay eggs? No",rhinoceros
+airplane foodstuff,6,False,0.0,9.965784284662087,6.265344566520995,5,59,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Are any of the words related to plants? No
+- Does the object involve nature in some way? No
+- Is the secret word related to something you might find on an airplane? Yes
+- Is it used in a restaurant? No",slide
+outdoor man-made object,2,False,0.34701492537313433,3.2108967824986188,1.8996950942043147,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",belt
+something alive,3,True,1.0,2.395928676331139,3.145605322246899,3,26,something alive,2.3883554566263383,3.0,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is the object a living animal? Yes",flamingo
+outdoor object,3,False,0.014705882352941176,3.5228407888133586,2.8783214434117474,4,19,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is it found outdoors? No",cable
+virtual object,2,False,0.0,9.965784284662087,1.9268652953697847,3,21,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? No",jam
+natural phenomenon,5,False,0.0,6.50635266602479,4.965784284662087,3,46,,0.0,,"- Do people use it every day? No
+- Does the object involve nature in some way? No
+- Is the secret word a noun referring to an object or tool? No
+- Is it something you can read? No
+- Is it man-made? No",ham
+man-made object,4,True,0.9824561403508771,1.4188898247744504,4.132894270497346,4,40,everyday object,1.5145731728297582,4.0,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a tennis ball? Yes
+- Is the secret word a household object? Yes
+- Is it a part of a house? No",pencil
+outdoor man-made object,2,False,0.34701492537313433,3.2108967824986188,1.8996950942043147,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",croissant
+outdoor man-made object,2,True,0.34701492537313433,3.2108967824986188,1.8996950942043147,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",airplane
+home entertainment device,4,False,0.0,7.158429362604483,3.9213901653036336,4,30,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it used for entertainment? Yes
+- Is the secret word a common household item? No",sugar
+airplane accessory,4,False,0.016129032258064516,6.058893689053568,4.011587974275212,4,45,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? Yes",fan
+outdoor object,3,True,0.5114503816793893,3.5228407888133586,2.932361283124637,4,21,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is the object typically used outdoors? Yes",wagon
+outdoor man-made object,2,False,0.34701492537313433,3.2108967824986188,1.8996950942043147,6,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",rope
+animal,2,True,0.6694214876033058,2.5994620704162714,2.0469210473874924,2,16,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? Yes",mosquito
+gift item,6,False,0.0,6.158429362604483,6.158429362604483,3,55,something found indoors,1.780908941753803,4.0,"- Is it man-made? Yes
+- Is it found in most homes? Yes
+- Is the object a tool or a household item? Yes
+- Is the secret word a vehicle or tool? No
+- Is it something you would give as a gift? Yes
+- Is it a part of a house? Yes",jar
+technology,5,False,0.0,5.210896782498619,5.321928094887363,2,42,,0.0,,"- Do people use it every day? Yes
+- Is it an object made by people? No
+- Is it found indoors? No
+- Does the object naturally occur in nature? No
+- Is the secret word larger than a pill? Yes",subway
+natural phenomenon,6,False,0.0,6.50635266602479,5.795859283219775,3,59,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object naturally occur in nature? Yes
+- Is the object a solid item you can hold in one hand? No
+- Is the secret word related to technology or nature? No
+- Is it used in summer? Yes",lavender
+outdoor-tool,5,False,0.36666666666666664,4.965784284662087,5.058893689053568,4,47,object with a specific function,1.2618807112174235,6.0,"- Do people use it every day? No
+- Does the object naturally occur in nature? No
+- Is it an object made by people? Yes
+- Is the object typically used outdoors? Yes
+- Is the secret word a tangible object found in a home? Yes",crate
+something alive,3,True,0.9927536231884058,2.395928676331139,2.857259827883918,3,25,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? Yes
+- Is the object a living organism? Yes",bear
+natural object,4,False,0.26865671641791045,3.795859283219775,3.8996950942043145,3,41,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object naturally occur in nature? Yes
+- Is the object a solid item you can hold in one hand? No",juice
+game piece,4,False,0.0,7.380821783940931,4.058893689053568,3,32,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? No
+- Is it used in a game? Yes",nail
+video game console,5,False,0.0,9.965784284662087,4.921390165303634,4,35,everyday object,1.5145731728297582,4.0,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it used for entertainment? Yes
+- Is it a household item? Yes
+- Is it used in a game? Yes",box
+medicinal herb,6,False,0.0,8.965784284662087,5.965784284662087,5,53,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? No
+- Is it used in a game? Yes
+- Is it found indoors? No
+- Is the secret word larger than a pill? No
+- Is it a natural material? Yes",dirt
+natural outdoor object,3,False,0.2595419847328244,3.6803820657998387,2.932361283124637,4,27,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? Yes
+- Are any of the words living things? No",island
+animal,6,True,1.0,2.5994620704162714,6.158429362604483,2,48,mammal,3.643856189774725,4.0,"- Is it man-made? No
+- Is the object associated with a living creature? Yes
+- Does it make sound? Yes
+- Is it a mammal? Yes
+- Is the secret word a living thing? Yes
+- Is the object larger than a tennis ball? No",gazelle
+man-made object,6,False,0.0,1.4188898247744504,6.058893689053568,4,63,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? No
+- Is it an object made by people? No
+- Is the object related to food preparation or consumption? No
+- Is the secret word a noun referring to an object or tool? No
+- Is it a natural material? No",thumb
+artifact,4,False,0.0,7.965784284662087,4.011587974275212,2,43,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? No
+- Is the secret word a tangible object found in a home? Yes
+- Is the object larger than a tennis ball? No",bagel
+indoor object,3,False,0.058394160583941604,2.6803820657998387,2.86775220170156,4,21,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is the object typically used outdoors? No",palace
+home appliance,6,False,0.4375,4.539519529959989,5.965784284662087,3,54,something found indoors,1.780908941753803,4.0,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? Yes
+- Is the secret word a tool or equipment? No
+- Is it something you would give as a gift? No
+- Is the object larger than a smartphone? Yes",couch
+natural object,2,False,0.09090909090909091,3.795859283219775,1.9213901653036336,3,22,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? Yes",bridge
+something alive,3,True,0.9927536231884058,2.395928676331139,2.857259827883918,3,25,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? Yes
+- Is the object a living organism? Yes",goat
+natural phenomenon,3,False,0.0,6.50635266602479,2.8468432119385794,3,24,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Is it man-made? No",mouth
+artifact,2,False,0.01107011070110701,7.965784284662087,1.8836352433082155,2,14,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? No",pilot
+game item,6,False,0.2222222222222222,1.8211260418302047,5.795859283219775,3,43,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is it found outdoors? No
+- Is the secret word larger than a pill? No
+- Is it found indoors? No
+- Is it used in a game? Yes",shorts
+household tool,3,False,0.02459016393442623,3.2933589426905914,3.0350469470992008,4,31,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? Yes
+- Is the object a tool or a household item? No",purse
+natural outdoor object,4,True,0.6451612903225806,3.6803820657998387,4.011587974275212,4,34,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Does the object have a food-related meaning? No
+- Is the object typically used outdoors? Yes",mud
+home item,2,True,0.5634920634920635,2.4579896444633906,1.9885043611621707,3,14,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? Yes",door
+something alive,6,False,0.4117647058823529,2.395928676331139,5.878321443411748,3,53,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is the object a living animal? No
+- Does it refer to a living thing? No
+- Is the object associated with a living creature? Yes
+- Does the object involve animal life? Yes",farmer
+natural object,4,True,0.2807017543859649,3.795859283219775,4.132894270497346,3,32,,0.0,,"- Do people use it every day? Yes
+- Is it an object made by people? No
+- Is it found indoors? No
+- Does the object naturally occur in nature? Yes",mud
+living organism,5,True,1.0,2.286304185156641,4.965784284662087,3,44,animal,2.5994620704162714,2.0,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it an animal? Yes
+- Is it larger than a hand-held object? Yes
+- Is the object larger than a donut? No",platypus
+natural object,6,False,0.05,3.795859283219775,5.643856189774724,3,46,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Is it found outdoors? No
+- Is it man-made? No
+- Is it found indoors? Yes
+- Is it found in most homes? No
+- Is it something you can read? No",yam
+natural object,5,False,0.0,3.795859283219775,4.921390165303634,3,51,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No
+- Are any of the words related to plants? No
+- Does the object involve nature in some way? No
+- Is the secret word related to something you might find on an airplane? No",sword
+animal,3,True,0.9603174603174603,2.5994620704162714,2.9885043611621707,2,25,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Does it have a tail? Yes",badger
+natural object,6,True,0.9333333333333333,3.795859283219775,6.058893689053568,3,60,made of natural materials,2.6529013293777317,5.0,"- Is it man-made? No
+- Does the object have a living organism associated with it? No
+- Does the object involve nature in some way? Yes
+- Is the object a solid item you can hold in one hand? Yes
+- Is the secret word a natural object? Yes
+- Does the object grow from the ground? No",mud
+outdoor object,5,False,0.34375,3.539519529959989,4.965784284662087,4,36,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is it found outdoors? Yes
+- Is it used in a game? No
+- Is the object larger than a shoe? No",sandal
+outdoor object,2,True,0.2574626865671642,3.5228407888133586,1.8996950942043147,4,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",tent
+toy,6,False,0.13333333333333333,6.50635266602479,6.058893689053568,2,58,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? No
+- Is it used for fun? Yes
+- Is the object a solid item you can hold in one hand? Yes
+- Is the secret word a tangible object found in a home? Yes
+- Is the object larger than a stapler? No",tiara
+egg-laying creature,5,False,0.41935483870967744,4.756330919033138,5.011587974275212,5,44,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is the object a living animal? No
+- Is the object a noun referring to a living creature? Yes
+- Does it lay eggs? Yes",butterfly
+office equipment,5,False,0.0,5.442222328605074,4.836501267717121,3,39,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No
+- Is it found outdoors? No
+- Is the secret word larger than a pill? Yes
+- Is the object larger than a stapler? No",vest
+natural object,2,False,0.09398496240601503,3.795859283219775,1.9105018491608974,3,21,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes",calf
+toy,4,False,0.0,6.50635266602479,3.6803820657998387,2,33,,0.0,,"- Is it man-made? Yes
+- Is it found in most homes? No
+- Is it used for fun? Yes
+- Is the secret word a tangible object you can touch? No",chain
+living organism,2,True,0.874439461883408,2.286304185156641,2.1648843847417822,3,19,,0.0,,"- Is it man-made? No
+- Is the secret word a noun referring to a living organism? Yes",shrimp
+outdoor object,2,True,0.2537313432835821,3.539519529959989,1.8996950942043147,4,13,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? No",boat
+home entertainment device,4,False,0.0,7.158429362604483,3.9885043611621707,4,27,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it used for entertainment? Yes
+- Is it a household item? No",tiara
+living thing,4,True,0.9206349206349206,2.343732465205711,3.9885043611621707,3,42,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? Yes
+- Is the secret word larger than a pill? No
+- Is it alive at some point of its life? Yes",dandelion
+aircraft component,5,False,0.0,6.380821783940931,4.965784284662087,4,55,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object involve nature in some way? No
+- Do people use it every day? Yes
+- Is the secret word related to something you might find on an airplane? No
+- Is the secret word larger than a pill? Yes",muscle
+man-made object,2,True,0.5353159851301115,1.4188898247744504,1.8943219221054628,4,17,,0.0,,"- Do people use it every day? No
+- Does the object naturally occur in nature? No",cello
+virtual object,2,False,0.0,9.965784284662087,1.9268652953697847,3,21,,0.0,,"- Is the secret word a tangible object you can touch? No
+- Does the object naturally occur in nature? No",trombone
+ancient artifact,6,False,0.0,8.965784284662087,6.058893689053568,4,53,,0.0,,"- Is it man-made? Yes
+- Is the secret word a common household item? No
+- Is the secret word a noun referring to an object or tool? No
+- Is it found indoors? No
+- Can you hold it in one hand? No
+- Is it found in a city? Yes",skyscraper
+indoor entertainment device,3,False,0.0,6.380821783940931,2.965784284662087,5,20,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is it used for entertainment? No",can opener
+daily household item,6,False,0.0,2.1015981400078068,5.878321443411748,4,54,,0.0,,"- Is it man-made? Yes
+- Is the object used indoors? Yes
+- Is the object a tool or a household item? No
+- Is it found in most homes? No
+- Is the object a solid item you can hold in one hand? No
+- Do people use it every day? Yes",office
+living organism,3,True,0.6371681415929203,2.286304185156641,3.145605322246899,3,24,,0.0,,"- Is it man-made? No
+- Does the object have a living organism associated with it? Yes
+- Is it an animal? No",palm
+household tool,3,False,0.5982905982905983,3.2933589426905914,3.0954195650786827,4,31,item,0.8809758968577255,2.0,"- Is the secret word a tangible object you can touch? Yes
+- Is it found in most homes? Yes
+- Is the object a tool or a household item? Yes",bathrobe
+artifact,6,False,0.0,7.643856189774724,5.965784284662087,2,58,,0.0,,"- Is the secret word a tangible object you can touch? Yes
+- Is the object larger than a mobile phone? Yes
+- Is it found in most homes? No
+- Is it used for entertainment? No
+- Is the object a tool or a household item? No
+- Are any of these objects used for transportation? No",tractor
+natural object,2,False,0.2680851063829787,3.795859283219775,2.089267338097087,3,16,,0.0,,"- Is it man-made? No
+- Is the object associated with a living creature? No",sea

@@ -1,0 +1,70 @@
+budget,algo,features,share,kappa_q,kappa_t,comparison,metric,mean,ci_lo,ci_hi,seeds
+7,mappo,llm,True,0.05,0.002,B-A,success,-0.2538,-0.2655,-0.2419,5
+7,mappo,llm,True,0.05,0.002,B-A,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,B-A,shares,-2.8407,-2.8817049999999997,-2.7998950000000002,5
+10,mappo,llm,True,0.05,0.002,B-A,success,-0.2798,-0.2898,-0.2704,5
+10,mappo,llm,True,0.05,0.002,B-A,free_ride,0.0,0.0,0.0,5
+10,mappo,llm,True,0.05,0.002,B-A,shares,-6.4013,-6.4525225,-6.3520825,5
+14,ippo,llm,True,0.05,0.002,B-A,success,-0.0619,-0.067,-0.0571,5
+14,ippo,llm,True,0.05,0.002,B-A,free_ride,-0.2389,-0.247005,-0.2306,5
+14,ippo,llm,True,0.05,0.002,B-A,shares,-4.6422,-4.687805,-4.59429,5
+14,mappo,llm,True,0.05,0.002,B-A,success,-0.0539,-0.0587025,-0.0492,5
+14,mappo,llm,True,0.05,0.002,B-A,free_ride,-0.3017,-0.3104,-0.2929,5
+14,mappo,llm,True,0.05,0.002,B-A,shares,-4.8201,-4.8705025,-4.7718975,5
+7,mappo,llm,True,0.05,0.002,C-A,success,-0.0615,-0.0729,-0.04959750000000001,5
+7,mappo,llm,True,0.05,0.002,C-A,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,C-A,shares,-1.8281,-1.8561,-1.7998,5
+10,mappo,llm,True,0.05,0.002,C-A,success,-0.046,-0.0528,-0.0395,5
+10,mappo,llm,True,0.05,0.002,C-A,free_ride,0.0,0.0,0.0,5
+10,mappo,llm,True,0.05,0.002,C-A,shares,-6.0209,-6.065707499999999,-5.973995,5
+14,mappo,llm,True,0.05,0.002,C-A,success,-0.0131,-0.015902499999999996,-0.0101,5
+14,mappo,llm,True,0.05,0.002,C-A,free_ride,-0.3017,-0.3104,-0.2929,5
+14,mappo,llm,True,0.05,0.002,C-A,shares,-4.4375,-4.49001,-4.387090000000001,5
+7,mappo,llm,True,0.05,0.002,B-D,success,-0.2589,-0.2704025,-0.247,5
+7,mappo,llm,True,0.05,0.002,B-D,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,B-D,shares,-2.7087,-2.7476049999999996,-2.6673,5
+14,mappo,llm,True,0.05,0.002,B-D,success,-0.054,-0.0589,-0.0494,5
+14,mappo,llm,True,0.05,0.002,B-D,free_ride,-0.2516,-0.2599,-0.2436,5
+14,mappo,llm,True,0.05,0.002,B-D,shares,-4.8756,-4.9250125,-4.8269975,5
+7,mappo,llm,True,0.05,0.002,D-A,success,0.0051,-0.0055,0.0166,5
+7,mappo,llm,True,0.05,0.002,D-A,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,D-A,shares,-0.132,-0.1569025,-0.1067,5
+14,mappo,llm,True,0.05,0.002,D-A,success,0.0001,-0.0019,0.002,5
+14,mappo,llm,True,0.05,0.002,D-A,free_ride,-0.0501,-0.0606,-0.03909500000000003,5
+14,mappo,llm,True,0.05,0.002,D-A,shares,0.0555,0.0067,0.10350499999999997,5
+7,mappo,llm,True,0.05,0.002,E-A,success,-0.2429,-0.25480250000000004,-0.2312,5
+7,mappo,llm,True,0.05,0.002,E-A,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,E-A,shares,-2.7777,-2.8179149999999997,-2.7379800000000003,5
+14,mappo,llm,True,0.05,0.002,E-A,success,-0.054,-0.0585025,-0.0495,5
+14,mappo,llm,True,0.05,0.002,E-A,free_ride,-0.3017,-0.3104,-0.2929,5
+14,mappo,llm,True,0.05,0.002,E-A,shares,-4.7736,-4.8260125,-4.7248975,5
+7,mappo,llm,True,0.05,0.002,E-B,success,0.0109,-0.0002,0.022402499999999985,5
+7,mappo,llm,True,0.05,0.002,E-B,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,E-B,shares,0.063,0.028,0.097,5
+14,mappo,llm,True,0.05,0.002,E-B,success,-0.0001,-0.0053,0.0051,5
+14,mappo,llm,True,0.05,0.002,E-B,free_ride,0.0,0.0,0.0,5
+14,mappo,llm,True,0.05,0.002,E-B,shares,0.0465,0.015090000000000018,0.0781,5
+7,mappo,llm,True,0.05,0.002,B_qonly-A,success,-0.0125,-0.0232,-0.0015975000000000136,5
+7,mappo,llm,True,0.05,0.002,B_qonly-A,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,B_qonly-A,shares,-0.5677,-0.5945025,-0.5412950000000001,5
+14,mappo,llm,True,0.05,0.002,B_qonly-A,success,-0.0016,-0.0036,0.0005024999999999864,5
+14,mappo,llm,True,0.05,0.002,B_qonly-A,free_ride,-0.3017,-0.3104,-0.2929,5
+14,mappo,llm,True,0.05,0.002,B_qonly-A,shares,-3.1276,-3.1866174999999997,-3.0711950000000003,5
+7,mappo,llm,True,0.05,0.002,B_subonly-A,success,-0.202,-0.2134,-0.19039750000000003,5
+7,mappo,llm,True,0.05,0.002,B_subonly-A,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,B_subonly-A,shares,-2.0827,-2.1209024999999997,-2.0406775,5
+14,mappo,llm,True,0.05,0.002,B_subonly-A,success,-0.0464,-0.0509,-0.0419,5
+14,mappo,llm,True,0.05,0.002,B_subonly-A,free_ride,-0.3017,-0.3104,-0.2929,5
+14,mappo,llm,True,0.05,0.002,B_subonly-A,shares,-4.6101,-4.6603,-4.562195,5
+7,mappo,llm,True,0.05,0.002,B_share-B,success,0.0688,0.0571,0.0806,5
+7,mappo,llm,True,0.05,0.002,B_share-B,free_ride,0.0,0.0,0.0,5
+7,mappo,llm,True,0.05,0.002,B_share-B,shares,1.3539,1.3192925,1.3856024999999998,5
+14,mappo,llm,True,0.05,0.002,B_share-B,success,0.0124,0.007397500000000005,0.017402499999999984,5
+14,mappo,llm,True,0.05,0.002,B_share-B,free_ride,0.0,0.0,0.0,5
+14,mappo,llm,True,0.05,0.002,B_share-B,shares,0.3192,0.2838,0.35461,5
+14,both,,,,,MAPPO-IPPO (A),success,0.0005,-0.0016,0.0025,5
+14,both,,,,,MAPPO-IPPO (A),free_ride,0.0628,0.051,0.0748,5
+14,both,,,,,MAPPO-IPPO (A),shares,0.3464,0.288785,0.4069,5
+14,both,,,,,MAPPO-IPPO (B),success,0.0085,0.0034975000000000045,0.0137,5
+14,both,,,,,MAPPO-IPPO (B),free_ride,0.0,0.0,0.0,5
+14,both,,,,,MAPPO-IPPO (B),shares,0.1685,0.137,0.1996025,5

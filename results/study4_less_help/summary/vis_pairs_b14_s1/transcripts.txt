@@ -1,0 +1,125 @@
+=== episode 0: hidden word = 'cow', starter = P0 ===
+  P0 ASK   'Is the object a solid item you can hold in one hand?' -> No
+  P1 PASS
+  P0 ASK   'Is it found outdoors?' -> Yes
+  P1 ASK   'Is the secret word a tangible object you can touch?' -> No
+  P0 ASK   'Is it an animal?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Does the object have living parts?' -> Yes
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 ASK   'Does it have teeth?' -> No
+  P1 PASS
+  P0 SHARE 'Does it have teeth?' = No
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 SHARE 'Is the secret word a tangible object you can touch?' = No
+  P0 ASK   'Is the secret word larger than a pill?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it used by children?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it smell strong?' -> Yes
+  P1 PASS
+  P0 GUESS 'cow' -> CORRECT
+  success=True  questions=[9.0, 2.0]  shares=[1.0, 2.0]  returns=[9.40999984741211, 9.829999923706055]
+=== episode 1: hidden word = 'sheep', starter = P1 ===
+  P1 ASK   'Is it found in most homes?' -> No
+  P0 ASK   'Does the object involve animal life?' -> Yes
+  P1 ASK   'Do people use it every day?' -> No
+  P0 ASK   'Does it have an "a" in it?' -> No
+  P1 PASS
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is the secret word larger than a pill?' -> No
+  P0 ASK   'Does it have eyes?' -> Yes
+  P1 SHARE 'Do people use it every day?' = No
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 SHARE 'Is the secret word larger than a pill?' = No
+  P0 ASK   'Does it have a tail?' -> Yes
+  P1 PASS
+  P0 ASK   'Are any of the items living organisms?' -> Yes
+  P1 ASK   'Does the object naturally occur in nature?' -> Yes
+  P0 GUESS 'sheep' -> CORRECT
+  success=True  questions=[8.0, 4.0]  shares=[0.0, 2.0]  returns=[9.489999771118164, 9.699999809265137]
+=== episode 2: hidden word = 'squirrel', starter = P0 ===
+  P0 ASK   'Is the secret word a common household item?' -> No
+  P1 ASK   'Is it found outdoors?' -> Yes
+  P0 SHARE 'Is the secret word a common household item?' = No
+  P1 SHARE 'Is it found outdoors?' = Yes
+  P0 ASK   'Are any of the words living things?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have an "a" in it?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it found in a zoo?' -> No
+  P1 PASS
+  P0 ASK   'Does it make sound?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it have an "e" in it?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the secret word an animal?' -> Yes
+  P1 PASS
+  P0 ASK   'Does it eat meat?' -> No
+  P1 PASS
+  P0 ASK   'Is it larger than a hand-held object?' -> No
+  P1 PASS
+  P0 ASK   'Is the object used outdoors?' -> Yes
+  P1 PASS
+  P0 GUESS 'squirrel' -> CORRECT
+  success=True  questions=[10.0, 1.0]  shares=[1.0, 1.0]  returns=[9.329999923706055, 9.930000305175781]
+=== episode 3: hidden word = 'moose', starter = P1 ===
+  P1 PASS
+  P0 ASK   'Does the object involve nature in some way?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it used by children?' -> No
+  P0 PASS
+  P1 SHARE 'Is it used by children?' = No
+  P0 ASK   'Does the object involve animal life?' -> Yes
+  P1 PASS
+  P0 PASS
+  P1 ASK   'Is it found indoors?' -> No
+  P0 ASK   'Is the secret word a living creature?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it used with water?' -> No
+  P1 SHARE 'Is it found indoors?' = No
+  P0 ASK   'Does it live in the jungle?' -> No
+  P1 PASS
+  P0 ASK   'Is it used for fun?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it a mammal?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it heavy?' -> Yes
+  P1 PASS
+  P0 ASK   'Is the secret word related to technology or nature?' -> No
+  P1 PASS
+  P0 ASK   'Is it a symbol of something?' -> No
+  P1 PASS
+  P0 GUESS 'moose' -> CORRECT
+  success=True  questions=[10.0, 2.0]  shares=[0.0, 2.0]  returns=[9.359999656677246, 9.850000381469727]
+=== episode 4: hidden word = 'tiger', starter = P0 ===
+  P0 ASK   'Is the object used primarily for making or serving food?' -> No
+  P1 ASK   'Is the secret word related to food?' -> No
+  P0 ASK   'Does the object belong to a living creature?' -> Yes
+  P1 SHARE 'Is the secret word related to food?' = No
+  P0 PASS
+  P1 PASS
+  P0 SHARE 'Is the object used primarily for making or serving food?' = No
+  P1 ASK   'Is it an object made by people?' -> No
+  P0 ASK   'Do people use it every day?' -> No
+  P1 ASK   'Is there usually more than one of it?' -> No
+  P0 ASK   'Is it found in a zoo?' -> Yes
+  P1 ASK   'Does the object belong to a living creature?' -> Yes
+  P0 ASK   'Is it a predator?' -> Yes
+  P1 SHARE 'Does the object belong to a living creature?' = Yes
+  P0 ASK   'Is it a symbol of something?' -> Yes
+  P1 ASK   'Does it make sound?' -> Yes
+  P0 ASK   'Does the object have living parts?' -> Yes
+  P1 PASS
+  P0 ASK   'Is it used for art?' -> Yes
+  P1 SHARE 'Is it an object made by people?' = No
+  P0 ASK   'Is the object larger than a shoe?' -> Yes
+  P1 SHARE 'Does it make sound?' = Yes
+  P0 GUESS 'tiger' -> CORRECT
+  success=True  questions=[9.0, 5.0]  shares=[1.0, 4.0]  returns=[9.390000343322754, 9.600000381469727]
